@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-11-28T23:58:29.131752-03:00",
+    "last_updated": "2026-11-29T08:27:04.574919-03:00",
     "events": [
         {
             "es_evento_relevante": true,
@@ -18965,6 +18965,16 @@
             "es_evento_relevante": true,
             "fecha": "2026-11-29",
             "horario": "No especificado",
+            "lugar": "Calle principal (lugar de concentración no detallado)",
+            "quien": "Liga Obrera Revolucionaria por la Cuarta Internacional (LOR-CI) y sectores en lucha (magisterio, transportistas, fabriles, etc.)",
+            "tipo_medida": "Movilización",
+            "motivo": "Rechazo al ajuste económico, descentralización, decretos de Paz y políticas del FMI/imperialismo",
+            "fuente": "https://www.laizquierdadiario.com/Bolivia-movilizar-y-coordinar-a-los-sectores-en-lucha-preparando-la-Huelga-General"
+        },
+        {
+            "es_evento_relevante": true,
+            "fecha": "2026-11-29",
+            "horario": "No especificado",
             "lugar": "España",
             "quien": "CCOO y UGT",
             "tipo_medida": "Huelga general",
@@ -19040,6 +19050,16 @@
             "tipo_medida": "Paro",
             "motivo": "Despidos, cierres de sucursales e incumplimiento del convenio colectivo 18/75",
             "fuente": "https://www.conclusion.com.ar/gremiales/la-bancaria-va-al-paro-nacional-el-1-y-1-de-diciembre-en-el-santander-por-despidos-y-cierres-de-sucursales/11/2026/, https://gestionsindical.com/paros-despidos-banco-santander-que-dias-se-vera-afectada-atencion/"
+        },
+        {
+            "es_evento_relevante": true,
+            "fecha": "2026-12-01",
+            "horario": "No especificado",
+            "lugar": "Lisboa",
+            "quien": "Movimiento de lucha por la vivienda",
+            "tipo_medida": "Movilización",
+            "motivo": "Anulación de la reforma de ley de alquileres y prohibición de compra de viviendas por fondos inmobiliarios",
+            "fuente": "https://prensaobrera.com/internacionales/ajuste-huelgas-y-movilizaciones-en-portugal"
         },
         {
             "es_evento_relevante": true,
