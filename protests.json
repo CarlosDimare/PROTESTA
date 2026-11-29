@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-11-29T08:27:04.574919-03:00",
+    "last_updated": "2026-11-29T16:56:43.066097-03:00",
     "events": [
         {
             "es_evento_relevante": true,
@@ -19083,6 +19083,16 @@
         },
         {
             "es_evento_relevante": true,
+            "fecha": "2026-12-03",
+            "horario": "19:00",
+            "lugar": "San Fernando (lugar exacto no especificado)",
+            "quien": "Unidad vecinal junto a trabajadores y Sutna",
+            "tipo_medida": "Movilización",
+            "motivo": "Frenar la instalación de la planta de litio de Madanes Quintanilla por riesgos ambientales",
+            "fuente": "https://prensaobrera.com/sindicales/segunda-asamblea-barrial-en-fate"
+        },
+        {
+            "es_evento_relevante": true,
             "fecha": "2026-12-10",
             "horario": "No especificado",
             "lugar": "Patio interno 'Indio Solari' de la sede de la Facultad de Ciencias Sociales (UBA) en Constitución",
@@ -19166,11 +19176,11 @@
             "es_evento_relevante": true,
             "fecha": "No especificado",
             "horario": "**No especificado**\n\n**Explicación:**  \nEl texto menciona dos fechas de protestas (30 de abril y 1° de Mayo), pero **no incluye la hora de inicio** en ningún momento. Solo se refiere a que las medidas de fuerza ocurrirán \"durante\" esas jornadas. Por lo tanto, no es posible determinar una hora específica.",
-            "lugar": "Sede de la CGT (lugar de reunión del Consejo Directivo)",
+            "lugar": "Todo el país",
             "quien": "Confederación General del Trabajo (CGT)",
-            "tipo_medida": "Marcha federal y paro nacional",
-            "motivo": "Rechazo a la Ley de Modernización Laboral, despidos, crisis de obras sociales y persecución sindical",
-            "fuente": "https://estadodealerta.com.ar/la-cgt-define-plan-de-lucha-convocando-a-regionales-de-todo-el-pais-con-marchas-federales-y-paros-nacionales/, https://www.laizquierdadiario.com/Golpe-al-Gobierno-la-Corte-dejo-firme-el-fallo-por-la-Ley-de-Financiamiento-Universitario, https://www.datagremial.com/informacion-general/con-durisimas-criticas-al-gobierno-de-milei-y-fuertes-reivindicaciones-al-sindicalismo-argentino-la-itf-cerro-su-encuentro-ferroviario-mundial--202661619340, https://www.inforegion.com.ar/2026/06/08/medicos-de-cabecera-del-pami-inician-un-paro-de-72-horas/, https://misionescuatro.com/politica/la-itf-apoya-el-paro-del-transporte-en-el-feriado-del-1o-de-mayo/, https://www.datagremial.com/informacion-general/cristian-jeronimo-nunca-se-descarta-un-paro-general-como-medida-concreta-de-respuesta--20266420280"
+            "tipo_medida": "Paro",
+            "motivo": "Reclamo por deterioro de ingresos de trabajadores, críticas a reforma laboral y políticas económicas del gobierno",
+            "fuente": "https://www.infobae.com/politica/2026/11/29/la-cgt-ratifico-una-protesta-antes-de-fin-de-ano-y-advirtio-que-puede-terminar-una-medida-mucho-mas-grande/, https://estadodealerta.com.ar/la-cgt-define-plan-de-lucha-convocando-a-regionales-de-todo-el-pais-con-marchas-federales-y-paros-nacionales/, https://www.laizquierdadiario.com/Golpe-al-Gobierno-la-Corte-dejo-firme-el-fallo-por-la-Ley-de-Financiamiento-Universitario, https://www.datagremial.com/informacion-general/con-durisimas-criticas-al-gobierno-de-milei-y-fuertes-reivindicaciones-al-sindicalismo-argentino-la-itf-cerro-su-encuentro-ferroviario-mundial--202661619340, https://www.inforegion.com.ar/2026/06/08/medicos-de-cabecera-del-pami-inician-un-paro-de-72-horas/, https://misionescuatro.com/politica/la-itf-apoya-el-paro-del-transporte-en-el-feriado-del-1o-de-mayo/, https://www.datagremial.com/informacion-general/cristian-jeronimo-nunca-se-descarta-un-paro-general-como-medida-concreta-de-respuesta--20266420280, https://www.datagremial.com/paritarias/por-el-estancamiento-en-la-negociacion-salarial-la-aot-se-declaro-en-estado-de-alerta-y-movilizacion-responsabiliza-al-gobierno-y-a-la-patronal-20267201420"
         },
         {
             "es_evento_relevante": true,
@@ -19381,16 +19391,6 @@
             "tipo_medida": "Marcha",
             "motivo": "Rechazo a la ley de inviolabilidad de la propiedad privada por atentar contra inquilinos y fábricas recuperadas",
             "fuente": "https://www.laizquierdadiario.com/Una-gran-derrota-politica-de-Milei-vamos-por-mas-con-la-huelga-general, https://www.infobae.com/politica/2026/02/16/ate-realizara-un-paro-con-movilizacion-el-dia-que-se-trate-la-reforma-laboral-en-diputados/"
-        },
-        {
-            "es_evento_relevante": true,
-            "fecha": "No especificado",
-            "horario": "No especificado",
-            "lugar": "En todo el país",
-            "quien": "Asociación Obrera Textil (AOT)",
-            "tipo_medida": "Movilización",
-            "motivo": "Reclamo por estancamiento en la negociación salarial con FITA, defensa del Convenio Colectivo Nº 500/07, oposición a la precarización laboral y flexibilización, y exigencia de recuperación del poder adquisitivo",
-            "fuente": "https://www.datagremial.com/paritarias/por-el-estancamiento-en-la-negociacion-salarial-la-aot-se-declaro-en-estado-de-alerta-y-movilizacion-responsabiliza-al-gobierno-y-a-la-patronal-20267201420"
         },
         {
             "es_evento_relevante": true,
