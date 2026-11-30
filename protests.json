@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-11-29T16:56:43.066097-03:00",
+    "last_updated": "2026-11-29T22:52:34.702202-03:00",
     "events": [
         {
             "es_evento_relevante": true,
@@ -18996,10 +18996,10 @@
             "fecha": "2026-11-30",
             "horario": "No especificado",
             "lugar": "No especificado",
-            "quien": "CGT",
-            "tipo_medida": "Paro a la francesa",
-            "motivo": "Presión contra el gobierno de Javier Milei en reclamo de justicia social y oposición a reformas laborales",
-            "fuente": "https://www.datagremial.com/informacion-general/se-revitaliza-en-la-cgt-la-idea-de-realizar-una-protesta-a-la-francesa-para-cerrar-el-2026-2026111911350"
+            "quien": "La Izquierda Diario",
+            "tipo_medida": "Paro",
+            "motivo": "En respaldo al magisterio y contra el ajuste del gobierno",
+            "fuente": "https://www.laizquierdadiario.com/Bolivia-Una-multitudinaria-marcha-desafio-el-estado-de-excepcion-y-abrio-un-nuevo-escenario-de, https://www.datagremial.com/informacion-general/se-revitaliza-en-la-cgt-la-idea-de-realizar-una-protesta-a-la-francesa-para-cerrar-el-2026-2026111911350"
         },
         {
             "es_evento_relevante": true,
