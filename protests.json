@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-11-29T22:52:34.702202-03:00",
+    "last_updated": "2026-11-30T08:02:53.495149-03:00",
     "events": [
         {
             "es_evento_relevante": true,
@@ -19054,6 +19054,16 @@
         {
             "es_evento_relevante": true,
             "fecha": "2026-12-01",
+            "horario": "19:30",
+            "lugar": "Esquina de los Bancos",
+            "quien": "11noticias",
+            "tipo_medida": "Movilización",
+            "motivo": "Reclaman investigación por la muerte de un perro comunitario",
+            "fuente": "https://11noticias.com/san-lorenzo/convocan-a-una-marcha-en-san-lorenzo-para-pedir-justicia-por-el-perro-callejero-que-aparecio-muerto_53833"
+        },
+        {
+            "es_evento_relevante": true,
+            "fecha": "2026-12-01",
             "horario": "No especificado",
             "lugar": "Lisboa",
             "quien": "Movimiento de lucha por la vivienda",
@@ -19080,6 +19090,16 @@
             "tipo_medida": "Movilización",
             "motivo": "Repudio a despidos y suspensiones arbitrarias del gobierno, defensa del Hospital Garrahan contra la privatización y en apoyo a trabajadores perseguidos",
             "fuente": "https://www.laizquierdadiario.com/Asamblea-de-trabajadores-del-Garrahan-responde-a-los-despidos-y-suspensiones-No-tenemos-miedo, https://www.dataclave.com.ar/poder/ate-convoco-a-una-protesta-con-movilizacion-en-el-garrahan-por-despidos-y-suspensiones_a6b043bf75c10a3d25268f074"
+        },
+        {
+            "es_evento_relevante": true,
+            "fecha": "2026-12-02",
+            "horario": "No especificado",
+            "lugar": "Universidad Nacional de Rosario (UNR)",
+            "quien": "COAD (Asociación Gremial de Docentes e Investigadores)",
+            "tipo_medida": "Paro",
+            "motivo": "Reclamo por salarios, recursos para educación superior y financiamiento universitario en el marco del Presupuesto 2027",
+            "fuente": "https://www.conclusion.com.ar/gremiales/los-docentes-universitarios-cumplen-este-jueves-su-segundo-dia-de-paro-por-salarios-y-fondos-para-la-universidad-publica/11/2026/"
         },
         {
             "es_evento_relevante": true,
