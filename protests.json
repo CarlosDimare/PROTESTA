@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-11-30T08:02:53.495149-03:00",
+    "last_updated": "2026-11-30T21:00:00.503824-03:00",
     "events": [
         {
             "es_evento_relevante": true,
@@ -19054,6 +19054,26 @@
         {
             "es_evento_relevante": true,
             "fecha": "2026-12-01",
+            "horario": "10:00",
+            "lugar": "Plaza del Congreso",
+            "quien": "Asociación Obrera Textil (AOT)",
+            "tipo_medida": "Movilización",
+            "motivo": "Defensa de la industria textil y el empleo frente a crisis por apertura de importaciones y políticas económicas del gobierno",
+            "fuente": "https://estadodealerta.com.ar/contundente-movilizacion-de-la-aot-al-congreso-nacional-contra-las-politicas-que-asfixian-a-la-industria-textil-argentina/"
+        },
+        {
+            "es_evento_relevante": true,
+            "fecha": "2026-12-01",
+            "horario": "11:00",
+            "lugar": "Talcahuano 550, CABA",
+            "quien": "Organizaciones y personas autoconvocadas",
+            "tipo_medida": "Movilización",
+            "motivo": "Denunciar violencia vicaria e institucional contra Alexandra Sabio y exigir intervención de la Corte Suprema",
+            "fuente": "https://www.anred.org/buscan-meter-presa-a-alexandra-sabio-revocaron-su-absolucion-y-llaman-a-concentrar-en-tribunales-para-que-la-corte-suprema-intervenga/"
+        },
+        {
+            "es_evento_relevante": true,
+            "fecha": "2026-12-01",
             "horario": "19:30",
             "lugar": "Esquina de los Bancos",
             "quien": "11noticias",
@@ -19120,6 +19140,16 @@
             "tipo_medida": "Homenaje institucional",
             "motivo": "Homenaje a Mario Roberto Santucho en el marco del Día Internacional de los Derechos Humanos y aniversario de la recuperación de la democracia",
             "fuente": "https://elciudadanoweb.com/marcha-atras-la-uba-suspendio-el-homenaje-a-mario-santucho/"
+        },
+        {
+            "es_evento_relevante": true,
+            "fecha": "2026-12-18",
+            "horario": "10:00",
+            "lugar": "Buenos Aires",
+            "quien": "Polo Obrero",
+            "tipo_medida": "Movilización",
+            "motivo": "Descontento popular contra el ajuste y reclamo de destitución de Javier Milei",
+            "fuente": "https://prensaobrera.com/movimiento-piquetero/un-precongreso-del-polo-obrero-de-cordoba-resolvio-impulsar-una-gran-movilizacion-el-18-de-diciembre-con-la-consigna-fuera-milei"
         },
         {
             "es_evento_relevante": true,
