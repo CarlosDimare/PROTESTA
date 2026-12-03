@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-12-02T09:20:02.084098-03:00",
+    "last_updated": "2026-12-03T12:37:10.426108-03:00",
     "events": [
         {
             "es_evento_relevante": true,
@@ -19153,6 +19153,36 @@
         },
         {
             "es_evento_relevante": true,
+            "fecha": "2026-12-04",
+            "horario": "00:00",
+            "lugar": "Tribunales Nacionales y Federales de Argentina (con foco en Rosario: Tribunales de Oroño al 900 y Entre Ríos al 400)",
+            "quien": "Unión de Empleados Judiciales de la Nación (UEJN)",
+            "tipo_medida": "Paro",
+            "motivo": "Reclamos salariales acordes a la inflación, normalización de la obra social OSPJN y rechazo al traspaso de fueros nacionales a la ciudad de Buenos Aires",
+            "fuente": "https://www.conclusion.com.ar/internacionales/no-habra-atencion-el-viernes-en-los-tribunales-federales-de-rosario-por-la-protesta-del-gremio-de-judiciales-nacionales/12/2026/"
+        },
+        {
+            "es_evento_relevante": true,
+            "fecha": "2026-12-04",
+            "horario": "08:30",
+            "lugar": "Ciudad Judicial de Neuquén",
+            "quien": "Trabajadores de Cerámica Neuquén y organizaciones sociales (FOL, Polo Obrero)",
+            "tipo_medida": "Movilización",
+            "motivo": "Exigir desprocesamiento de Natalio Navarrete y denunciar criminalización de la protesta social",
+            "fuente": "https://www.laizquierdadiario.com/Imputan-al-obrero-de-Zanon-Chicho-Navarrete-por-una-protesta-en-la-Ruta-7-Una-causa-armada"
+        },
+        {
+            "es_evento_relevante": true,
+            "fecha": "2026-12-04",
+            "horario": "15:00",
+            "lugar": "Sede de la CGT",
+            "quien": "CGT",
+            "tipo_medida": "Reunión de definición",
+            "motivo": "Definir fecha y modalidad de la medida de fuerza contra la política económica de Milei y el desfinanciamiento de obras sociales",
+            "fuente": "https://www.datagremial.com/informacion-general/la-cgt-activa-una-reunion-de-su-mesa-chica-para-definir-la-protesta-a-la-francesa-202612211280"
+        },
+        {
+            "es_evento_relevante": true,
             "fecha": "2026-12-10",
             "horario": "No especificado",
             "lugar": "Patio interno 'Indio Solari' de la sede de la Facultad de Ciencias Sociales (UBA) en Constitución",
@@ -19160,6 +19190,16 @@
             "tipo_medida": "Homenaje institucional",
             "motivo": "Homenaje a Mario Roberto Santucho en el marco del Día Internacional de los Derechos Humanos y aniversario de la recuperación de la democracia",
             "fuente": "https://elciudadanoweb.com/marcha-atras-la-uba-suspendio-el-homenaje-a-mario-santucho/"
+        },
+        {
+            "es_evento_relevante": true,
+            "fecha": "2026-12-17",
+            "horario": "13:00",
+            "lugar": "Plaza del Congreso, Buenos Aires",
+            "quien": "FATUN (Federación Argentina del Trabajador de las Universidades Nacionales)",
+            "tipo_medida": "Paro nacional y movilización",
+            "motivo": "Defensa de la universidad pública, salarios dignos para trabajadores nodocentes y oposición al proyecto de Presupuesto 2027",
+            "fuente": "https://www.datagremial.com/informacion-general/fatun-realizara-un-paro-y-se-movilizara-cuando-el-congreso-trate-el-presupuesto-2027-2026123980, https://micrositios.fatun.org.ar/2026/11/24/la-lucha-continua-por-los-salarios-y-la-salud-de-las-y-los-trabajadores-nodocentes-y-universitarios/"
         },
         {
             "es_evento_relevante": true,
