@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-12-03T12:37:10.426108-03:00",
+    "last_updated": "2026-12-04T05:58:06.454264-03:00",
     "events": [
         {
             "es_evento_relevante": true,
@@ -19183,6 +19183,26 @@
         },
         {
             "es_evento_relevante": true,
+            "fecha": "2026-12-04",
+            "horario": "No especificado",
+            "lugar": "La Merced",
+            "quien": "Sindicato Aoma",
+            "tipo_medida": "Movilización",
+            "motivo": "Aumento salarial y condiciones laborales, incluyendo fin de precarización y reconocimiento de accidentes laborales",
+            "fuente": "https://prensaobrera.com/sindicales/salta-acampe-y-conflicto-en-la-calera-de-la-merced"
+        },
+        {
+            "es_evento_relevante": true,
+            "fecha": "2026-12-05",
+            "horario": "10:00",
+            "lugar": "Parque Lezama",
+            "quien": "Movimiento Piquetero Independiente",
+            "tipo_medida": "Movilización",
+            "motivo": "Convocatoria para organizar una jornada de lucha contra el gobierno de Milei el 19/12, con reclamos contra el ajuste y por la huelga general",
+            "fuente": "https://prensaobrera.com/movimiento-piquetero/el-movimiento-piquetero-independiente-llama-a-organizar-una-gran-jornada-comun-de-lucha-el-19-de-diciembre"
+        },
+        {
+            "es_evento_relevante": true,
             "fecha": "2026-12-10",
             "horario": "No especificado",
             "lugar": "Patio interno 'Indio Solari' de la sede de la Facultad de Ciencias Sociales (UBA) en Constitución",
@@ -19210,6 +19230,26 @@
             "tipo_medida": "Movilización",
             "motivo": "Descontento popular contra el ajuste y reclamo de destitución de Javier Milei",
             "fuente": "https://prensaobrera.com/movimiento-piquetero/un-precongreso-del-polo-obrero-de-cordoba-resolvio-impulsar-una-gran-movilizacion-el-18-de-diciembre-con-la-consigna-fuera-milei"
+        },
+        {
+            "es_evento_relevante": true,
+            "fecha": "2026-12-21",
+            "horario": "10:00",
+            "lugar": "No especificado",
+            "quien": "CGT",
+            "tipo_medida": "Paro parcial",
+            "motivo": "Rechazo a situación salarial, paritarias, ataque a obras sociales, Fondo de Asistencia Laboral y despidos",
+            "fuente": "https://www.infobae.com/politica/2026/12/04/el-gobierno-multiplica-esfuerzos-para-aplacar-el-resurgimiento-de-conflictos-sociales-en-el-tramo-final-del-ano/, https://www.laizquierdadiario.com/Papa-Noel-no-existe-la-CGT-tampoco, https://elciudadanoweb.com/con-criticas-al-gobierno-la-cgt-definio-un-paro-de-4-horas-para-el-21-de-diciembre-sin-movilizacion/, https://www.conclusion.com.ar/gremiales/la-cgt-anuncio-un-paro-de-4-horas-para-el-proximo-21-de-diciembre-en-contra-de-las-politicas-economicas/12/2026/, https://www.inforegion.com.ar/2026/12/03/la-cgt-definio-un-parito-de-4-horas-para-el-21-de-diciembre-y-no-habra-movilizacion/"
+        },
+        {
+            "es_evento_relevante": true,
+            "fecha": "2026-12-21",
+            "horario": "10:00",
+            "lugar": "Lugares de trabajo",
+            "quien": "Confederación General del Trabajo (CGT)",
+            "tipo_medida": "Paro parcial",
+            "motivo": "Rechazo a políticas económicas y laborales del Gobierno, incluyendo crisis sanitaria, intervención en paritarias y creación del Fondo de Asistencia Laboral (FAL)",
+            "fuente": "https://www.datagremial.com/informacion-general/la-cgt-confirmo-la-fecha-y-modalidad-del-proximo-paro-sera-de-4-horas-y-antes-de-navidad-202612317470"
         },
         {
             "es_evento_relevante": true,
