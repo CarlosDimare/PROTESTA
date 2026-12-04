@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-12-04T05:58:06.454264-03:00",
+    "last_updated": "2026-12-04T14:47:52.019479-03:00",
     "events": [
         {
             "es_evento_relevante": true,
@@ -19195,6 +19195,16 @@
             "es_evento_relevante": true,
             "fecha": "2026-12-05",
             "horario": "10:00",
+            "lugar": "Lugares de trabajo",
+            "quien": "Central obrera",
+            "tipo_medida": "Paro",
+            "motivo": "No especificado",
+            "fuente": "https://11noticias.com/gremial/la-cgt-innova-con-un-nuevo-paro-general-por-4-horas-el-21-de-diciembre_53947"
+        },
+        {
+            "es_evento_relevante": true,
+            "fecha": "2026-12-05",
+            "horario": "10:00",
             "lugar": "Parque Lezama",
             "quien": "Movimiento Piquetero Independiente",
             "tipo_medida": "Movilización",
@@ -19223,6 +19233,16 @@
         },
         {
             "es_evento_relevante": true,
+            "fecha": "2026-12-17",
+            "horario": "No especificado",
+            "lugar": "Universidades Nacionales de Rosario (UNR)",
+            "quien": "Asociación Gremial de Docentes e Investigadores (COAD)",
+            "tipo_medida": "Paro",
+            "motivo": "Reclamo por mantenimiento e incremento de fondos públicos para universidades, en contra de posibles vetos o recortes al Capítulo 2 del Presupuesto 2027",
+            "fuente": "https://www.conclusion.com.ar/gremiales/los-docentes-universitarios-nucleados-en-coad-anuncian-un-paro-para-el-dia-que-el-senado-trate-el-presupuesto/12/2026/"
+        },
+        {
+            "es_evento_relevante": true,
             "fecha": "2026-12-18",
             "horario": "10:00",
             "lugar": "Buenos Aires",
@@ -19233,13 +19253,33 @@
         },
         {
             "es_evento_relevante": true,
+            "fecha": "2026-12-18",
+            "horario": "No especificado",
+            "lugar": "Monumento",
+            "quien": "Gremio docente",
+            "tipo_medida": "Movilización",
+            "motivo": "Financiamiento universitario y presupuesto para casas de estudio",
+            "fuente": "https://11noticias.com/gremial/la-coad-confirmo-que-se-tomaran-los-examenes-en-la-unr_53949"
+        },
+        {
+            "es_evento_relevante": true,
+            "fecha": "2026-12-19",
+            "horario": "15:30",
+            "lugar": "Plaza de Mayo",
+            "quien": "La Autoconvocatoria para coordinar la bronca",
+            "tipo_medida": "Marcha",
+            "motivo": "Conmemoración de la rebelión popular de 2001 y oposición al gobierno de Milei, con perspectiva de huelga general",
+            "fuente": "https://www.laizquierdadiario.com/Convocan-a-marchar-a-Plaza-de-Mayo-este-19-de-diciembre, https://www.perfil.com/noticias/breaking-news/marcha-de-la-bronca-contra-milei-cuando-es-donde-sera-y-cuales-son-los-puntos-de-encuentro.phtml"
+        },
+        {
+            "es_evento_relevante": true,
             "fecha": "2026-12-21",
             "horario": "10:00",
-            "lugar": "No especificado",
+            "lugar": "Lugares de trabajo en todo el país",
             "quien": "CGT",
-            "tipo_medida": "Paro parcial",
-            "motivo": "Rechazo a situación salarial, paritarias, ataque a obras sociales, Fondo de Asistencia Laboral y despidos",
-            "fuente": "https://www.infobae.com/politica/2026/12/04/el-gobierno-multiplica-esfuerzos-para-aplacar-el-resurgimiento-de-conflictos-sociales-en-el-tramo-final-del-ano/, https://www.laizquierdadiario.com/Papa-Noel-no-existe-la-CGT-tampoco, https://elciudadanoweb.com/con-criticas-al-gobierno-la-cgt-definio-un-paro-de-4-horas-para-el-21-de-diciembre-sin-movilizacion/, https://www.conclusion.com.ar/gremiales/la-cgt-anuncio-un-paro-de-4-horas-para-el-proximo-21-de-diciembre-en-contra-de-las-politicas-economicas/12/2026/, https://www.inforegion.com.ar/2026/12/03/la-cgt-definio-un-parito-de-4-horas-para-el-21-de-diciembre-y-no-habra-movilizacion/"
+            "tipo_medida": "Paro",
+            "motivo": "Contra el ajuste económico, deterioro salarial, reforma laboral y desfinanciamiento de obras sociales",
+            "fuente": "https://estadodealerta.com.ar/la-cgt-convoco-a-una-jornada-nacional-de-protesta-el-21-de-diciembre-con-cuatro-horas-de-cese-de-actividades/, https://www.infobae.com/politica/2026/12/04/el-gobierno-multiplica-esfuerzos-para-aplacar-el-resurgimiento-de-conflictos-sociales-en-el-tramo-final-del-ano/, https://www.laizquierdadiario.com/Papa-Noel-no-existe-la-CGT-tampoco, https://elciudadanoweb.com/con-criticas-al-gobierno-la-cgt-definio-un-paro-de-4-horas-para-el-21-de-diciembre-sin-movilizacion/, https://www.conclusion.com.ar/gremiales/la-cgt-anuncio-un-paro-de-4-horas-para-el-proximo-21-de-diciembre-en-contra-de-las-politicas-economicas/12/2026/, https://www.inforegion.com.ar/2026/12/03/la-cgt-definio-un-parito-de-4-horas-para-el-21-de-diciembre-y-no-habra-movilizacion/"
         },
         {
             "es_evento_relevante": true,
@@ -19280,6 +19320,16 @@
             "tipo_medida": "Paro parcial",
             "motivo": "Rechazo a la política económica del gobierno, deterioro salarial, crisis del sistema de salud sindical y pérdida de empleos",
             "fuente": "https://www.conclusion.com.ar/gremiales/la-cgt-define-este-jueves-un-paro-nacional-de-hasta-cuatro-horas-para-mediados-de-diciembre/12/2026/"
+        },
+        {
+            "es_evento_relevante": true,
+            "fecha": "2027-01-01",
+            "horario": "No especificado",
+            "lugar": "No especificado",
+            "quien": "UnTER",
+            "tipo_medida": "Plenario Provincial",
+            "motivo": "Preparar el no inicio del ciclo escolar 2027 y definir medidas de fuerza contra salarios de miseria, precarización laboral y cierros educativos",
+            "fuente": "https://prensaobrera.com/sindicales/rio-negro-una-propuesta-de-pobreza-para-la-docencia-y-estatales-respondamos-con-paro-y-preparemos-el-no-inicio"
         },
         {
             "es_evento_relevante": true,
