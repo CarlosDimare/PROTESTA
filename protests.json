@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-12-05T14:51:05.824895-03:00",
+    "last_updated": "2026-12-05T20:47:41.608919-03:00",
     "events": [
         {
             "es_evento_relevante": true,
@@ -19235,11 +19235,21 @@
             "es_evento_relevante": true,
             "fecha": "2026-12-05",
             "horario": "18:00",
-            "lugar": "Plaza de la Cooperación, Mitre y Tucumán",
-            "quien": "Organizaciones políticas, sociales y sindicales",
-            "tipo_medida": "Manifestación",
-            "motivo": "Rechazo a la visita del presidente Javier Milei",
-            "fuente": "https://www.conclusion.com.ar/la-ciudad/habra-cortes-de-transito-en-la-zona-del-parque-espana-por-la-llegada-de-milei-que-calles-evitar/12/2026/"
+            "lugar": "Plaza de la Cooperación (Mitre y Tucumán), Rosario",
+            "quien": "Confederación Argentina de Trabajadores del Transporte (CATT) y organizaciones sociales",
+            "tipo_medida": "Marcha",
+            "motivo": "Repudio a la visita del presidente Javier Milei y actividades de La Libertad Avanza, vinculada a escándalos de corrupción y simbolismos antidemocráticos",
+            "fuente": "https://elciudadanoweb.com/los-hermanos-milei-llegan-a-rosario-para-un-acto-partidario-con-jovenes-libertarios-y-preparan-movilizacion-de-repudio/, https://www.conclusion.com.ar/la-ciudad/habra-cortes-de-transito-en-la-zona-del-parque-espana-por-la-llegada-de-milei-que-calles-evitar/12/2026/"
+        },
+        {
+            "es_evento_relevante": true,
+            "fecha": "2026-12-06",
+            "horario": "18:00",
+            "lugar": "Parque España, Rosario",
+            "quien": "CATT y organizaciones sociales",
+            "tipo_medida": "Marcha",
+            "motivo": "Repudio a la visita de Milei y al video polémico de jóvenes libertarios",
+            "fuente": "https://www.conclusion.com.ar/politica/con-la-polemica-por-un-video-de-convocatoria-y-una-movilizacion-de-rechazo-milei-vuelve-este-sabado-a-rosario/12/2026/"
         },
         {
             "es_evento_relevante": true,
