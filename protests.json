@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-12-05T05:49:55.808828-03:00",
+    "last_updated": "2026-12-05T14:51:05.824895-03:00",
     "events": [
         {
             "es_evento_relevante": true,
@@ -19233,6 +19233,26 @@
         },
         {
             "es_evento_relevante": true,
+            "fecha": "2026-12-05",
+            "horario": "18:00",
+            "lugar": "Plaza de la Cooperación, Mitre y Tucumán",
+            "quien": "Organizaciones políticas, sociales y sindicales",
+            "tipo_medida": "Manifestación",
+            "motivo": "Rechazo a la visita del presidente Javier Milei",
+            "fuente": "https://www.conclusion.com.ar/la-ciudad/habra-cortes-de-transito-en-la-zona-del-parque-espana-por-la-llegada-de-milei-que-calles-evitar/12/2026/"
+        },
+        {
+            "es_evento_relevante": true,
+            "fecha": "2026-12-09",
+            "horario": "No especificado",
+            "lugar": "Provincia de Buenos Aires",
+            "quien": "Federación de Educadores Bonaerenses (FEB)",
+            "tipo_medida": "Paro",
+            "motivo": "Rechazo a acuerdo paritario y reclamo de aumento salarial",
+            "fuente": "https://www.inforegion.com.ar/2026/12/05/un-gremio-docente-de-la-provincia-convoco-a-un-paro/"
+        },
+        {
+            "es_evento_relevante": true,
             "fecha": "2026-12-10",
             "horario": "No especificado",
             "lugar": "Patio interno 'Indio Solari' de la sede de la Facultad de Ciencias Sociales (UBA) en Constitución",
@@ -19295,11 +19315,11 @@
             "es_evento_relevante": true,
             "fecha": "2026-12-21",
             "horario": "10:00",
-            "lugar": "Lugares de trabajo",
+            "lugar": "Lugares de trabajo (fábricas, oficinas, establecimientos)",
             "quien": "Confederación General del Trabajo (CGT)",
-            "tipo_medida": "Paro",
-            "motivo": "Rechazo a las políticas económicas del Gobierno de Javier Milei, pérdida del poder adquisitivo de los salarios, dificultades en las negociaciones paritarias y situación de distintos sectores de la economía",
-            "fuente": "https://www.inforegion.com.ar/2026/12/04/ate-califico-de-insuficiente-el-paro-de-cuatro-horas-de-la-cgt-y-reclamo-una-huelga-general/, https://www.datagremial.com/informacion-general/la-cgt-confirmo-la-fecha-y-modalidad-del-proximo-paro-sera-de-4-horas-y-antes-de-navidad-202612317470"
+            "tipo_medida": "Paro parcial con asambleas",
+            "motivo": "Reclamos por salario real, empleo y seguridad social",
+            "fuente": "https://www.infobae.com/politica/2026/12/05/desde-la-cgt-defendieron-el-paro-de-cuatro-horas-aunque-admitieron-su-impacto-real/, https://www.inforegion.com.ar/2026/12/04/ate-califico-de-insuficiente-el-paro-de-cuatro-horas-de-la-cgt-y-reclamo-una-huelga-general/, https://www.datagremial.com/informacion-general/la-cgt-confirmo-la-fecha-y-modalidad-del-proximo-paro-sera-de-4-horas-y-antes-de-navidad-202612317470"
         },
         {
             "es_evento_relevante": true,
