@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-12-04T14:47:52.019479-03:00",
+    "last_updated": "2026-12-04T21:34:03.172380-03:00",
     "events": [
         {
             "es_evento_relevante": true,
@@ -19184,12 +19184,32 @@
         {
             "es_evento_relevante": true,
             "fecha": "2026-12-04",
+            "horario": "18:00",
+            "lugar": "Obelisco de Buenos Aires",
+            "quien": "Trabajadores del Hospital Garrahan y organizaciones solidarias (ATE-Garrahan, APyT, ALE, Ademys, Centro de Profesionales por los Derechos Humanos, comités de CABA y La Posta)",
+            "tipo_medida": "Marcha",
+            "motivo": "Defensa del Hospital Garrahan, las niñeces y contra despidos y suspensiones del gobierno de Milei y Lugones",
+            "fuente": "https://www.laizquierdadiario.com/Hospital-Garrahan-marcha-de-las-velas-al-Obelisco-contra-los-despidos-y-suspensiones"
+        },
+        {
+            "es_evento_relevante": true,
+            "fecha": "2026-12-04",
             "horario": "No especificado",
             "lugar": "La Merced",
             "quien": "Sindicato Aoma",
             "tipo_medida": "Movilización",
             "motivo": "Aumento salarial y condiciones laborales, incluyendo fin de precarización y reconocimiento de accidentes laborales",
             "fuente": "https://prensaobrera.com/sindicales/salta-acampe-y-conflicto-en-la-calera-de-la-merced"
+        },
+        {
+            "es_evento_relevante": true,
+            "fecha": "2026-12-05",
+            "horario": "10:00",
+            "lugar": "Cutral Có",
+            "quien": "Aten (oposición interna)",
+            "tipo_medida": "Asamblea/Movilización",
+            "motivo": "Rechazo a acuerdo salarial y denuncia de fraude en asamblea previa",
+            "fuente": "https://prensaobrera.com/sindicales/la-conduccion-tep-de-aten-intenta-imponer-el-acuerdo-mediante-asambleas-truchas"
         },
         {
             "es_evento_relevante": true,
@@ -19224,12 +19244,12 @@
         {
             "es_evento_relevante": true,
             "fecha": "2026-12-17",
-            "horario": "13:00",
+            "horario": "09:00",
             "lugar": "Plaza del Congreso, Buenos Aires",
-            "quien": "FATUN (Federación Argentina del Trabajador de las Universidades Nacionales)",
-            "tipo_medida": "Paro nacional y movilización",
-            "motivo": "Defensa de la universidad pública, salarios dignos para trabajadores nodocentes y oposición al proyecto de Presupuesto 2027",
-            "fuente": "https://www.datagremial.com/informacion-general/fatun-realizara-un-paro-y-se-movilizara-cuando-el-congreso-trate-el-presupuesto-2027-2026123980, https://micrositios.fatun.org.ar/2026/11/24/la-lucha-continua-por-los-salarios-y-la-salud-de-las-y-los-trabajadores-nodocentes-y-universitarios/"
+            "quien": "Coad, Apur, FATUN, Frente Sindical de Universidades Nacionales, Consejo Interuniversitario Nacional, Federación Universitaria Argentina",
+            "tipo_medida": "Paro y Movilización",
+            "motivo": "Rechazo al recorte presupuestario universitario y exigencia de mantener fondos elevados para el funcionamiento de universidades públicas",
+            "fuente": "https://elciudadanoweb.com/unr-sin-clases-el-17-de-diciembre-gremios-universitarios-vuelven-al-paro-en-reclamo-por-el-presupuesto-2027/, https://www.datagremial.com/informacion-general/fatun-realizara-un-paro-y-se-movilizara-cuando-el-congreso-trate-el-presupuesto-2027-2026123980, https://micrositios.fatun.org.ar/2026/11/24/la-lucha-continua-por-los-salarios-y-la-salud-de-las-y-los-trabajadores-nodocentes-y-universitarios/"
         },
         {
             "es_evento_relevante": true,
@@ -19275,21 +19295,21 @@
             "es_evento_relevante": true,
             "fecha": "2026-12-21",
             "horario": "10:00",
-            "lugar": "Lugares de trabajo en todo el país",
-            "quien": "CGT",
+            "lugar": "Lugares de trabajo",
+            "quien": "Confederación General del Trabajo (CGT)",
             "tipo_medida": "Paro",
-            "motivo": "Contra el ajuste económico, deterioro salarial, reforma laboral y desfinanciamiento de obras sociales",
-            "fuente": "https://estadodealerta.com.ar/la-cgt-convoco-a-una-jornada-nacional-de-protesta-el-21-de-diciembre-con-cuatro-horas-de-cese-de-actividades/, https://www.infobae.com/politica/2026/12/04/el-gobierno-multiplica-esfuerzos-para-aplacar-el-resurgimiento-de-conflictos-sociales-en-el-tramo-final-del-ano/, https://www.laizquierdadiario.com/Papa-Noel-no-existe-la-CGT-tampoco, https://elciudadanoweb.com/con-criticas-al-gobierno-la-cgt-definio-un-paro-de-4-horas-para-el-21-de-diciembre-sin-movilizacion/, https://www.conclusion.com.ar/gremiales/la-cgt-anuncio-un-paro-de-4-horas-para-el-proximo-21-de-diciembre-en-contra-de-las-politicas-economicas/12/2026/, https://www.inforegion.com.ar/2026/12/03/la-cgt-definio-un-parito-de-4-horas-para-el-21-de-diciembre-y-no-habra-movilizacion/"
+            "motivo": "Rechazo a las políticas económicas del Gobierno de Javier Milei, pérdida del poder adquisitivo de los salarios, dificultades en las negociaciones paritarias y situación de distintos sectores de la economía",
+            "fuente": "https://www.inforegion.com.ar/2026/12/04/ate-califico-de-insuficiente-el-paro-de-cuatro-horas-de-la-cgt-y-reclamo-una-huelga-general/, https://www.datagremial.com/informacion-general/la-cgt-confirmo-la-fecha-y-modalidad-del-proximo-paro-sera-de-4-horas-y-antes-de-navidad-202612317470"
         },
         {
             "es_evento_relevante": true,
             "fecha": "2026-12-21",
             "horario": "10:00",
-            "lugar": "Lugares de trabajo",
-            "quien": "Confederación General del Trabajo (CGT)",
-            "tipo_medida": "Paro parcial",
-            "motivo": "Rechazo a políticas económicas y laborales del Gobierno, incluyendo crisis sanitaria, intervención en paritarias y creación del Fondo de Asistencia Laboral (FAL)",
-            "fuente": "https://www.datagremial.com/informacion-general/la-cgt-confirmo-la-fecha-y-modalidad-del-proximo-paro-sera-de-4-horas-y-antes-de-navidad-202612317470"
+            "lugar": "Lugares de trabajo en todo el país",
+            "quien": "CGT",
+            "tipo_medida": "Paro",
+            "motivo": "Contra el ajuste económico, deterioro salarial, reforma laboral y desfinanciamiento de obras sociales",
+            "fuente": "https://estadodealerta.com.ar/la-cgt-convoco-a-una-jornada-nacional-de-protesta-el-21-de-diciembre-con-cuatro-horas-de-cese-de-actividades/, https://www.infobae.com/politica/2026/12/04/el-gobierno-multiplica-esfuerzos-para-aplacar-el-resurgimiento-de-conflictos-sociales-en-el-tramo-final-del-ano/, https://www.laizquierdadiario.com/Papa-Noel-no-existe-la-CGT-tampoco, https://elciudadanoweb.com/con-criticas-al-gobierno-la-cgt-definio-un-paro-de-4-horas-para-el-21-de-diciembre-sin-movilizacion/, https://www.conclusion.com.ar/gremiales/la-cgt-anuncio-un-paro-de-4-horas-para-el-proximo-21-de-diciembre-en-contra-de-las-politicas-economicas/12/2026/, https://www.inforegion.com.ar/2026/12/03/la-cgt-definio-un-parito-de-4-horas-para-el-21-de-diciembre-y-no-habra-movilizacion/"
         },
         {
             "es_evento_relevante": true,
@@ -19506,11 +19526,11 @@
             "es_evento_relevante": true,
             "fecha": "No especificado",
             "horario": "14:00",
-            "lugar": "No especificado",
-            "quien": "Frente de Sindicatos Unidos (FreSU)",
-            "tipo_medida": "Paro general",
-            "motivo": "Defensa del salario mínimo y oposición a las políticas económicas del Gobierno de Javier Milei",
-            "fuente": "https://www.datagremial.com/informacion-general/para-el-fresu-milei-no-va-a-dejar-de-atacar-a-la-clase-trabajadora-y-pidio-como-respuesta-un-paro-nacional-202611199120, https://estadodealerta.com.ar/aeronauticos-protestaron-contra-joy-airline-cuestionando-los-antecedentes-de-uno-de-sus-socios/, https://www.datagremial.com/informacion-general/fatun-cumplio-su-tercer-paro-de-su-nuevo-plan-de-lucha-necesitamos-un-incremento-salarial-202611161770, https://www.laizquierdadiario.com/Como-armamos-una-huelga-general-desde-abajo, https://www.datagremial.com/informacion-general/atilra-anuncio-una-movilizacion-por-sancor-y-exigio-una-resolucion-definitiva-de-la-quiebra-piensen-en-la-gente-2026111619360, https://estadodealerta.com.ar/la-mesa-sindical-denuncio-que-el-dato-de-inflacion-de-octubre-es-un-dibujo-y-reclamo-un-aumento-del-35-de-salarios-y-jubilaciones/, https://www.inforegion.com.ar/2026/11/16/tercer-paro-de-fatun-en-noviembre-por-financiamiento-de-universidades/, https://www.infogremiales.com.ar/hoy-el-fresu-denunciara-cara-a-cara-al-estado-argentino-en-la-cidh-por-la-reforma-laboral-regresiva-y-por-la-represion/"
+            "lugar": "Organismos públicos afectados",
+            "quien": "Asociación Trabajadores del Estado (ATE)",
+            "tipo_medida": "Movilización",
+            "motivo": "Contra el ajuste del Gobierno nacional, despidos, reforma laboral y pérdida del poder adquisitivo",
+            "fuente": "https://www.datagremial.com/informacion-general/aguiar-fulmino-la-huelga-convocada-por-la-cgt-parar-4-horas-en-los-lugares-de-trabajo-y-sin-movilizacion-es-una-medida-ridicula-202612413520, https://www.datagremial.com/informacion-general/para-el-fresu-milei-no-va-a-dejar-de-atacar-a-la-clase-trabajadora-y-pidio-como-respuesta-un-paro-nacional-202611199120, https://estadodealerta.com.ar/aeronauticos-protestaron-contra-joy-airline-cuestionando-los-antecedentes-de-uno-de-sus-socios/, https://www.datagremial.com/informacion-general/fatun-cumplio-su-tercer-paro-de-su-nuevo-plan-de-lucha-necesitamos-un-incremento-salarial-202611161770, https://www.laizquierdadiario.com/Como-armamos-una-huelga-general-desde-abajo, https://www.datagremial.com/informacion-general/atilra-anuncio-una-movilizacion-por-sancor-y-exigio-una-resolucion-definitiva-de-la-quiebra-piensen-en-la-gente-2026111619360, https://estadodealerta.com.ar/la-mesa-sindical-denuncio-que-el-dato-de-inflacion-de-octubre-es-un-dibujo-y-reclamo-un-aumento-del-35-de-salarios-y-jubilaciones/, https://www.inforegion.com.ar/2026/11/16/tercer-paro-de-fatun-en-noviembre-por-financiamiento-de-universidades/, https://www.infogremiales.com.ar/hoy-el-fresu-denunciara-cara-a-cara-al-estado-argentino-en-la-cidh-por-la-reforma-laboral-regresiva-y-por-la-represion/, https://www.infobae.com/politica/2026/10/03/sigue-la-motosierra-el-gobierno-prepara-un-decreto-con-un-plan-de-retiros-voluntarios-para-empleados-publicos/, https://www.conclusion.com.ar/gremiales/ate-cuestiono-el-ajuste-del-gobierno-rechazo-las-cifras-oficiales-de-despidos-y-advirtio-por-un-nuevo-paro-nacional/07/2026/, https://elciudadanoweb.com/tras-el-dato-de-inflacion-en-ascenso-desde-ate-culparon-al-gobierno-de-milei-es-el-artifice-de-una-pesadilla-economica/, https://www.laizquierdadiario.com/Fuera-el-imperialismo-yanqui-de-Venezuela-Por-la-movilizacion-continental-e-internacional-contra-la, https://www.laizquierdadiario.com/Multitudinaria-marcha-Bolivia-no-se-vende, https://www.datagremial.com/informacion-general/la-clate-condeno-la-invasion-de-estados-unidos-contra-venezuela-y-llamo-a-la-movilizacion-regional-20261318430, https://estadodealerta.com.ar/mesa-sindical-ironiza-las-mediciones-del-indec-gobierno-mentime-con-la-inflacion-el-dibujo-oficial/, https://www.laizquierdadiario.com/La-Justicia-anulo-el-Protocolo-Antipiquetes-por-ilegal-y-lo-resucito-en-24-horas, https://otrasvoceseneducacion.org/archivos/tag/dirigentes-sindicales, https://www.infobae.com/politica/2025/11/28/ate-convoco-a-un-paro-nacional-y-movilizacion-para-el-dia-en-que-se-trate-la-reforma-laboral/, https://www.pagina12.com.ar/856885-con-un-fuerte-operativo-policial-jubilados-y-jubiladas-vuelv, https://www.infobae.com/politica/2025/04/09/el-mapa-de-la-marcha-de-la-cgt-movimientos-sociales-y-piqueteros-en-apoyo-a-los-reclamos-de-los-jubilados-y-contra-el-gobierno/"
         },
         {
             "es_evento_relevante": true,
@@ -19531,16 +19551,6 @@
             "tipo_medida": "Movilización",
             "motivo": "Reapertura de paritarias y eliminación de las sanciones a los 26 trabajadores",
             "fuente": "https://www.laizquierdadiario.com/Rio-Gallegos-marcharon-los-trabajadores-de-la-salud-publica-sancionados-por-Claudio-Vidal, https://asturgalicia.net/2013/05/08/el-alcalde-reitera-su-apoyo-a-la-protesta-de-los-trabajadores-de-santa-barbara/"
-        },
-        {
-            "es_evento_relevante": true,
-            "fecha": "No especificado",
-            "horario": "17:00",
-            "lugar": "Organismos públicos afectados",
-            "quien": "ATE (Asociación de Trabajadores del Estado)",
-            "tipo_medida": "Medidas de fuerza",
-            "motivo": "Rechazo a despidos encubiertos y achique del Estado",
-            "fuente": "https://www.infobae.com/politica/2026/10/03/sigue-la-motosierra-el-gobierno-prepara-un-decreto-con-un-plan-de-retiros-voluntarios-para-empleados-publicos/, https://www.conclusion.com.ar/gremiales/ate-cuestiono-el-ajuste-del-gobierno-rechazo-las-cifras-oficiales-de-despidos-y-advirtio-por-un-nuevo-paro-nacional/07/2026/, https://elciudadanoweb.com/tras-el-dato-de-inflacion-en-ascenso-desde-ate-culparon-al-gobierno-de-milei-es-el-artifice-de-una-pesadilla-economica/, https://www.laizquierdadiario.com/Fuera-el-imperialismo-yanqui-de-Venezuela-Por-la-movilizacion-continental-e-internacional-contra-la, https://www.laizquierdadiario.com/Multitudinaria-marcha-Bolivia-no-se-vende, https://www.datagremial.com/informacion-general/la-clate-condeno-la-invasion-de-estados-unidos-contra-venezuela-y-llamo-a-la-movilizacion-regional-20261318430, https://estadodealerta.com.ar/mesa-sindical-ironiza-las-mediciones-del-indec-gobierno-mentime-con-la-inflacion-el-dibujo-oficial/, https://www.laizquierdadiario.com/La-Justicia-anulo-el-Protocolo-Antipiquetes-por-ilegal-y-lo-resucito-en-24-horas, https://otrasvoceseneducacion.org/archivos/tag/dirigentes-sindicales, https://www.infobae.com/politica/2025/11/28/ate-convoco-a-un-paro-nacional-y-movilizacion-para-el-dia-en-que-se-trate-la-reforma-laboral/, https://www.pagina12.com.ar/856885-con-un-fuerte-operativo-policial-jubilados-y-jubiladas-vuelv, https://www.infobae.com/politica/2025/04/09/el-mapa-de-la-marcha-de-la-cgt-movimientos-sociales-y-piqueteros-en-apoyo-a-los-reclamos-de-los-jubilados-y-contra-el-gobierno/"
         },
         {
             "es_evento_relevante": true,
