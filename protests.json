@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-12-07T11:44:10.236114-03:00",
+    "last_updated": "2026-12-08T01:06:36.536890-03:00",
     "events": [
         {
             "es_evento_relevante": true,
@@ -19270,6 +19270,16 @@
             "tipo_medida": "Homenaje institucional",
             "motivo": "Homenaje a Mario Roberto Santucho en el marco del Día Internacional de los Derechos Humanos y aniversario de la recuperación de la democracia",
             "fuente": "https://elciudadanoweb.com/marcha-atras-la-uba-suspendio-el-homenaje-a-mario-santucho/"
+        },
+        {
+            "es_evento_relevante": true,
+            "fecha": "2026-12-11",
+            "horario": "10:00",
+            "lugar": "Palacio Unzué, barrio La Perla, Mar del Plata",
+            "quien": "Unión de Trabajadores del Turismo, Hotelería y Gastronomía de la República Argentina (UTHGRA) - Seccional Mar del Plata",
+            "tipo_medida": "Marcha",
+            "motivo": "Exigir cumplimiento de medida judicial para certificar autoridades del sindicato y homologar aumento salarial pendiente desde hace 8 meses",
+            "fuente": "https://www.infobae.com/politica/2026/12/07/alerta-en-el-gobierno-milei-y-pettovello-viajaran-a-mar-del-plata-y-barrionuevo-los-recibira-con-una-protesta/"
         },
         {
             "es_evento_relevante": true,
