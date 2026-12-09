@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-12-08T22:47:35.886533-03:00",
+    "last_updated": "2026-12-09T11:13:51.281881-03:00",
     "events": [
         {
             "es_evento_relevante": true,
@@ -19283,6 +19283,16 @@
         },
         {
             "es_evento_relevante": true,
+            "fecha": "2026-12-09",
+            "horario": "No especificado",
+            "lugar": "Rosario",
+            "quien": "CGT nacional y Rosario (con apoyo de Sindicato de la Alimentación, Sadop, Sindicato del Correo, Suteryh, Sindicato del Seguro, Sindicato de Trabajadores Químicos)",
+            "tipo_medida": "Paro y medidas de fuerza",
+            "motivo": "Repudio a políticas del gobierno nacional que causan empobrecimiento salarial, pérdida de empleos y cierre de industrias",
+            "fuente": "https://www.conclusion.com.ar/gremiales/la-cgt-rosario-endurece-el-tono-y-suma-respaldo-al-paro-con-fuertes-criticas-al-gobierno/12/2026/"
+        },
+        {
+            "es_evento_relevante": true,
             "fecha": "2026-12-10",
             "horario": "16:00",
             "lugar": "Ministerio de Salud de la Nación (concentración) y Plaza de Mayo (culminación)",
@@ -19310,6 +19320,16 @@
             "tipo_medida": "Marcha",
             "motivo": "Exigir cumplimiento de medida judicial para certificar autoridades del sindicato y homologar aumento salarial pendiente desde hace 8 meses",
             "fuente": "https://www.infobae.com/politica/2026/12/07/alerta-en-el-gobierno-milei-y-pettovello-viajaran-a-mar-del-plata-y-barrionuevo-los-recibira-con-una-protesta/"
+        },
+        {
+            "es_evento_relevante": true,
+            "fecha": "2026-12-15",
+            "horario": "No especificado",
+            "lugar": "No especificado",
+            "quien": "11noticias",
+            "tipo_medida": "Paro parcial",
+            "motivo": "Reclamo laboral no especificado",
+            "fuente": "https://11noticias.com/nacionales/ate-anuncio-paros-en-aeropuertos-de-todo-el-pais-y-podrian-verse-afectados-los-vuelos-durante-las-fiestas_54027"
         },
         {
             "es_evento_relevante": true,
