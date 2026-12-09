@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-12-08T12:16:09.698098-03:00",
+    "last_updated": "2026-12-08T22:47:35.886533-03:00",
     "events": [
         {
             "es_evento_relevante": true,
@@ -19260,6 +19260,16 @@
             "tipo_medida": "Paro",
             "motivo": "Reclamo por mejora salarial y atención de problemas en IOMA e IPS",
             "fuente": "https://www.datagremial.com/paritarias/la-federacion-de-educadores-bonaerenses-convoco-un-paro-para-el-9-de-diciembre-habra-tres-dias-sin-clases-20261251000, https://www.inforegion.com.ar/2026/12/05/un-gremio-docente-de-la-provincia-convoco-a-un-paro/"
+        },
+        {
+            "es_evento_relevante": true,
+            "fecha": "2026-12-09",
+            "horario": "10:00",
+            "lugar": "Sede del Consejo Federal de Educación (CFE)",
+            "quien": "Cinco gremios docentes (UDA, CTERA, CEA, SADOP, AMET)",
+            "tipo_medida": "Movilización",
+            "motivo": "Rechazo a la agenda unilateral del CFE y reclamo por salarios deteriorados y financiamiento educativo",
+            "fuente": "https://www.conclusion.com.ar/gremiales/con-recortes-presupuestarios-bajos-salarios-y-paritarias-frenadas-gremios-docentes-advirtieron-que-peligra-el-inicio-de-clases-2027/12/2026/"
         },
         {
             "es_evento_relevante": true,
