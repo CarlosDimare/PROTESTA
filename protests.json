@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-12-09T11:13:51.281881-03:00",
+    "last_updated": "2026-12-10T02:36:43.970175-03:00",
     "events": [
         {
             "es_evento_relevante": true,
@@ -19294,6 +19294,16 @@
         {
             "es_evento_relevante": true,
             "fecha": "2026-12-10",
+            "horario": "15:30",
+            "lugar": "Plaza de Mayo",
+            "quien": "Madres de Plaza de Mayo-Línea Fundadora y Red de Hermanxs de Desaparecidxs",
+            "tipo_medida": "Marcha",
+            "motivo": "Contra la Ley Antiterrorista y por la aparición con vida de los desaparecidos, en defensa del derecho a la protesta social",
+            "fuente": "https://www.anred.org/46-a-marcha-de-la-resistencia-organizarse-y-luchar-no-son-delito/"
+        },
+        {
+            "es_evento_relevante": true,
+            "fecha": "2026-12-10",
             "horario": "16:00",
             "lugar": "Ministerio de Salud de la Nación (concentración) y Plaza de Mayo (culminación)",
             "quien": "PTS, Hospital Garrahan, trabajadores del Subte, GPS-Aerolíneas y colectivos de derechos humanos",
@@ -19324,6 +19334,36 @@
         {
             "es_evento_relevante": true,
             "fecha": "2026-12-15",
+            "horario": "17:00",
+            "lugar": "Estación San Pedrito, Línea A (cabecera)",
+            "quien": "Asociación Gremial de Trabajadores del Subte y Premetro (AGTSyP)",
+            "tipo_medida": "Movilización",
+            "motivo": "Protesta por descuentos salariales injustificados y liquidaciones incorrectas de haberes, exigir reintegro, pago completo y cese de persecución laboral",
+            "fuente": "https://www.inforegion.com.ar/2026/12/09/paro-de-subte-liberaran-los-molinetes-de-la-linea-a-este-miercoles-y-se-podra-viajar-gratis/"
+        },
+        {
+            "es_evento_relevante": true,
+            "fecha": "2026-12-15",
+            "horario": "No especificado",
+            "lugar": "Aeropuertos de todo el país",
+            "quien": "Asociación Trabajadores del Estado (ATE)",
+            "tipo_medida": "Paro",
+            "motivo": "Reapertura de paritarias en ANAC, salarios congelados desde diciembre 2025, y reclamo por fondos para servicios aeroportuarios y distribución de tasas",
+            "fuente": "https://www.conclusion.com.ar/gremiales/ate-ira-al-paro-del-15-al-31-de-diciembre-en-24-aeropuertos-por-salarios-paritarias-y-fondos-para-la-aviacion-civil/12/2026/"
+        },
+        {
+            "es_evento_relevante": true,
+            "fecha": "2026-12-15",
+            "horario": "No especificado",
+            "lugar": "Aeródromos de ANAC a nivel nacional",
+            "quien": "ATE-ANAC",
+            "tipo_medida": "Paro",
+            "motivo": "Reclamos salariales (congelamiento desde diciembre 2025) y distribución de fondos de la tasa aeroportuaria",
+            "fuente": "https://www.datagremial.com/informacion-general/ate-ratifico-las-protestas-en-la-anac-exigen-una-instancia-de-dialogo-urgente-y-concreta-202612916370"
+        },
+        {
+            "es_evento_relevante": true,
+            "fecha": "2026-12-15",
             "horario": "No especificado",
             "lugar": "No especificado",
             "quien": "11noticias",
@@ -19340,6 +19380,16 @@
             "tipo_medida": "Paro y Movilización",
             "motivo": "Rechazo al recorte presupuestario universitario y exigencia de mantener fondos elevados para el funcionamiento de universidades públicas",
             "fuente": "https://elciudadanoweb.com/unr-sin-clases-el-17-de-diciembre-gremios-universitarios-vuelven-al-paro-en-reclamo-por-el-presupuesto-2027/, https://www.datagremial.com/informacion-general/fatun-realizara-un-paro-y-se-movilizara-cuando-el-congreso-trate-el-presupuesto-2027-2026123980, https://micrositios.fatun.org.ar/2026/11/24/la-lucha-continua-por-los-salarios-y-la-salud-de-las-y-los-trabajadores-nodocentes-y-universitarios/"
+        },
+        {
+            "es_evento_relevante": true,
+            "fecha": "2026-12-17",
+            "horario": "No especificado",
+            "lugar": "Congreso de la Nación",
+            "quien": "APUR (Asociación del Personal de la Universidad Nacional de Rosario) y FATUN (Federación Argentina del Trabajador de las Universidades Nacionales) con 54 organizaciones sindicales",
+            "tipo_medida": "Paro y Movilización",
+            "motivo": "Defensa del financiamiento universitario (Artículo 11 del Presupuesto 2027) y salarios dignos para trabajadores no docentes de universidades nacionales",
+            "fuente": "https://www.conclusion.com.ar/gremiales/trabajadores-no-docentes-de-la-unr-paran-el-17-de-diciembre-y-marcharan-al-congreso/12/2026/"
         },
         {
             "es_evento_relevante": true,
@@ -19440,6 +19490,16 @@
             "tipo_medida": "Plenario Provincial",
             "motivo": "Preparar el no inicio del ciclo escolar 2027 y definir medidas de fuerza contra salarios de miseria, precarización laboral y cierros educativos",
             "fuente": "https://prensaobrera.com/sindicales/rio-negro-una-propuesta-de-pobreza-para-la-docencia-y-estatales-respondamos-con-paro-y-preparemos-el-no-inicio"
+        },
+        {
+            "es_evento_relevante": true,
+            "fecha": "2027-01-05",
+            "horario": "10:00",
+            "lugar": "Parque Lezama",
+            "quien": "Colectivo ciudadano",
+            "tipo_medida": "Movilización",
+            "motivo": "Reclamos ciudadanos",
+            "fuente": "https://prensaobrera.com/seccion/movimiento-piquetero"
         },
         {
             "es_evento_relevante": true,
