@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-12-10T02:36:43.970175-03:00",
+    "last_updated": "2026-12-10T18:52:11.700916-03:00",
     "events": [
         {
             "es_evento_relevante": true,
@@ -19300,6 +19300,16 @@
             "tipo_medida": "Marcha",
             "motivo": "Contra la Ley Antiterrorista y por la aparición con vida de los desaparecidos, en defensa del derecho a la protesta social",
             "fuente": "https://www.anred.org/46-a-marcha-de-la-resistencia-organizarse-y-luchar-no-son-delito/"
+        },
+        {
+            "es_evento_relevante": true,
+            "fecha": "2026-12-10",
+            "horario": "16:00",
+            "lugar": "Ministerio de Salud de la Nación, avenida 9 de Julio 1925",
+            "quien": "Organizaciones sociales, políticas, sindicales y de derechos humanos",
+            "tipo_medida": "Marcha",
+            "motivo": "Por la libertad de Milton Tolomeo y Eneas Gallo, contra la criminalización de la protesta y en solidaridad con trabajadores despedidos y perseguidos, y contra la Ley Antiterrorista",
+            "fuente": "https://www.anred.org/luchar-no-es-delito-marcha-a-plaza-de-mayo-y-festival-en-lanus-por-la-libertad-de-milton-y-eneas/"
         },
         {
             "es_evento_relevante": true,
