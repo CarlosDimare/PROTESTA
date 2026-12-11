@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-12-10T18:52:11.700916-03:00",
+    "last_updated": "2026-12-11T08:25:56.933306-03:00",
     "events": [
         {
             "es_evento_relevante": true,
@@ -19343,6 +19343,16 @@
         },
         {
             "es_evento_relevante": true,
+            "fecha": "2026-12-11",
+            "horario": "15:00",
+            "lugar": "Plaza de Mayo",
+            "quien": "Trabajadores del Garrahan (Junta Interna ATE Garrahan y Apyt)",
+            "tipo_medida": "Marcha",
+            "motivo": "Contra cesantías y suspensiones, y para sumarse a la Marcha de la resistencia",
+            "fuente": "https://prensaobrera.com/libertades-democraticas/la-marcha-de-la-resistencia-denuncio-la-represion-y-la-persecucion-a-los-luchadores"
+        },
+        {
+            "es_evento_relevante": true,
             "fecha": "2026-12-15",
             "horario": "17:00",
             "lugar": "Estación San Pedrito, Línea A (cabecera)",
@@ -19440,6 +19450,16 @@
             "tipo_medida": "Marcha",
             "motivo": "Conmemoración de la rebelión popular de 2001 y oposición al gobierno de Milei, con perspectiva de huelga general",
             "fuente": "https://www.laizquierdadiario.com/Convocan-a-marchar-a-Plaza-de-Mayo-este-19-de-diciembre, https://www.perfil.com/noticias/breaking-news/marcha-de-la-bronca-contra-milei-cuando-es-donde-sera-y-cuales-son-los-puntos-de-encuentro.phtml"
+        },
+        {
+            "es_evento_relevante": true,
+            "fecha": "2026-12-19",
+            "horario": "No especificado",
+            "lugar": "Calle Avellaneda y Presidente Perón, Rosario",
+            "quien": "Corriente Clasista y Combativa con fuerzas gremiales y sociales adherentes",
+            "tipo_medida": "Marcha",
+            "motivo": "Denunciar la represión policial del 9 de diciembre y la impunidad, reivindicar la movilización popular contra el gobierno hambreador",
+            "fuente": "https://elciudadanoweb.com/gremios-iran-a-la-justica-por-la-represion-policial-en-el-acto-de-milei-y-anunciaron-una-marcha-para-el-19-de-diciembre/"
         },
         {
             "es_evento_relevante": true,
