@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-12-11T08:25:56.933306-03:00",
+    "last_updated": "2026-12-12T02:06:38.358708-03:00",
     "events": [
         {
             "es_evento_relevante": true,
@@ -19335,6 +19335,16 @@
             "es_evento_relevante": true,
             "fecha": "2026-12-11",
             "horario": "10:00",
+            "lugar": "Palacio Unzué, Mar del Plata",
+            "quien": "UTHGRA Mar del Plata",
+            "tipo_medida": "Movilización",
+            "motivo": "Reclamo por certificación de autoridades de la entidad gastronómica y oposición al vaciamiento social del gobierno en el Palacio Unzué",
+            "fuente": "https://www.datagremial.com/informacion-general/milei-llega-a-mar-del-plata-para-inaugurar-un-centro-de-capacitacion-lo-espera-una-gran-protesta-sindical-202612111030"
+        },
+        {
+            "es_evento_relevante": true,
+            "fecha": "2026-12-11",
+            "horario": "10:00",
             "lugar": "Palacio Unzué, barrio La Perla, Mar del Plata",
             "quien": "Unión de Trabajadores del Turismo, Hotelería y Gastronomía de la República Argentina (UTHGRA) - Seccional Mar del Plata",
             "tipo_medida": "Marcha",
@@ -19353,6 +19363,26 @@
         },
         {
             "es_evento_relevante": true,
+            "fecha": "2026-12-12",
+            "horario": "10:00",
+            "lugar": "Sede de Suteba La Matanza",
+            "quien": "Seccionales combativas de Suteba La Matanza",
+            "tipo_medida": "Movilización",
+            "motivo": "Exigir devolución de descuentos por paros y defender el derecho a huelga",
+            "fuente": "https://www.laizquierdadiario.com/Kicillof-desconto-a-la-docencia-bonaerense-el-paro-nacional-por-el-asesinato-de-la-maestra-rural"
+        },
+        {
+            "es_evento_relevante": true,
+            "fecha": "2026-12-15",
+            "horario": "00:00",
+            "lugar": "Aeropuertos de todo el país",
+            "quien": "Asociación Trabajadores del Estado (ATE)",
+            "tipo_medida": "Movilización",
+            "motivo": "Reclamo salarial y presupuestario por paritaria no convocada desde noviembre de 2023, ítems extraparitarios congelados y asignación presupuestaria insuficiente de la tasa aérea",
+            "fuente": "https://www.conclusion.com.ar/gremiales/ate-confirma-como-funcionaran-los-24-aeropuertos-afectados-por-el-paro-del-15-al-31-de-diciembre/12/2026/, https://www.conclusion.com.ar/gremiales/ate-ira-al-paro-del-15-al-31-de-diciembre-en-24-aeropuertos-por-salarios-paritarias-y-fondos-para-la-aviacion-civil/12/2026/"
+        },
+        {
+            "es_evento_relevante": true,
             "fecha": "2026-12-15",
             "horario": "17:00",
             "lugar": "Estación San Pedrito, Línea A (cabecera)",
@@ -19360,16 +19390,6 @@
             "tipo_medida": "Movilización",
             "motivo": "Protesta por descuentos salariales injustificados y liquidaciones incorrectas de haberes, exigir reintegro, pago completo y cese de persecución laboral",
             "fuente": "https://www.inforegion.com.ar/2026/12/09/paro-de-subte-liberaran-los-molinetes-de-la-linea-a-este-miercoles-y-se-podra-viajar-gratis/"
-        },
-        {
-            "es_evento_relevante": true,
-            "fecha": "2026-12-15",
-            "horario": "No especificado",
-            "lugar": "Aeropuertos de todo el país",
-            "quien": "Asociación Trabajadores del Estado (ATE)",
-            "tipo_medida": "Paro",
-            "motivo": "Reapertura de paritarias en ANAC, salarios congelados desde diciembre 2025, y reclamo por fondos para servicios aeroportuarios y distribución de tasas",
-            "fuente": "https://www.conclusion.com.ar/gremiales/ate-ira-al-paro-del-15-al-31-de-diciembre-en-24-aeropuertos-por-salarios-paritarias-y-fondos-para-la-aviacion-civil/12/2026/"
         },
         {
             "es_evento_relevante": true,
@@ -19455,11 +19475,11 @@
             "es_evento_relevante": true,
             "fecha": "2026-12-19",
             "horario": "No especificado",
-            "lugar": "Calle Avellaneda y Presidente Perón, Rosario",
-            "quien": "Corriente Clasista y Combativa con fuerzas gremiales y sociales adherentes",
+            "lugar": "Avellaneda y Presidente Perón, Rosario",
+            "quien": "CATT, Corriente Clasista y Combativa, Movimiento Evita y organizaciones gremiales y sociales",
             "tipo_medida": "Marcha",
-            "motivo": "Denunciar la represión policial del 9 de diciembre y la impunidad, reivindicar la movilización popular contra el gobierno hambreador",
-            "fuente": "https://elciudadanoweb.com/gremios-iran-a-la-justica-por-la-represion-policial-en-el-acto-de-milei-y-anunciaron-una-marcha-para-el-19-de-diciembre/"
+            "motivo": "Repudio a la represión policial, denuncia de impunidad y rechazo al gobierno de Milei",
+            "fuente": "https://elciudadanoweb.com/gremios-iran-a-la-justicia-por-la-represion-policial-en-el-acto-de-milei-y-anunciaron-una-marcha-para-el-19-de-diciembre/, https://elciudadanoweb.com/gremios-iran-a-la-justica-por-la-represion-policial-en-el-acto-de-milei-y-anunciaron-una-marcha-para-el-19-de-diciembre/"
         },
         {
             "es_evento_relevante": true,
@@ -19480,6 +19500,16 @@
             "tipo_medida": "Paro parcial con asambleas",
             "motivo": "Reclamos por salario real, empleo y seguridad social",
             "fuente": "https://www.infobae.com/politica/2026/12/05/desde-la-cgt-defendieron-el-paro-de-cuatro-horas-aunque-admitieron-su-impacto-real/, https://www.inforegion.com.ar/2026/12/04/ate-califico-de-insuficiente-el-paro-de-cuatro-horas-de-la-cgt-y-reclamo-una-huelga-general/, https://www.datagremial.com/informacion-general/la-cgt-confirmo-la-fecha-y-modalidad-del-proximo-paro-sera-de-4-horas-y-antes-de-navidad-202612317470"
+        },
+        {
+            "es_evento_relevante": true,
+            "fecha": "2026-12-21",
+            "horario": "18:00",
+            "lugar": "Plaza Pringles (convergencia en intersección Córdoba y Paraguay)",
+            "quien": "Intersindical Rosario (Sadop, Luz y Fuerza, La Bancaria, Judiciales de Santa Fe, Sindicato de Correo de Rosario, ATSA Rosario y Norte)",
+            "tipo_medida": "Movilización",
+            "motivo": "Defender el empleo, fortalecer el entramado industrial local y garantizar prestaciones sanitarias frente al escenario económico-productivo",
+            "fuente": "https://www.conclusion.com.ar/gremiales/la-intersindical-rosario-se-movilizara-el-21-de-diciembre-bajo-la-consigna-salud-produccion-y-trabajo-una-misma-lucha/12/2026/"
         },
         {
             "es_evento_relevante": true,
