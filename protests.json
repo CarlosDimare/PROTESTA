@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-12-12T17:32:59.180512-03:00",
+    "last_updated": "2026-12-13T06:10:22.553109-03:00",
     "events": [
         {
             "es_evento_relevante": true,
@@ -19373,6 +19373,26 @@
         },
         {
             "es_evento_relevante": true,
+            "fecha": "2026-12-13",
+            "horario": "No especificado",
+            "lugar": "Provincia de Buenos Aires",
+            "quien": "Suteba - Lista Multicolor y seccionales docentes",
+            "tipo_medida": "Paro/Corte",
+            "motivo": "Rechazo a descuentos salariales por paros, devolución de días caídos y reclamo de salario base de $1.700.000 indexado",
+            "fuente": "https://prensaobrera.com/sindicales/descuentos-masivos-contra-la-docencia-kicillof-abanderado-en-la-ofensiva-contra-el-derecho-de-huelga"
+        },
+        {
+            "es_evento_relevante": true,
+            "fecha": "2026-12-14",
+            "horario": "No especificado",
+            "lugar": "Plaza del Soldado, Santa Fe",
+            "quien": "Foro contra la Impunidad y por la Justicia de Santa Fe",
+            "tipo_medida": "Acto",
+            "motivo": "Denuncia de vulneraciones de derechos humanos en la actualidad, políticas del gobierno nacional, y apoyo a presos políticos",
+            "fuente": "https://elciudadanoweb.com/a-45-anos-de-la-marcha-de-la-resistencia-por-la-democracia-y-los-derechos-humanos/"
+        },
+        {
+            "es_evento_relevante": true,
             "fecha": "2026-12-15",
             "horario": "00:00",
             "lugar": "Aeropuertos de todo el país",
@@ -19474,6 +19494,16 @@
         {
             "es_evento_relevante": true,
             "fecha": "2026-12-19",
+            "horario": "La hora de inicio del evento de protesta es **15:30**.\n\n**Explicación:**  \nEl texto indica que la concentración central en Plaza Congreso (considerada el inicio principal del evento) comienza a las **15:30**. Aunque existen otras concentraciones paralelicas (como en Avenida de Mayo y San José, o Avenida de Mayo y Callao, desde las 15:00), la convocatoria principal y detallada se establece a las 15:30 en Plaza Congreso. La marcha hacia Plaza de Mayo comienza a las 16:00, pero el evento inicia con la concentración a las 15:30.",
+            "lugar": "Frente al Unzué (antiguo asilo)",
+            "quien": "Frente de Lucha Piquetero (Polo Obrero, Buel, MTR-pecs, Cuba.MTR, A Trabajar), CGT, CTA, Gastronómicos en lucha",
+            "tipo_medida": "Movilización",
+            "motivo": "Conmemoración del Argentinazo y reivindicaciones obreras populares contra políticas de ajuste de Milei",
+            "fuente": "https://prensaobrera.com/politicas/mar-del-plata-masivo-repudio-a-la-presencia-de-milei, https://www.infobae.com/politica/2026/09/19/que-dice-el-documento-que-se-leera-en-la-marcha-de-la-bronca-organizada-por-la-izquierda/"
+        },
+        {
+            "es_evento_relevante": true,
+            "fecha": "2026-12-19",
             "horario": "No especificado",
             "lugar": "Avellaneda y Presidente Perón, Rosario",
             "quien": "CATT, Corriente Clasista y Combativa, Movimiento Evita y organizaciones gremiales y sociales",
@@ -19487,9 +19517,9 @@
             "horario": "08:00",
             "lugar": "General (todo el país)",
             "quien": "CGT",
-            "tipo_medida": "Paro",
-            "motivo": "Contra las políticas de ajuste del gobierno de Milei, incluyendo la reforma laboral y la Ley Bases",
-            "fuente": "https://www.laizquierdadiario.com/La-CGT-defiende-su-vergonzoso-paro-de-cuatro-horas-El-Gobierno-no-quiere-dialogar, https://www.infobae.com/politica/2026/12/06/la-proxima-protesta-de-la-cgt-agita-el-debate-entre-los-gremios-del-transporte-mientras-otros-sectores-anticipan-medidas-mas-amplias/, https://estadodealerta.com.ar/la-cgt-convoco-a-una-jornada-nacional-de-protesta-el-21-de-diciembre-con-cuatro-horas-de-cese-de-actividades/, https://www.infobae.com/politica/2026/12/04/el-gobierno-multiplica-esfuerzos-para-aplacar-el-resurgimiento-de-conflictos-sociales-en-el-tramo-final-del-ano/, https://www.laizquierdadiario.com/Papa-Noel-no-existe-la-CGT-tampoco, https://elciudadanoweb.com/con-criticas-al-gobierno-la-cgt-definio-un-paro-de-4-horas-para-el-21-de-diciembre-sin-movilizacion/, https://www.conclusion.com.ar/gremiales/la-cgt-anuncio-un-paro-de-4-horas-para-el-proximo-21-de-diciembre-en-contra-de-las-politicas-economicas/12/2026/, https://www.inforegion.com.ar/2026/12/03/la-cgt-definio-un-parito-de-4-horas-para-el-21-de-diciembre-y-no-habra-movilizacion/"
+            "tipo_medida": "Paro parcial",
+            "motivo": "Canalizar reclamos al gobierno, presionar por inclusión en el armado electoral del peronismo y demostrar fuerza sindical",
+            "fuente": "https://www.infobae.com/politica/2026/12/13/la-doble-apuesta-de-la-cgt-antes-de-fines-de-ano-los-riesgos-de-la-proxima-protesta-el-factor-uta-y-las-senales-hacia-2027/, https://www.laizquierdadiario.com/La-CGT-defiende-su-vergonzoso-paro-de-cuatro-horas-El-Gobierno-no-quiere-dialogar, https://www.infobae.com/politica/2026/12/06/la-proxima-protesta-de-la-cgt-agita-el-debate-entre-los-gremios-del-transporte-mientras-otros-sectores-anticipan-medidas-mas-amplias/, https://estadodealerta.com.ar/la-cgt-convoco-a-una-jornada-nacional-de-protesta-el-21-de-diciembre-con-cuatro-horas-de-cese-de-actividades/, https://www.infobae.com/politica/2026/12/04/el-gobierno-multiplica-esfuerzos-para-aplacar-el-resurgimiento-de-conflictos-sociales-en-el-tramo-final-del-ano/, https://www.laizquierdadiario.com/Papa-Noel-no-existe-la-CGT-tampoco, https://elciudadanoweb.com/con-criticas-al-gobierno-la-cgt-definio-un-paro-de-4-horas-para-el-21-de-diciembre-sin-movilizacion/, https://www.conclusion.com.ar/gremiales/la-cgt-anuncio-un-paro-de-4-horas-para-el-proximo-21-de-diciembre-en-contra-de-las-politicas-economicas/12/2026/, https://www.inforegion.com.ar/2026/12/03/la-cgt-definio-un-parito-de-4-horas-para-el-21-de-diciembre-y-no-habra-movilizacion/"
         },
         {
             "es_evento_relevante": true,
