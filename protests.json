@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-12-14T12:17:22.207308-03:00",
+    "last_updated": "2026-12-15T09:34:19.248898-03:00",
     "events": [
         {
             "es_evento_relevante": true,
@@ -19434,6 +19434,16 @@
         {
             "es_evento_relevante": true,
             "fecha": "2026-12-17",
+            "horario": "06:00",
+            "lugar": "24 aeropuertos de Argentina (incluyendo Ezeiza, Aeroparque, Córdoba, Salta, etc.)",
+            "quien": "Asociación de Trabajadores del Estado (ATE)",
+            "tipo_medida": "Paro parcial con afectación administrativa y operativa",
+            "motivo": "Reapertura de paritarias en la ANAC y rechazo a la esencialidad unilateral",
+            "fuente": "https://www.conclusion.com.ar/gremiales/pese-a-la-intimacion-del-gobierno-ate-ratifico-el-paro-en-aeropuertos-por-reapertura-de-paritarias-la-medida-de-fuerza-sera-reprogramada/12/2026/"
+        },
+        {
+            "es_evento_relevante": true,
+            "fecha": "2026-12-17",
             "horario": "09:00",
             "lugar": "Plaza del Congreso, Buenos Aires",
             "quien": "Coad, Apur, FATUN, Frente Sindical de Universidades Nacionales, Consejo Interuniversitario Nacional, Federación Universitaria Argentina",
@@ -19514,12 +19524,12 @@
         {
             "es_evento_relevante": true,
             "fecha": "2026-12-21",
-            "horario": "08:00",
+            "horario": "10:00",
             "lugar": "General (todo el país)",
             "quien": "CGT",
-            "tipo_medida": "Paro parcial",
-            "motivo": "Canalizar reclamos al gobierno, presionar por inclusión en el armado electoral del peronismo y demostrar fuerza sindical",
-            "fuente": "https://www.infobae.com/politica/2026/12/13/la-doble-apuesta-de-la-cgt-antes-de-fines-de-ano-los-riesgos-de-la-proxima-protesta-el-factor-uta-y-las-senales-hacia-2027/, https://www.laizquierdadiario.com/La-CGT-defiende-su-vergonzoso-paro-de-cuatro-horas-El-Gobierno-no-quiere-dialogar, https://www.infobae.com/politica/2026/12/06/la-proxima-protesta-de-la-cgt-agita-el-debate-entre-los-gremios-del-transporte-mientras-otros-sectores-anticipan-medidas-mas-amplias/, https://estadodealerta.com.ar/la-cgt-convoco-a-una-jornada-nacional-de-protesta-el-21-de-diciembre-con-cuatro-horas-de-cese-de-actividades/, https://www.infobae.com/politica/2026/12/04/el-gobierno-multiplica-esfuerzos-para-aplacar-el-resurgimiento-de-conflictos-sociales-en-el-tramo-final-del-ano/, https://www.laizquierdadiario.com/Papa-Noel-no-existe-la-CGT-tampoco, https://elciudadanoweb.com/con-criticas-al-gobierno-la-cgt-definio-un-paro-de-4-horas-para-el-21-de-diciembre-sin-movilizacion/, https://www.conclusion.com.ar/gremiales/la-cgt-anuncio-un-paro-de-4-horas-para-el-proximo-21-de-diciembre-en-contra-de-las-politicas-economicas/12/2026/, https://www.inforegion.com.ar/2026/12/03/la-cgt-definio-un-parito-de-4-horas-para-el-21-de-diciembre-y-no-habra-movilizacion/"
+            "tipo_medida": "Cese de actividades",
+            "motivo": "Rechazo a la reforma laboral y frente a la pérdida de puestos de trabajo, cierre de empresas y deterioro del poder adquisitivo de los salarios",
+            "fuente": "https://www.infobae.com/politica/2026/12/15/tension-en-la-cgt-por-el-paro-de-cuatro-horas-mas-gremios-quieren-endurecer-las-protestas/, https://www.conclusion.com.ar/gremiales/pablo-moyano-critico-el-paro-de-cuatro-horas-de-la-cgt-y-lo-considero-una-tomada-de-pelo/12/2026/, https://www.infobae.com/politica/2026/12/13/la-doble-apuesta-de-la-cgt-antes-de-fines-de-ano-los-riesgos-de-la-proxima-protesta-el-factor-uta-y-las-senales-hacia-2027/, https://www.laizquierdadiario.com/La-CGT-defiende-su-vergonzoso-paro-de-cuatro-horas-El-Gobierno-no-quiere-dialogar, https://www.infobae.com/politica/2026/12/06/la-proxima-protesta-de-la-cgt-agita-el-debate-entre-los-gremios-del-transporte-mientras-otros-sectores-anticipan-medidas-mas-amplias/, https://estadodealerta.com.ar/la-cgt-convoco-a-una-jornada-nacional-de-protesta-el-21-de-diciembre-con-cuatro-horas-de-cese-de-actividades/, https://www.infobae.com/politica/2026/12/04/el-gobierno-multiplica-esfuerzos-para-aplacar-el-resurgimiento-de-conflictos-sociales-en-el-tramo-final-del-ano/, https://www.laizquierdadiario.com/Papa-Noel-no-existe-la-CGT-tampoco, https://elciudadanoweb.com/con-criticas-al-gobierno-la-cgt-definio-un-paro-de-4-horas-para-el-21-de-diciembre-sin-movilizacion/, https://www.conclusion.com.ar/gremiales/la-cgt-anuncio-un-paro-de-4-horas-para-el-proximo-21-de-diciembre-en-contra-de-las-politicas-economicas/12/2026/, https://www.inforegion.com.ar/2026/12/03/la-cgt-definio-un-parito-de-4-horas-para-el-21-de-diciembre-y-no-habra-movilizacion/"
         },
         {
             "es_evento_relevante": true,
