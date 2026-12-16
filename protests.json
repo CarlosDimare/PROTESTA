@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-12-15T09:34:19.248898-03:00",
+    "last_updated": "2026-12-16T03:31:14.539756-03:00",
     "events": [
         {
             "es_evento_relevante": true,
@@ -19434,6 +19434,16 @@
         {
             "es_evento_relevante": true,
             "fecha": "2026-12-17",
+            "horario": "00:00",
+            "lugar": "Universidad Nacional de Rosario (UNR)",
+            "quien": "Coad (gremio docente de UNR)",
+            "tipo_medida": "Paro",
+            "motivo": "Reclamo por cumplimiento de la ley de financiamiento universitario, aumento salarial del 35,8% en un pago, actualización por IPC y oposición a reducción presupuestaria mediante exenciones impositivas",
+            "fuente": "https://elciudadanoweb.com/este-jueves-el-debate-por-el-presupuesto-2027-va-al-senado-y-docentes-universitarios-van-al-paro/, https://www.conclusion.com.ar/gremiales/los-docentes-universitarios-nucleados-en-coad-anuncian-un-paro-para-el-dia-que-el-senado-trate-el-presupuesto/12/2026/"
+        },
+        {
+            "es_evento_relevante": true,
+            "fecha": "2026-12-17",
             "horario": "06:00",
             "lugar": "24 aeropuertos de Argentina (incluyendo Ezeiza, Aeroparque, Córdoba, Salta, etc.)",
             "quien": "Asociación de Trabajadores del Estado (ATE)",
@@ -19463,16 +19473,6 @@
         },
         {
             "es_evento_relevante": true,
-            "fecha": "2026-12-17",
-            "horario": "No especificado",
-            "lugar": "Universidades Nacionales de Rosario (UNR)",
-            "quien": "Asociación Gremial de Docentes e Investigadores (COAD)",
-            "tipo_medida": "Paro",
-            "motivo": "Reclamo por mantenimiento e incremento de fondos públicos para universidades, en contra de posibles vetos o recortes al Capítulo 2 del Presupuesto 2027",
-            "fuente": "https://www.conclusion.com.ar/gremiales/los-docentes-universitarios-nucleados-en-coad-anuncian-un-paro-para-el-dia-que-el-senado-trate-el-presupuesto/12/2026/"
-        },
-        {
-            "es_evento_relevante": true,
             "fecha": "2026-12-18",
             "horario": "10:00",
             "lugar": "Buenos Aires",
@@ -19490,6 +19490,16 @@
             "tipo_medida": "Movilización",
             "motivo": "Financiamiento universitario y presupuesto para casas de estudio",
             "fuente": "https://11noticias.com/gremial/la-coad-confirmo-que-se-tomaran-los-examenes-en-la-unr_53949"
+        },
+        {
+            "es_evento_relevante": true,
+            "fecha": "2026-12-19",
+            "horario": "15:00",
+            "lugar": "Plaza de Mayo, Ciudad de Buenos Aires",
+            "quien": "Comisión Organizadora del 40° Encuentro Plurinacional de Mujeres, Lesbianas, Trans, Travestis, Bisexuales, Intersexuales y No Binarias",
+            "tipo_medida": "Marcha",
+            "motivo": "Conmemoración de 25 años de la rebelión popular del 2001, apoyo a luchas laborales (Hospital Garrahan, Taller Luis Viale), reclamos contra políticas del gobierno nacional y defensa de derechos",
+            "fuente": "https://www.laizquierdadiario.com/Ratificaron-la-Comision-Organizadora-del-40o-Encuentro-y-convocaron-a-marchar-el-19-de-diciembre"
         },
         {
             "es_evento_relevante": true,
@@ -19515,6 +19525,16 @@
             "es_evento_relevante": true,
             "fecha": "2026-12-19",
             "horario": "No especificado",
+            "lugar": "Rosario",
+            "quien": "Asamblea 19 y 20 y Multisectorial 19 y 20 Rosario",
+            "tipo_medida": "Movilización",
+            "motivo": "Conmemoración de los 25 años de las jornadas de diciembre de 2001, reclamo de memoria, justicia, juicio a responsables y reparación histórica",
+            "fuente": "https://www.conclusion.com.ar/gremiales/a-25-anos-del-19-y-20-de-diciembre-de-2001-rosario-prepara-una-movilizacion-con-vigilia-cultural/12/2026/"
+        },
+        {
+            "es_evento_relevante": true,
+            "fecha": "2026-12-19",
+            "horario": "No especificado",
             "lugar": "Avellaneda y Presidente Perón, Rosario",
             "quien": "CATT, Corriente Clasista y Combativa, Movimiento Evita y organizaciones gremiales y sociales",
             "tipo_medida": "Marcha",
@@ -19524,12 +19544,22 @@
         {
             "es_evento_relevante": true,
             "fecha": "2026-12-21",
+            "horario": "00:00",
+            "lugar": "Distintos puntos de Argentina",
+            "quien": "Asociación Trabajadores del Estado (ATE)",
+            "tipo_medida": "Paro",
+            "motivo": "Rechazo a políticas económicas y laborales del presidente Javier Milei, despidos en sector público, reformas laborales y situación de economías provinciales",
+            "fuente": "https://elciudadanoweb.com/ate-convoco-a-un-paro-nacional-de-24-horas-el-mismo-dia-de-la-huelga-parcial-de-la-cgt-de-4-horas/, https://www.conclusion.com.ar/gremiales/ate-convoca-a-un-paro-nacional-de-estatales-para-el-mismo-dia-en-que-la-cgt-encabezara-una-jornada-de-protesta/12/2026/, https://www.inforegion.com.ar/2026/12/15/paro-nacional-de-estatales-que-servicios-se-veran-afectados-el-lunes-21-de-diciembre/, https://www.datagremial.com/informacion-general/a-contramano-de-la-cgt-ate-llama-a-un-paro-nacional-de-24-horas-con-movilizacion-2026121512580"
+        },
+        {
+            "es_evento_relevante": true,
+            "fecha": "2026-12-21",
             "horario": "10:00",
-            "lugar": "General (todo el país)",
+            "lugar": "Lugares de trabajo",
             "quien": "CGT",
-            "tipo_medida": "Cese de actividades",
-            "motivo": "Rechazo a la reforma laboral y frente a la pérdida de puestos de trabajo, cierre de empresas y deterioro del poder adquisitivo de los salarios",
-            "fuente": "https://www.infobae.com/politica/2026/12/15/tension-en-la-cgt-por-el-paro-de-cuatro-horas-mas-gremios-quieren-endurecer-las-protestas/, https://www.conclusion.com.ar/gremiales/pablo-moyano-critico-el-paro-de-cuatro-horas-de-la-cgt-y-lo-considero-una-tomada-de-pelo/12/2026/, https://www.infobae.com/politica/2026/12/13/la-doble-apuesta-de-la-cgt-antes-de-fines-de-ano-los-riesgos-de-la-proxima-protesta-el-factor-uta-y-las-senales-hacia-2027/, https://www.laizquierdadiario.com/La-CGT-defiende-su-vergonzoso-paro-de-cuatro-horas-El-Gobierno-no-quiere-dialogar, https://www.infobae.com/politica/2026/12/06/la-proxima-protesta-de-la-cgt-agita-el-debate-entre-los-gremios-del-transporte-mientras-otros-sectores-anticipan-medidas-mas-amplias/, https://estadodealerta.com.ar/la-cgt-convoco-a-una-jornada-nacional-de-protesta-el-21-de-diciembre-con-cuatro-horas-de-cese-de-actividades/, https://www.infobae.com/politica/2026/12/04/el-gobierno-multiplica-esfuerzos-para-aplacar-el-resurgimiento-de-conflictos-sociales-en-el-tramo-final-del-ano/, https://www.laizquierdadiario.com/Papa-Noel-no-existe-la-CGT-tampoco, https://elciudadanoweb.com/con-criticas-al-gobierno-la-cgt-definio-un-paro-de-4-horas-para-el-21-de-diciembre-sin-movilizacion/, https://www.conclusion.com.ar/gremiales/la-cgt-anuncio-un-paro-de-4-horas-para-el-proximo-21-de-diciembre-en-contra-de-las-politicas-economicas/12/2026/, https://www.inforegion.com.ar/2026/12/03/la-cgt-definio-un-parito-de-4-horas-para-el-21-de-diciembre-y-no-habra-movilizacion/"
+            "tipo_medida": "Paro",
+            "motivo": "Condiciones en paritarias, fondos para obras sociales y reclamos laborales",
+            "fuente": "https://elciudadanoweb.com/el-gobierno-recibira-a-la-cupula-de-la-cgt-tras-el-paro-parcial-y-en-medio-de-las-tensiones-sindicales/, https://www.conclusion.com.ar/gremiales/el-gobierno-recibira-a-la-cgt-el-29-de-diciembre-en-medio-de-las-tensiones-sindicales/12/2026/, https://www.infobae.com/politica/2026/12/15/tension-en-la-cgt-por-el-paro-de-cuatro-horas-mas-gremios-quieren-endurecer-las-protestas/, https://www.conclusion.com.ar/gremiales/pablo-moyano-critico-el-paro-de-cuatro-horas-de-la-cgt-y-lo-considero-una-tomada-de-pelo/12/2026/, https://www.infobae.com/politica/2026/12/13/la-doble-apuesta-de-la-cgt-antes-de-fines-de-ano-los-riesgos-de-la-proxima-protesta-el-factor-uta-y-las-senales-hacia-2027/, https://www.laizquierdadiario.com/La-CGT-defiende-su-vergonzoso-paro-de-cuatro-horas-El-Gobierno-no-quiere-dialogar, https://www.infobae.com/politica/2026/12/06/la-proxima-protesta-de-la-cgt-agita-el-debate-entre-los-gremios-del-transporte-mientras-otros-sectores-anticipan-medidas-mas-amplias/, https://estadodealerta.com.ar/la-cgt-convoco-a-una-jornada-nacional-de-protesta-el-21-de-diciembre-con-cuatro-horas-de-cese-de-actividades/, https://www.infobae.com/politica/2026/12/04/el-gobierno-multiplica-esfuerzos-para-aplacar-el-resurgimiento-de-conflictos-sociales-en-el-tramo-final-del-ano/, https://www.laizquierdadiario.com/Papa-Noel-no-existe-la-CGT-tampoco, https://elciudadanoweb.com/con-criticas-al-gobierno-la-cgt-definio-un-paro-de-4-horas-para-el-21-de-diciembre-sin-movilizacion/, https://www.conclusion.com.ar/gremiales/la-cgt-anuncio-un-paro-de-4-horas-para-el-proximo-21-de-diciembre-en-contra-de-las-politicas-economicas/12/2026/, https://www.inforegion.com.ar/2026/12/03/la-cgt-definio-un-parito-de-4-horas-para-el-21-de-diciembre-y-no-habra-movilizacion/"
         },
         {
             "es_evento_relevante": true,
