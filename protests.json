@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-12-16T03:31:14.539756-03:00",
+    "last_updated": "2026-12-16T15:01:43.793722-03:00",
     "events": [
         {
             "es_evento_relevante": true,
@@ -19433,6 +19433,26 @@
         },
         {
             "es_evento_relevante": true,
+            "fecha": "2026-12-16",
+            "horario": "No especificado",
+            "lugar": "No especificado",
+            "quien": "Mesa Sindical y Frente Sindical",
+            "tipo_medida": "Movilización",
+            "motivo": "Rechazo a datos oficiales de inflación, reclamo de aumento salarial del 35%, emergencia laboral, moratoria de deudas familiares y freno a la entrega del patrimonio nacional",
+            "fuente": "https://www.datagremial.com/informacion-general/la-mesa-sindical-volvio-a-cargar-contra-los-datos-de-inflacion-el-gobierno-se-pelea-con-la-realidad-2026121611470"
+        },
+        {
+            "es_evento_relevante": true,
+            "fecha": "2026-12-17",
+            "horario": "00:00",
+            "lugar": "Aeropuertos de todo el país",
+            "quien": "ATE-ANAC",
+            "tipo_medida": "Paro",
+            "motivo": "Reclamos salariales, presupuestarios y contra la falta de diálogo del gobierno",
+            "fuente": "https://www.datagremial.com/informacion-general/ate-anac-posterga-el-inicio-de-protesta-y-acusa-al-gobierno-de-intentar-restringir-el-derecho-a-huelga-2026121511280"
+        },
+        {
+            "es_evento_relevante": true,
             "fecha": "2026-12-17",
             "horario": "00:00",
             "lugar": "Universidad Nacional de Rosario (UNR)",
@@ -19490,6 +19510,16 @@
             "tipo_medida": "Movilización",
             "motivo": "Financiamiento universitario y presupuesto para casas de estudio",
             "fuente": "https://11noticias.com/gremial/la-coad-confirmo-que-se-tomaran-los-examenes-en-la-unr_53949"
+        },
+        {
+            "es_evento_relevante": true,
+            "fecha": "2026-12-19",
+            "horario": "15:00",
+            "lugar": "Avenida de Mayo y 9 de Julio",
+            "quien": "Pan y Rosas",
+            "tipo_medida": "Marcha",
+            "motivo": "Aniversario del 'Argentinazo' 2001",
+            "fuente": "https://www.laizquierdadiario.com/La-Comision-Organizadora-del-40o-Encuentro-Plurinacional-de-Mujeres-y-Diversidad-convoca-a-marchar"
         },
         {
             "es_evento_relevante": true,
@@ -19555,21 +19585,21 @@
             "es_evento_relevante": true,
             "fecha": "2026-12-21",
             "horario": "10:00",
-            "lugar": "Lugares de trabajo",
-            "quien": "CGT",
+            "lugar": "Lugares de trabajo (fábricas, oficinas, establecimientos)",
+            "quien": "Confederación General del Trabajo (CGT)",
             "tipo_medida": "Paro",
-            "motivo": "Condiciones en paritarias, fondos para obras sociales y reclamos laborales",
-            "fuente": "https://elciudadanoweb.com/el-gobierno-recibira-a-la-cupula-de-la-cgt-tras-el-paro-parcial-y-en-medio-de-las-tensiones-sindicales/, https://www.conclusion.com.ar/gremiales/el-gobierno-recibira-a-la-cgt-el-29-de-diciembre-en-medio-de-las-tensiones-sindicales/12/2026/, https://www.infobae.com/politica/2026/12/15/tension-en-la-cgt-por-el-paro-de-cuatro-horas-mas-gremios-quieren-endurecer-las-protestas/, https://www.conclusion.com.ar/gremiales/pablo-moyano-critico-el-paro-de-cuatro-horas-de-la-cgt-y-lo-considero-una-tomada-de-pelo/12/2026/, https://www.infobae.com/politica/2026/12/13/la-doble-apuesta-de-la-cgt-antes-de-fines-de-ano-los-riesgos-de-la-proxima-protesta-el-factor-uta-y-las-senales-hacia-2027/, https://www.laizquierdadiario.com/La-CGT-defiende-su-vergonzoso-paro-de-cuatro-horas-El-Gobierno-no-quiere-dialogar, https://www.infobae.com/politica/2026/12/06/la-proxima-protesta-de-la-cgt-agita-el-debate-entre-los-gremios-del-transporte-mientras-otros-sectores-anticipan-medidas-mas-amplias/, https://estadodealerta.com.ar/la-cgt-convoco-a-una-jornada-nacional-de-protesta-el-21-de-diciembre-con-cuatro-horas-de-cese-de-actividades/, https://www.infobae.com/politica/2026/12/04/el-gobierno-multiplica-esfuerzos-para-aplacar-el-resurgimiento-de-conflictos-sociales-en-el-tramo-final-del-ano/, https://www.laizquierdadiario.com/Papa-Noel-no-existe-la-CGT-tampoco, https://elciudadanoweb.com/con-criticas-al-gobierno-la-cgt-definio-un-paro-de-4-horas-para-el-21-de-diciembre-sin-movilizacion/, https://www.conclusion.com.ar/gremiales/la-cgt-anuncio-un-paro-de-4-horas-para-el-proximo-21-de-diciembre-en-contra-de-las-politicas-economicas/12/2026/, https://www.inforegion.com.ar/2026/12/03/la-cgt-definio-un-parito-de-4-horas-para-el-21-de-diciembre-y-no-habra-movilizacion/"
+            "motivo": "Rechazo a políticas laborales del gobierno (despidos, paritarias pisadas, deterioro salarial/jubilaciones) y exigencia de paro general de 24 horas. Reclamación también por restitución de fondos de obras sociales sindicales.",
+            "fuente": "https://www.infobae.com/politica/2026/12/16/mas-de-30-gremios-liderados-por-luis-barrionuevo-rechazan-el-paro-de-4-horas-de-la-cgt-y-exigen-una-huelga-de-24-horas/, https://www.infobae.com/politica/2026/12/05/desde-la-cgt-defendieron-el-paro-de-cuatro-horas-aunque-admitieron-su-impacto-real/, https://www.inforegion.com.ar/2026/12/04/ate-califico-de-insuficiente-el-paro-de-cuatro-horas-de-la-cgt-y-reclamo-una-huelga-general/, https://www.datagremial.com/informacion-general/la-cgt-confirmo-la-fecha-y-modalidad-del-proximo-paro-sera-de-4-horas-y-antes-de-navidad-202612317470"
         },
         {
             "es_evento_relevante": true,
             "fecha": "2026-12-21",
             "horario": "10:00",
-            "lugar": "Lugares de trabajo (fábricas, oficinas, establecimientos)",
-            "quien": "Confederación General del Trabajo (CGT)",
-            "tipo_medida": "Paro parcial con asambleas",
-            "motivo": "Reclamos por salario real, empleo y seguridad social",
-            "fuente": "https://www.infobae.com/politica/2026/12/05/desde-la-cgt-defendieron-el-paro-de-cuatro-horas-aunque-admitieron-su-impacto-real/, https://www.inforegion.com.ar/2026/12/04/ate-califico-de-insuficiente-el-paro-de-cuatro-horas-de-la-cgt-y-reclamo-una-huelga-general/, https://www.datagremial.com/informacion-general/la-cgt-confirmo-la-fecha-y-modalidad-del-proximo-paro-sera-de-4-horas-y-antes-de-navidad-202612317470"
+            "lugar": "Lugares de trabajo",
+            "quien": "CGT",
+            "tipo_medida": "Paro",
+            "motivo": "Condiciones en paritarias, fondos para obras sociales y reclamos laborales",
+            "fuente": "https://elciudadanoweb.com/el-gobierno-recibira-a-la-cupula-de-la-cgt-tras-el-paro-parcial-y-en-medio-de-las-tensiones-sindicales/, https://www.conclusion.com.ar/gremiales/el-gobierno-recibira-a-la-cgt-el-29-de-diciembre-en-medio-de-las-tensiones-sindicales/12/2026/, https://www.infobae.com/politica/2026/12/15/tension-en-la-cgt-por-el-paro-de-cuatro-horas-mas-gremios-quieren-endurecer-las-protestas/, https://www.conclusion.com.ar/gremiales/pablo-moyano-critico-el-paro-de-cuatro-horas-de-la-cgt-y-lo-considero-una-tomada-de-pelo/12/2026/, https://www.infobae.com/politica/2026/12/13/la-doble-apuesta-de-la-cgt-antes-de-fines-de-ano-los-riesgos-de-la-proxima-protesta-el-factor-uta-y-las-senales-hacia-2027/, https://www.laizquierdadiario.com/La-CGT-defiende-su-vergonzoso-paro-de-cuatro-horas-El-Gobierno-no-quiere-dialogar, https://www.infobae.com/politica/2026/12/06/la-proxima-protesta-de-la-cgt-agita-el-debate-entre-los-gremios-del-transporte-mientras-otros-sectores-anticipan-medidas-mas-amplias/, https://estadodealerta.com.ar/la-cgt-convoco-a-una-jornada-nacional-de-protesta-el-21-de-diciembre-con-cuatro-horas-de-cese-de-actividades/, https://www.infobae.com/politica/2026/12/04/el-gobierno-multiplica-esfuerzos-para-aplacar-el-resurgimiento-de-conflictos-sociales-en-el-tramo-final-del-ano/, https://www.laizquierdadiario.com/Papa-Noel-no-existe-la-CGT-tampoco, https://elciudadanoweb.com/con-criticas-al-gobierno-la-cgt-definio-un-paro-de-4-horas-para-el-21-de-diciembre-sin-movilizacion/, https://www.conclusion.com.ar/gremiales/la-cgt-anuncio-un-paro-de-4-horas-para-el-proximo-21-de-diciembre-en-contra-de-las-politicas-economicas/12/2026/, https://www.inforegion.com.ar/2026/12/03/la-cgt-definio-un-parito-de-4-horas-para-el-21-de-diciembre-y-no-habra-movilizacion/"
         },
         {
             "es_evento_relevante": true,
