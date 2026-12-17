@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-12-16T15:01:43.793722-03:00",
+    "last_updated": "2026-12-16T21:02:05.017558-03:00",
     "events": [
         {
             "es_evento_relevante": true,
@@ -19434,6 +19434,26 @@
         {
             "es_evento_relevante": true,
             "fecha": "2026-12-16",
+            "horario": "18:00",
+            "lugar": "Plaza Independencia y centro de Trelew",
+            "quien": "PTS Chubut",
+            "tipo_medida": "Marcha",
+            "motivo": "Enfrentar el plan de Milei y Torres, exigir anulación de la reforma laboral e impulsar la huelga general",
+            "fuente": "https://www.laizquierdadiario.com/Acto-y-marcha-en-Trelew-a-25-anos-de-la-rebelion-de-2001"
+        },
+        {
+            "es_evento_relevante": true,
+            "fecha": "2026-12-16",
+            "horario": "No especificado",
+            "lugar": "Legislatura de la provincia de Buenos Aires, La Plata",
+            "quien": "Sutebas Multicolores de La Plata y Ensenada, activismo estatal combativo y FIT-U",
+            "tipo_medida": "Concentración",
+            "motivo": "Rechazo al presupuesto de ajuste 2027, ley fiscal impositiva y ley de financiamiento por recortes salariales, aumento del gasto en seguridad y crisis en salud/educación",
+            "fuente": "https://prensaobrera.com/politicas/provincia-de-buenos-aires-presupuesto-2027-de-kicillof-salarios-derrumbados-y-la-deuda-garantizada"
+        },
+        {
+            "es_evento_relevante": true,
+            "fecha": "2026-12-16",
             "horario": "No especificado",
             "lugar": "No especificado",
             "quien": "Mesa Sindical y Frente Sindical",
@@ -19500,6 +19520,16 @@
             "tipo_medida": "Movilización",
             "motivo": "Descontento popular contra el ajuste y reclamo de destitución de Javier Milei",
             "fuente": "https://prensaobrera.com/movimiento-piquetero/un-precongreso-del-polo-obrero-de-cordoba-resolvio-impulsar-una-gran-movilizacion-el-18-de-diciembre-con-la-consigna-fuera-milei"
+        },
+        {
+            "es_evento_relevante": true,
+            "fecha": "2026-12-18",
+            "horario": "11:00",
+            "lugar": "Esquina de los bancos de San Lorenzo",
+            "quien": "Familiares de Matías Díaz y César Aquino",
+            "tipo_medida": "Movilización",
+            "motivo": "Exigir respuestas por explosión en Puerto General San Martín con tres víctimas fatales",
+            "fuente": "https://11noticias.com/regionales/explosion-en-albardon-bio-familiares-de-las-victimas-convocan-a-una-nueva-marcha-para-reclamar-justicia_54219"
         },
         {
             "es_evento_relevante": true,
@@ -19588,8 +19618,8 @@
             "lugar": "Lugares de trabajo (fábricas, oficinas, establecimientos)",
             "quien": "Confederación General del Trabajo (CGT)",
             "tipo_medida": "Paro",
-            "motivo": "Rechazo a políticas laborales del gobierno (despidos, paritarias pisadas, deterioro salarial/jubilaciones) y exigencia de paro general de 24 horas. Reclamación también por restitución de fondos de obras sociales sindicales.",
-            "fuente": "https://www.infobae.com/politica/2026/12/16/mas-de-30-gremios-liderados-por-luis-barrionuevo-rechazan-el-paro-de-4-horas-de-la-cgt-y-exigen-una-huelga-de-24-horas/, https://www.infobae.com/politica/2026/12/05/desde-la-cgt-defendieron-el-paro-de-cuatro-horas-aunque-admitieron-su-impacto-real/, https://www.inforegion.com.ar/2026/12/04/ate-califico-de-insuficiente-el-paro-de-cuatro-horas-de-la-cgt-y-reclamo-una-huelga-general/, https://www.datagremial.com/informacion-general/la-cgt-confirmo-la-fecha-y-modalidad-del-proximo-paro-sera-de-4-horas-y-antes-de-navidad-202612317470"
+            "motivo": "Rechazo a políticas económicas y laborales del Gobierno, incluyendo desregulaciones en sectores estratégicos y deterioro de derechos laborales",
+            "fuente": "https://elciudadanoweb.com/paro-de-4-horas-de-la-cgt-la-catt-confirmo-su-adhesion-total-para-el-lunes/, https://11noticias.com/gremial/municipales-santafesinos-se-suman-a-la-protesta-de-la-cgt-del-lunes-21_54221, https://www.datagremial.com/informacion-general/mas-de-30-organizaciones-sindicales-alineadas-con-luis-barrionuevo-no-van-adherir-al-paro-de-cuatro-horas-de-la-cgt-2026121615560, https://estadodealerta.com.ar/las-regionales-de-la-cgt-ratificaron-su-respaldo-al-paro-del-lunes-21-y-se-preparan-para-asambleas-y-volanteadas/, https://www.infobae.com/politica/2026/12/16/mas-de-30-gremios-liderados-por-luis-barrionuevo-rechazan-el-paro-de-4-horas-de-la-cgt-y-exigen-una-huelga-de-24-horas/, https://www.infobae.com/politica/2026/12/05/desde-la-cgt-defendieron-el-paro-de-cuatro-horas-aunque-admitieron-su-impacto-real/, https://www.inforegion.com.ar/2026/12/04/ate-califico-de-insuficiente-el-paro-de-cuatro-horas-de-la-cgt-y-reclamo-una-huelga-general/, https://www.datagremial.com/informacion-general/la-cgt-confirmo-la-fecha-y-modalidad-del-proximo-paro-sera-de-4-horas-y-antes-de-navidad-202612317470"
         },
         {
             "es_evento_relevante": true,
@@ -19831,6 +19861,16 @@
             "tipo_medida": "Paro general",
             "motivo": "Rechazo a la Reforma Laboral que afecta derechos laborales",
             "fuente": "https://elciudadanoweb.com/claudio-vidal-de-sindicalista-combativo-a-gobernador-aliad/, https://www.laizquierdadiario.com/Reforma-laboral-y-paro-nacional-con-Chipi-Castillo-y-Pato-del-Corro, https://www.infobae.com/politica/2026/02/17/reforma-laboral-el-gobierno-define-que-cambios-hara-con-las-licencias-medicas-y-el-proyecto-volveria-al-senado/, https://estadodealerta.com.ar/el-frente-sindical-universitario-repudia-la-reforma-laboral-exige-paritarias-urgentes-y-anticipa-conflictos/, https://www.laizquierdadiario.com/Del-Cano-Los-delincuentes-son-los-que-roban-en-Discapacidad-hay-que-convocar-un-gran-paro-nacional, https://elciudadanoweb.com/la-marcha-antifascista-antirracista-y-antiimperialista-interpelo-a-la-cgt-basta-de-paros-domingueros/, https://www.laizquierdadiario.com/Las-CTA-convocaran-a-paro-cuando-se-trate-la-reforma, https://www.laizquierdadiario.com/El-congreso-de-CICOP-voto-Paro-y-Movilizacion-contra-la-reforma-laboral, https://elciudadanoweb.com/el-soepu-participo-de-la-mesa-sindical-contra-la-reforma-laboral-y-respaldo-el-plan-nacional-de-lucha/, https://www.anred.org/represion-a-huelga-de-estibadores-en-concepcion-del-uruguay/, https://www.datagremial.com/informacion-general/para-hugo-yasky-la-reforma-laboral-busca-disciplinar-a-los-trabajadores-y-destruir-el-movimiento-sindical--202612711490, https://www.laizquierdadiario.com/UnTER-rechaza-la-reforma-laboral-y-exige-a-las-centrales-sindicales-un-Paro-Nacional, https://estadodealerta.com.ar/el-barrionuevismo-fijo-agenda-politica-y-sindical-con-representantes-de-kicillof-y-llaryora-en-su-clasico-encuentro-de-mar-del-plata/, https://www.datagremial.com/escenario/lo-peor-todavia-no-paso-2-300-empleos-en-riesgo-al-inicio-de-2026-por-planes-de-recorte-de-varias-empresas-202612015350, https://www.inforegion.com.ar/2026/01/20/ate-y-aceiteros-endurecen-su-postura-contra-la-reforma-laboral-y-anticipan-paro-y-movilizacion/, https://www.laizquierdadiario.com/Aceiteros-adelanta-que-convocara-a-una-huelga-nacional-cuando-se-trate-la-reforma-laboral, https://www.infobae.com/politica/2025/11/13/dos-sindicatos-anunciaron-paros-contra-la-reforma-laboral-pese-a-que-su-contenido-aun-no-se-conoce-en-forma-oficial/, https://www.laizquierdadiario.com/Solidaridad-con-Lustramax-el-apoyo-de-delegaciones-de-La-Bancaria-y-CTA-Autonoma-en-el-acampe-de, https://elmegafono.net/27773/2025/12/11/"
+        },
+        {
+            "es_evento_relevante": true,
+            "fecha": "No especificado",
+            "horario": "13:00",
+            "lugar": "No especificado",
+            "quien": "Asociación Bancaria",
+            "tipo_medida": "Paro",
+            "motivo": "No especificado",
+            "fuente": "https://www.conclusion.com.ar/politica/sergio-palazzo-confirmo-la-modalidad-del-paro-bancario-y-advirtio-por-la-gravedad-institucional-tras-la-muerte-en-el-pami/12/2026/, https://www.infobae.com/politica/2026/12/16/los-bancarios-se-suman-al-paro-de-la-gct-de-cuatro-horas-el-21-de-diciembre-y-no-atenderan-al-publico-de-13-a-15/"
         },
         {
             "es_evento_relevante": true,
