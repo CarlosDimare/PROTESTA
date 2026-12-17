@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-12-16T21:02:05.017558-03:00",
+    "last_updated": "2026-12-17T01:26:03.958398-03:00",
     "events": [
         {
             "es_evento_relevante": true,
@@ -19566,10 +19566,10 @@
             "fecha": "2026-12-19",
             "horario": "15:30",
             "lugar": "Plaza de Mayo",
-            "quien": "La Autoconvocatoria para coordinar la bronca",
+            "quien": "PTS en el Frente de Izquierda (organizado por Myriam Bregman)",
             "tipo_medida": "Marcha",
-            "motivo": "Conmemoración de la rebelión popular de 2001 y oposición al gobierno de Milei, con perspectiva de huelga general",
-            "fuente": "https://www.laizquierdadiario.com/Convocan-a-marchar-a-Plaza-de-Mayo-este-19-de-diciembre, https://www.perfil.com/noticias/breaking-news/marcha-de-la-bronca-contra-milei-cuando-es-donde-sera-y-cuales-son-los-puntos-de-encuentro.phtml"
+            "motivo": "Homenaje a los caídos de 2001 y crítica a la gestión de Milei",
+            "fuente": "https://www.laizquierdadiario.com/Bregman-sobre-la-ley-de-soberania-No-habla-de-Malvinas-busca-perseguir-la-protesta-social, https://www.laizquierdadiario.com/Convocan-a-marchar-a-Plaza-de-Mayo-este-19-de-diciembre, https://www.perfil.com/noticias/breaking-news/marcha-de-la-bronca-contra-milei-cuando-es-donde-sera-y-cuales-son-los-puntos-de-encuentro.phtml"
         },
         {
             "es_evento_relevante": true,
@@ -19615,21 +19615,21 @@
             "es_evento_relevante": true,
             "fecha": "2026-12-21",
             "horario": "10:00",
-            "lugar": "Lugares de trabajo (fábricas, oficinas, establecimientos)",
-            "quien": "Confederación General del Trabajo (CGT)",
+            "lugar": "Lugares de trabajo",
+            "quien": "CGT",
             "tipo_medida": "Paro",
-            "motivo": "Rechazo a políticas económicas y laborales del Gobierno, incluyendo desregulaciones en sectores estratégicos y deterioro de derechos laborales",
-            "fuente": "https://elciudadanoweb.com/paro-de-4-horas-de-la-cgt-la-catt-confirmo-su-adhesion-total-para-el-lunes/, https://11noticias.com/gremial/municipales-santafesinos-se-suman-a-la-protesta-de-la-cgt-del-lunes-21_54221, https://www.datagremial.com/informacion-general/mas-de-30-organizaciones-sindicales-alineadas-con-luis-barrionuevo-no-van-adherir-al-paro-de-cuatro-horas-de-la-cgt-2026121615560, https://estadodealerta.com.ar/las-regionales-de-la-cgt-ratificaron-su-respaldo-al-paro-del-lunes-21-y-se-preparan-para-asambleas-y-volanteadas/, https://www.infobae.com/politica/2026/12/16/mas-de-30-gremios-liderados-por-luis-barrionuevo-rechazan-el-paro-de-4-horas-de-la-cgt-y-exigen-una-huelga-de-24-horas/, https://www.infobae.com/politica/2026/12/05/desde-la-cgt-defendieron-el-paro-de-cuatro-horas-aunque-admitieron-su-impacto-real/, https://www.inforegion.com.ar/2026/12/04/ate-califico-de-insuficiente-el-paro-de-cuatro-horas-de-la-cgt-y-reclamo-una-huelga-general/, https://www.datagremial.com/informacion-general/la-cgt-confirmo-la-fecha-y-modalidad-del-proximo-paro-sera-de-4-horas-y-antes-de-navidad-202612317470"
+            "motivo": "Protesta contra el gobierno de Javier Milei por cierre de empresas, deterioro salarial, paritarias no resueltas y situación de las obras sociales sindicales",
+            "fuente": "https://estadodealerta.com.ar/el-barrionuevismo-se-bajo-del-paro-testimonial-de-la-cgt-y-reclamo-una-medida-de-fuerza-de-24-horas/, https://elciudadanoweb.com/el-gobierno-recibira-a-la-cupula-de-la-cgt-tras-el-paro-parcial-y-en-medio-de-las-tensiones-sindicales/, https://www.conclusion.com.ar/gremiales/el-gobierno-recibira-a-la-cgt-el-29-de-diciembre-en-medio-de-las-tensiones-sindicales/12/2026/, https://www.infobae.com/politica/2026/12/15/tension-en-la-cgt-por-el-paro-de-cuatro-horas-mas-gremios-quieren-endurecer-las-protestas/, https://www.conclusion.com.ar/gremiales/pablo-moyano-critico-el-paro-de-cuatro-horas-de-la-cgt-y-lo-considero-una-tomada-de-pelo/12/2026/, https://www.infobae.com/politica/2026/12/13/la-doble-apuesta-de-la-cgt-antes-de-fines-de-ano-los-riesgos-de-la-proxima-protesta-el-factor-uta-y-las-senales-hacia-2027/, https://www.laizquierdadiario.com/La-CGT-defiende-su-vergonzoso-paro-de-cuatro-horas-El-Gobierno-no-quiere-dialogar, https://www.infobae.com/politica/2026/12/06/la-proxima-protesta-de-la-cgt-agita-el-debate-entre-los-gremios-del-transporte-mientras-otros-sectores-anticipan-medidas-mas-amplias/, https://estadodealerta.com.ar/la-cgt-convoco-a-una-jornada-nacional-de-protesta-el-21-de-diciembre-con-cuatro-horas-de-cese-de-actividades/, https://www.infobae.com/politica/2026/12/04/el-gobierno-multiplica-esfuerzos-para-aplacar-el-resurgimiento-de-conflictos-sociales-en-el-tramo-final-del-ano/, https://www.laizquierdadiario.com/Papa-Noel-no-existe-la-CGT-tampoco, https://elciudadanoweb.com/con-criticas-al-gobierno-la-cgt-definio-un-paro-de-4-horas-para-el-21-de-diciembre-sin-movilizacion/, https://www.conclusion.com.ar/gremiales/la-cgt-anuncio-un-paro-de-4-horas-para-el-proximo-21-de-diciembre-en-contra-de-las-politicas-economicas/12/2026/, https://www.inforegion.com.ar/2026/12/03/la-cgt-definio-un-parito-de-4-horas-para-el-21-de-diciembre-y-no-habra-movilizacion/"
         },
         {
             "es_evento_relevante": true,
             "fecha": "2026-12-21",
             "horario": "10:00",
-            "lugar": "Lugares de trabajo",
-            "quien": "CGT",
+            "lugar": "Lugares de trabajo (fábricas, oficinas, establecimientos)",
+            "quien": "Confederación General del Trabajo (CGT)",
             "tipo_medida": "Paro",
-            "motivo": "Condiciones en paritarias, fondos para obras sociales y reclamos laborales",
-            "fuente": "https://elciudadanoweb.com/el-gobierno-recibira-a-la-cupula-de-la-cgt-tras-el-paro-parcial-y-en-medio-de-las-tensiones-sindicales/, https://www.conclusion.com.ar/gremiales/el-gobierno-recibira-a-la-cgt-el-29-de-diciembre-en-medio-de-las-tensiones-sindicales/12/2026/, https://www.infobae.com/politica/2026/12/15/tension-en-la-cgt-por-el-paro-de-cuatro-horas-mas-gremios-quieren-endurecer-las-protestas/, https://www.conclusion.com.ar/gremiales/pablo-moyano-critico-el-paro-de-cuatro-horas-de-la-cgt-y-lo-considero-una-tomada-de-pelo/12/2026/, https://www.infobae.com/politica/2026/12/13/la-doble-apuesta-de-la-cgt-antes-de-fines-de-ano-los-riesgos-de-la-proxima-protesta-el-factor-uta-y-las-senales-hacia-2027/, https://www.laizquierdadiario.com/La-CGT-defiende-su-vergonzoso-paro-de-cuatro-horas-El-Gobierno-no-quiere-dialogar, https://www.infobae.com/politica/2026/12/06/la-proxima-protesta-de-la-cgt-agita-el-debate-entre-los-gremios-del-transporte-mientras-otros-sectores-anticipan-medidas-mas-amplias/, https://estadodealerta.com.ar/la-cgt-convoco-a-una-jornada-nacional-de-protesta-el-21-de-diciembre-con-cuatro-horas-de-cese-de-actividades/, https://www.infobae.com/politica/2026/12/04/el-gobierno-multiplica-esfuerzos-para-aplacar-el-resurgimiento-de-conflictos-sociales-en-el-tramo-final-del-ano/, https://www.laizquierdadiario.com/Papa-Noel-no-existe-la-CGT-tampoco, https://elciudadanoweb.com/con-criticas-al-gobierno-la-cgt-definio-un-paro-de-4-horas-para-el-21-de-diciembre-sin-movilizacion/, https://www.conclusion.com.ar/gremiales/la-cgt-anuncio-un-paro-de-4-horas-para-el-proximo-21-de-diciembre-en-contra-de-las-politicas-economicas/12/2026/, https://www.inforegion.com.ar/2026/12/03/la-cgt-definio-un-parito-de-4-horas-para-el-21-de-diciembre-y-no-habra-movilizacion/"
+            "motivo": "Rechazo a políticas económicas y laborales del Gobierno, incluyendo desregulaciones en sectores estratégicos y deterioro de derechos laborales",
+            "fuente": "https://elciudadanoweb.com/paro-de-4-horas-de-la-cgt-la-catt-confirmo-su-adhesion-total-para-el-lunes/, https://11noticias.com/gremial/municipales-santafesinos-se-suman-a-la-protesta-de-la-cgt-del-lunes-21_54221, https://www.datagremial.com/informacion-general/mas-de-30-organizaciones-sindicales-alineadas-con-luis-barrionuevo-no-van-adherir-al-paro-de-cuatro-horas-de-la-cgt-2026121615560, https://estadodealerta.com.ar/las-regionales-de-la-cgt-ratificaron-su-respaldo-al-paro-del-lunes-21-y-se-preparan-para-asambleas-y-volanteadas/, https://www.infobae.com/politica/2026/12/16/mas-de-30-gremios-liderados-por-luis-barrionuevo-rechazan-el-paro-de-4-horas-de-la-cgt-y-exigen-una-huelga-de-24-horas/, https://www.infobae.com/politica/2026/12/05/desde-la-cgt-defendieron-el-paro-de-cuatro-horas-aunque-admitieron-su-impacto-real/, https://www.inforegion.com.ar/2026/12/04/ate-califico-de-insuficiente-el-paro-de-cuatro-horas-de-la-cgt-y-reclamo-una-huelga-general/, https://www.datagremial.com/informacion-general/la-cgt-confirmo-la-fecha-y-modalidad-del-proximo-paro-sera-de-4-horas-y-antes-de-navidad-202612317470"
         },
         {
             "es_evento_relevante": true,
@@ -19640,6 +19640,26 @@
             "tipo_medida": "Movilización",
             "motivo": "Defender el empleo, fortalecer el entramado industrial local y garantizar prestaciones sanitarias frente al escenario económico-productivo",
             "fuente": "https://www.conclusion.com.ar/gremiales/la-intersindical-rosario-se-movilizara-el-21-de-diciembre-bajo-la-consigna-salud-produccion-y-trabajo-una-misma-lucha/12/2026/"
+        },
+        {
+            "es_evento_relevante": true,
+            "fecha": "2026-12-21",
+            "horario": "No especificado",
+            "lugar": "No especificado",
+            "quien": "CGT y CATT (Confederación General del Trabajo y Confederación Argentina de Trabajadores del Transporte)",
+            "tipo_medida": "Paro",
+            "motivo": "Rechazo a políticas económicas y laborales del Gobierno nacional, incluyendo desregulación en transporte estratégico, intervención en negociaciones colectivas y creación del Fondo de Asistencia Laboral (FAL)",
+            "fuente": "https://www.datagremial.com/informacion-general/la-catt-confirmo-su-adhesion-al-paro-de-la-cgt-del-lunes-2026121616440"
+        },
+        {
+            "es_evento_relevante": true,
+            "fecha": "2026-12-23",
+            "horario": "No especificado",
+            "lugar": "No especificado",
+            "quien": "CATT y CGT",
+            "tipo_medida": "Paro",
+            "motivo": "Defensa de derechos laborales y cuestionamiento a políticas de desregulación en transporte (Marina Mercante y sector aeronáutico)",
+            "fuente": "https://www.inforegion.com.ar/2026/12/16/confirmado-el-paro-general-la-catt-confirmo-su-adhesion-total-a-la-medida-de-fuerza-del-lunes/"
         },
         {
             "es_evento_relevante": true,
