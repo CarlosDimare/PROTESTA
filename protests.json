@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-12-17T01:26:03.958398-03:00",
+    "last_updated": "2026-12-17T08:31:35.415826-03:00",
     "events": [
         {
             "es_evento_relevante": true,
@@ -19465,21 +19465,21 @@
             "es_evento_relevante": true,
             "fecha": "2026-12-17",
             "horario": "00:00",
-            "lugar": "Aeropuertos de todo el país",
-            "quien": "ATE-ANAC",
+            "lugar": "Universidad Nacional de Rosario (UNR)",
+            "quien": "Coad y Apur (Fatun)",
             "tipo_medida": "Paro",
-            "motivo": "Reclamos salariales, presupuestarios y contra la falta de diálogo del gobierno",
-            "fuente": "https://www.datagremial.com/informacion-general/ate-anac-posterga-el-inicio-de-protesta-y-acusa-al-gobierno-de-intentar-restringir-el-derecho-a-huelga-2026121511280"
+            "motivo": "Exigir ratificación del presupuesto de 11 billones de pesos para universidades nacionales 2027 en el Senado, evitar recortes, fondos para universidades, recomposición salarial y cumplimiento de la Ley de Financiamiento Universitario",
+            "fuente": "https://www.conclusion.com.ar/gremiales/jueves-de-paro-en-la-unr-docentes-y-no-docentes-exigen-presupuesto-para-las-universidades/12/2026/, https://elciudadanoweb.com/este-jueves-el-debate-por-el-presupuesto-2027-va-al-senado-y-docentes-universitarios-van-al-paro/, https://www.conclusion.com.ar/gremiales/los-docentes-universitarios-nucleados-en-coad-anuncian-un-paro-para-el-dia-que-el-senado-trate-el-presupuesto/12/2026/"
         },
         {
             "es_evento_relevante": true,
             "fecha": "2026-12-17",
             "horario": "00:00",
-            "lugar": "Universidad Nacional de Rosario (UNR)",
-            "quien": "Coad (gremio docente de UNR)",
+            "lugar": "Aeropuertos de todo el país",
+            "quien": "ATE-ANAC",
             "tipo_medida": "Paro",
-            "motivo": "Reclamo por cumplimiento de la ley de financiamiento universitario, aumento salarial del 35,8% en un pago, actualización por IPC y oposición a reducción presupuestaria mediante exenciones impositivas",
-            "fuente": "https://elciudadanoweb.com/este-jueves-el-debate-por-el-presupuesto-2027-va-al-senado-y-docentes-universitarios-van-al-paro/, https://www.conclusion.com.ar/gremiales/los-docentes-universitarios-nucleados-en-coad-anuncian-un-paro-para-el-dia-que-el-senado-trate-el-presupuesto/12/2026/"
+            "motivo": "Reclamos salariales, presupuestarios y contra la falta de diálogo del gobierno",
+            "fuente": "https://www.datagremial.com/informacion-general/ate-anac-posterga-el-inicio-de-protesta-y-acusa-al-gobierno-de-intentar-restringir-el-derecho-a-huelga-2026121511280"
         },
         {
             "es_evento_relevante": true,
@@ -19634,22 +19634,22 @@
         {
             "es_evento_relevante": true,
             "fecha": "2026-12-21",
+            "horario": "10:00-14:00",
+            "lugar": "No especificado",
+            "quien": "CGT y sindicatos adherentes (APLA, Aeronavegantes, CATT, Camioneros, La Bancaria)",
+            "tipo_medida": "Paro",
+            "motivo": "Rechazo a políticas de ajuste y desregulaciones, defensa de derechos laborales",
+            "fuente": "https://www.infobae.com/politica/2026/12/17/paro-de-la-cgt-el-lunes-habra-colectivos-pero-los-vuelos-administracion-publica-y-recoleccion-de-basura-estaran-afectados/, https://www.datagremial.com/informacion-general/la-catt-confirmo-su-adhesion-al-paro-de-la-cgt-del-lunes-2026121616440"
+        },
+        {
+            "es_evento_relevante": true,
+            "fecha": "2026-12-21",
             "horario": "18:00",
             "lugar": "Plaza Pringles (convergencia en intersección Córdoba y Paraguay)",
             "quien": "Intersindical Rosario (Sadop, Luz y Fuerza, La Bancaria, Judiciales de Santa Fe, Sindicato de Correo de Rosario, ATSA Rosario y Norte)",
             "tipo_medida": "Movilización",
             "motivo": "Defender el empleo, fortalecer el entramado industrial local y garantizar prestaciones sanitarias frente al escenario económico-productivo",
             "fuente": "https://www.conclusion.com.ar/gremiales/la-intersindical-rosario-se-movilizara-el-21-de-diciembre-bajo-la-consigna-salud-produccion-y-trabajo-una-misma-lucha/12/2026/"
-        },
-        {
-            "es_evento_relevante": true,
-            "fecha": "2026-12-21",
-            "horario": "No especificado",
-            "lugar": "No especificado",
-            "quien": "CGT y CATT (Confederación General del Trabajo y Confederación Argentina de Trabajadores del Transporte)",
-            "tipo_medida": "Paro",
-            "motivo": "Rechazo a políticas económicas y laborales del Gobierno nacional, incluyendo desregulación en transporte estratégico, intervención en negociaciones colectivas y creación del Fondo de Asistencia Laboral (FAL)",
-            "fuente": "https://www.datagremial.com/informacion-general/la-catt-confirmo-su-adhesion-al-paro-de-la-cgt-del-lunes-2026121616440"
         },
         {
             "es_evento_relevante": true,
