@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-12-18T11:46:58.296701-03:00",
+    "last_updated": "2026-12-18T16:51:42.644424-03:00",
     "events": [
         {
             "es_evento_relevante": true,
@@ -19654,6 +19654,26 @@
         {
             "es_evento_relevante": true,
             "fecha": "2026-12-21",
+            "horario": "11:00-15:00",
+            "lugar": "Red de Subterráneos y Premetro de Buenos Aires",
+            "quien": "AGTSyP (Asociación Gremial de Trabajadores del Subterráneo y Premetro) con adhesión a CGT",
+            "tipo_medida": "Movilización con cortes programados",
+            "motivo": "Protesta contra políticas del gobierno y reclamo de mejoras laborales",
+            "fuente": "https://www.infobae.com/politica/2026/12/18/el-lunes-habra-paro-escalonado-en-las-lineas-de-subterraneo-y-premetro/"
+        },
+        {
+            "es_evento_relevante": true,
+            "fecha": "2026-12-21",
+            "horario": "15:00",
+            "lugar": "No especificado",
+            "quien": "Confederación General del Trabajo (CGT) con adhesión de la Confederación Argentina de Trabajadores del Transporte (CATT)",
+            "tipo_medida": "Paro",
+            "motivo": "Contra políticas de desregulación del transporte, desfinanciamiento de obras sociales, defensa de derechos laborales, puestos de trabajo y soberanía nacional",
+            "fuente": "https://estadodealerta.com.ar/la-juventud-de-la-catt-proyecto-mayor-protagonismo-de-los-trabajadores-del-transporte-y-reclamo-la-unidad-del-movimiento-obrero/, https://www.ambito.com/politica/a-que-hora-es-la-marcha-la-cgt-este-jueves-18-diciembre-n6225526"
+        },
+        {
+            "es_evento_relevante": true,
+            "fecha": "2026-12-21",
             "horario": "18:00",
             "lugar": "Plaza Pringles (convergencia en intersección Córdoba y Paraguay)",
             "quien": "Intersindical Rosario (Sadop, Luz y Fuerza, La Bancaria, Judiciales de Santa Fe, Sindicato de Correo de Rosario, ATSA Rosario y Norte)",
@@ -19674,12 +19694,12 @@
         {
             "es_evento_relevante": true,
             "fecha": "2026-12-22",
-            "horario": "No especificado",
-            "lugar": "Aeropuertos afectados (Comodoro Rivadavia, Salta, Jujuy, Resistencia, Rosario, Posadas, San Juan, Esquel, Sauce Viejo)",
-            "quien": "Asociación Trabajadores del Estado (ATE)",
-            "tipo_medida": "Parcial",
-            "motivo": "Reclamo de aumentos salariales y garantía de servicios esenciales",
-            "fuente": "https://www.infobae.com/politica/2026/12/18/paro-aeronautico-ate-amenazo-con-afectar-mas-de-100-vuelos-durante-las-fiestas-y-publico-una-lista-de-servicios-afectados/"
+            "horario": "00:00",
+            "lugar": "Aeropuertos de Argentina",
+            "quien": "ATE (Asociación Trabajadores del Estado)",
+            "tipo_medida": "Paro",
+            "motivo": "Reclamo de aumentos salariales",
+            "fuente": "https://www.infobae.com/politica/2026/12/18/paro-aeronautico-el-gobierno-convoco-a-ate-y-a-la-anac-tras-la-amenaza-de-afectar-mas-de-100-vuelos-durante-las-fiestas/, https://www.infobae.com/economia/2026/12/18/la-lista-de-los-100-vuelos-que-quedarian-afectados-por-el-paro-de-ate/, https://elciudadanoweb.com/cuales-son-los-seis-vuelos-de-fin-de-ano-en-el-aeropuerto-de-rosario-afectados-por-el-paro-de-ate/, https://www.infobae.com/politica/2026/12/18/paro-aeronautico-ate-amenazo-con-afectar-mas-de-100-vuelos-durante-las-fiestas-y-publico-una-lista-de-servicios-afectados/"
         },
         {
             "es_evento_relevante": true,
