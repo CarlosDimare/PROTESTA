@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-12-18T16:51:42.644424-03:00",
+    "last_updated": "2026-12-18T20:30:06.226598-03:00",
     "events": [
         {
             "es_evento_relevante": true,
@@ -19515,6 +19515,16 @@
             "es_evento_relevante": true,
             "fecha": "2026-12-18",
             "horario": "00:00",
+            "lugar": "Municipalidad de San Lorenzo",
+            "quien": "Sindicato de Trabajadores Municipales (Sitram)",
+            "tipo_medida": "Paro",
+            "motivo": "Desvinculación de empleadas y precariedad laboral en el área de Desarrollo Social",
+            "fuente": "https://elciudadanoweb.com/paro-total-de-municipales-en-san-lorenzo-tras-el-despido-de-trabajadoras-de-desarrollo-social/"
+        },
+        {
+            "es_evento_relevante": true,
+            "fecha": "2026-12-18",
+            "horario": "00:00",
             "lugar": "Todo el país",
             "quien": "CGT",
             "tipo_medida": "Paro",
@@ -19555,11 +19565,11 @@
             "es_evento_relevante": true,
             "fecha": "2026-12-19",
             "horario": "15:00",
-            "lugar": "Plaza de Mayo",
-            "quien": "Frente de Lucha Piquetero y Plenario del Sindicalismo Combativo",
-            "tipo_medida": "Marcha",
-            "motivo": "Echar al gobierno de Javier Milei y sus cómplices, reclamar paro activo nacional y plan de lucha hasta la huelga general",
-            "fuente": "https://prensaobrera.com/articulo/este-19-de-diciembre-marchamos-a-25-anos-del-argentinazo-fuera-milei, https://www.laizquierdadiario.com/Bregman-sobre-la-ley-de-soberania-No-habla-de-Malvinas-busca-perseguir-la-protesta-social, https://www.laizquierdadiario.com/Convocan-a-marchar-a-Plaza-de-Mayo-este-19-de-diciembre, https://www.perfil.com/noticias/breaking-news/marcha-de-la-bronca-contra-milei-cuando-es-donde-sera-y-cuales-son-los-puntos-de-encuentro.phtml"
+            "lugar": "Congreso Nacional (punto de concentración inicial)",
+            "quien": "Movimiento piquetero independiente, sindicatos combativos y organizaciones de izquierda",
+            "tipo_medida": "Marcha unitaria",
+            "motivo": "Echar al gobierno de Javier Milei y sus cómplices, reclamar un paro activo nacional y un plan de lucha hasta huelga general",
+            "fuente": "https://prensaobrera.com/politicas/este-19-de-diciembre-marchamos-a-25-anos-del-argentinazo-fuera-milei, https://prensaobrera.com/articulo/este-19-de-diciembre-marchamos-a-25-anos-del-argentinazo-fuera-milei, https://www.laizquierdadiario.com/Bregman-sobre-la-ley-de-soberania-No-habla-de-Malvinas-busca-perseguir-la-protesta-social, https://www.laizquierdadiario.com/Convocan-a-marchar-a-Plaza-de-Mayo-este-19-de-diciembre, https://www.perfil.com/noticias/breaking-news/marcha-de-la-bronca-contra-milei-cuando-es-donde-sera-y-cuales-son-los-puntos-de-encuentro.phtml"
         },
         {
             "es_evento_relevante": true,
@@ -19635,21 +19645,21 @@
             "es_evento_relevante": true,
             "fecha": "2026-12-21",
             "horario": "11:00",
-            "lugar": "Aeroparque Jorge Newbery, Avenida Costanera y Salguero",
-            "quien": "ATE Nacional",
-            "tipo_medida": "Marcha",
-            "motivo": "Mejoras salariales y laborales para trabajadores de ANAC, rechazo al ajuste del gobierno",
-            "fuente": "https://www.datagremial.com/informacion-general/para-apoyar-la-lucha-de-los-trabajadores-de-anac-ate-nacional-marcha-al-aeroparque-porteno-2026121716540"
+            "lugar": "Aeroparque Jorge Newbery",
+            "quien": "Asociación de Trabajadores del Estado (ATE)",
+            "tipo_medida": "Paro con Movilización",
+            "motivo": "Reclamo por falta de audiencia para definir servicios esenciales",
+            "fuente": "https://www.conclusion.com.ar/gremiales/los-vuelos-de-los-dias-festivos-entre-el-22-al-31-de-diciembre-se-veran-afectados-por-el-paro-segun-cronograma-de-ate/12/2026/, https://motoreconomico.com.ar/ate-definio-movilizar-a-aeroparque-el-lunes-21-durante-el-paro-nacional-y-no-descarta-bloqueos-en-otros-aeropuertos/, https://elciudadanoweb.com/ate-convoco-a-un-paro-nacional-de-24-horas-el-mismo-dia-de-la-huelga-parcial-de-la-cgt-de-4-horas/, https://www.conclusion.com.ar/gremiales/ate-convoca-a-un-paro-nacional-de-estatales-para-el-mismo-dia-en-que-la-cgt-encabezara-una-jornada-de-protesta/12/2026/, https://www.inforegion.com.ar/2026/12/15/paro-nacional-de-estatales-que-servicios-se-veran-afectados-el-lunes-21-de-diciembre/, https://www.datagremial.com/informacion-general/a-contramano-de-la-cgt-ate-llama-a-un-paro-nacional-de-24-horas-con-movilizacion-2026121512580"
         },
         {
             "es_evento_relevante": true,
             "fecha": "2026-12-21",
             "horario": "11:00",
-            "lugar": "Aeroparque Jorge Newbery",
-            "quien": "Asociación Trabajadores del Estado (ATE)",
-            "tipo_medida": "Paro Nacional",
-            "motivo": "Rechazo al ajuste salarial y jubilaciones, crítica a la política económica del gobierno y al FMI, reclamo de recursos para el pueblo",
-            "fuente": "https://motoreconomico.com.ar/ate-definio-movilizar-a-aeroparque-el-lunes-21-durante-el-paro-nacional-y-no-descarta-bloqueos-en-otros-aeropuertos/, https://elciudadanoweb.com/ate-convoco-a-un-paro-nacional-de-24-horas-el-mismo-dia-de-la-huelga-parcial-de-la-cgt-de-4-horas/, https://www.conclusion.com.ar/gremiales/ate-convoca-a-un-paro-nacional-de-estatales-para-el-mismo-dia-en-que-la-cgt-encabezara-una-jornada-de-protesta/12/2026/, https://www.inforegion.com.ar/2026/12/15/paro-nacional-de-estatales-que-servicios-se-veran-afectados-el-lunes-21-de-diciembre/, https://www.datagremial.com/informacion-general/a-contramano-de-la-cgt-ate-llama-a-un-paro-nacional-de-24-horas-con-movilizacion-2026121512580"
+            "lugar": "Aeroparque Jorge Newbery, Avenida Costanera y Salguero",
+            "quien": "ATE Nacional",
+            "tipo_medida": "Marcha",
+            "motivo": "Mejoras salariales y laborales para trabajadores de ANAC, rechazo al ajuste del gobierno",
+            "fuente": "https://www.datagremial.com/informacion-general/para-apoyar-la-lucha-de-los-trabajadores-de-anac-ate-nacional-marcha-al-aeroparque-porteno-2026121716540"
         },
         {
             "es_evento_relevante": true,
@@ -19670,6 +19680,16 @@
             "tipo_medida": "Paro",
             "motivo": "Contra políticas de desregulación del transporte, desfinanciamiento de obras sociales, defensa de derechos laborales, puestos de trabajo y soberanía nacional",
             "fuente": "https://estadodealerta.com.ar/la-juventud-de-la-catt-proyecto-mayor-protagonismo-de-los-trabajadores-del-transporte-y-reclamo-la-unidad-del-movimiento-obrero/, https://www.ambito.com/politica/a-que-hora-es-la-marcha-la-cgt-este-jueves-18-diciembre-n6225526"
+        },
+        {
+            "es_evento_relevante": true,
+            "fecha": "2026-12-21",
+            "horario": "18:00",
+            "lugar": "Plaza Pringles",
+            "quien": "Intersindical Rosario, CGT Rosario y CTA",
+            "tipo_medida": "Marcha",
+            "motivo": "Reclamo por justicia 25 años después de las jornadas de 2001, juicio a responsables materiales y políticos de la represión, y reparación histórica para víctimas y heridos",
+            "fuente": "https://elciudadanoweb.com/actos-y-movilizaciones-a-25-anos-del-estallido-de-2001-y-en-reclamo-de-justicia-por-las-9-asesinados-durante-la-represion-en-santa-fe/"
         },
         {
             "es_evento_relevante": true,
