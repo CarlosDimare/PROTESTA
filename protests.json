@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-12-17T22:30:16.578809-03:00",
+    "last_updated": "2026-12-18T04:48:32.674636-03:00",
     "events": [
         {
             "es_evento_relevante": true,
@@ -19670,6 +19670,16 @@
             "tipo_medida": "Movilización",
             "motivo": "Defender el empleo, fortalecer el entramado industrial local y garantizar prestaciones sanitarias frente al escenario económico-productivo",
             "fuente": "https://www.conclusion.com.ar/gremiales/la-intersindical-rosario-se-movilizara-el-21-de-diciembre-bajo-la-consigna-salud-produccion-y-trabajo-una-misma-lucha/12/2026/"
+        },
+        {
+            "es_evento_relevante": true,
+            "fecha": "2026-12-21",
+            "horario": "No especificado",
+            "lugar": "Rutas y plazas de todo el país",
+            "quien": "CGT y UTEP",
+            "tipo_medida": "Paro con movilizaciones y ollas populares",
+            "motivo": "Rechazo al modelo económico de Milei y medidas de ajuste",
+            "fuente": "https://www.infobae.com/politica/2026/12/18/paro-de-la-cgt-los-movimientos-sociales-se-suman-a-la-medida-de-fuerza-con-movilizaciones-y-ollas-populares-en-todo-el-pais/"
         },
         {
             "es_evento_relevante": true,
