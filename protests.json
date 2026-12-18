@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-12-17T18:52:00.641614-03:00",
+    "last_updated": "2026-12-17T22:30:16.578809-03:00",
     "events": [
         {
             "es_evento_relevante": true,
@@ -19615,6 +19615,16 @@
             "es_evento_relevante": true,
             "fecha": "2026-12-21",
             "horario": "10:00",
+            "lugar": "No especificado",
+            "quien": "CGT - Triunvirato (Barrionuevo) y gremios adherentes (UTA, Bancaria, Confederación del Transporte)",
+            "tipo_medida": "Paro parcial",
+            "motivo": "Oposición a políticas laborales del gobierno de Milei y reclamos salariales",
+            "fuente": "https://prensaobrera.com/politicas/el-no-paro-de-la-cgt-se-deshilacha, https://www.datagremial.com/informacion-general/entre-demandas-y-diagnosticos-la-cgt-defendio-firmemente-el-paro-de-cuatro-horas-del-lunes-2026121718560, https://www.infobae.com/politica/2026/12/17/paro-de-la-cgt-el-lunes-habra-colectivos-pero-los-vuelos-administracion-publica-y-recoleccion-de-basura-estaran-afectados/, https://www.datagremial.com/informacion-general/la-catt-confirmo-su-adhesion-al-paro-de-la-cgt-del-lunes-2026121616440"
+        },
+        {
+            "es_evento_relevante": true,
+            "fecha": "2026-12-21",
+            "horario": "10:00",
             "lugar": "Lugares de trabajo",
             "quien": "CGT",
             "tipo_medida": "Paro",
@@ -19630,16 +19640,6 @@
             "tipo_medida": "Paro",
             "motivo": "Pérdida de puestos de trabajo, deterioro salarial y avance sobre derechos laborales",
             "fuente": "https://www.conclusion.com.ar/gremiales/la-cgt-defendio-el-paro-y-aseguro-que-no-es-partidario-ni-responde-a-intereses-politicos/12/2026/, https://elciudadanoweb.com/paro-de-la-cgt-cuando-es-que-servicios-habra-y-cuales-no/, https://elciudadanoweb.com/paro-de-4-horas-de-la-cgt-la-catt-confirmo-su-adhesion-total-para-el-lunes/, https://11noticias.com/gremial/municipales-santafesinos-se-suman-a-la-protesta-de-la-cgt-del-lunes-21_54221, https://www.datagremial.com/informacion-general/mas-de-30-organizaciones-sindicales-alineadas-con-luis-barrionuevo-no-van-adherir-al-paro-de-cuatro-horas-de-la-cgt-2026121615560, https://estadodealerta.com.ar/las-regionales-de-la-cgt-ratificaron-su-respaldo-al-paro-del-lunes-21-y-se-preparan-para-asambleas-y-volanteadas/, https://www.infobae.com/politica/2026/12/16/mas-de-30-gremios-liderados-por-luis-barrionuevo-rechazan-el-paro-de-4-horas-de-la-cgt-y-exigen-una-huelga-de-24-horas/, https://www.infobae.com/politica/2026/12/05/desde-la-cgt-defendieron-el-paro-de-cuatro-horas-aunque-admitieron-su-impacto-real/, https://www.inforegion.com.ar/2026/12/04/ate-califico-de-insuficiente-el-paro-de-cuatro-horas-de-la-cgt-y-reclamo-una-huelga-general/, https://www.datagremial.com/informacion-general/la-cgt-confirmo-la-fecha-y-modalidad-del-proximo-paro-sera-de-4-horas-y-antes-de-navidad-202612317470"
-        },
-        {
-            "es_evento_relevante": true,
-            "fecha": "2026-12-21",
-            "horario": "10:00-14:00",
-            "lugar": "No especificado",
-            "quien": "CGT y sindicatos adherentes (APLA, Aeronavegantes, CATT, Camioneros, La Bancaria)",
-            "tipo_medida": "Paro",
-            "motivo": "Rechazo a políticas de ajuste y desregulaciones, defensa de derechos laborales",
-            "fuente": "https://www.infobae.com/politica/2026/12/17/paro-de-la-cgt-el-lunes-habra-colectivos-pero-los-vuelos-administracion-publica-y-recoleccion-de-basura-estaran-afectados/, https://www.datagremial.com/informacion-general/la-catt-confirmo-su-adhesion-al-paro-de-la-cgt-del-lunes-2026121616440"
         },
         {
             "es_evento_relevante": true,
