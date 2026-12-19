@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-12-19T00:41:47.363352-03:00",
+    "last_updated": "2026-12-19T06:58:05.731062-03:00",
     "events": [
         {
             "es_evento_relevante": true,
@@ -19560,6 +19560,16 @@
             "tipo_medida": "Movilización",
             "motivo": "Financiamiento universitario y presupuesto para casas de estudio",
             "fuente": "https://11noticias.com/gremial/la-coad-confirmo-que-se-tomaran-los-examenes-en-la-unr_53949"
+        },
+        {
+            "es_evento_relevante": true,
+            "fecha": "2026-12-19",
+            "horario": "10:00",
+            "lugar": "Intersección de avenida Presidente Perón y bulevar Avellaneda, Rosario",
+            "quien": "CATT Rosario y Corriente Clasista y Combativa (CCC)",
+            "tipo_medida": "Marcha",
+            "motivo": "Conmemoración del 25° aniversario del estallido social de 2001 y reclamo de justicia por las víctimas de la represión",
+            "fuente": "https://www.conclusion.com.ar/gremiales/a-25-anos-del-estallido-de-2001-gremios-del-transporte-marcharan-este-sabado-en-rosario-realizaran-un-acto-y-una-olla-popular/12/2026/"
         },
         {
             "es_evento_relevante": true,
