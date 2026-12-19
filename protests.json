@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-12-19T06:58:05.731062-03:00",
+    "last_updated": "2026-12-19T12:35:02.142024-03:00",
     "events": [
         {
             "es_evento_relevante": true,
@@ -19977,10 +19977,10 @@
             "fecha": "No especificado",
             "horario": "13:00",
             "lugar": "No especificado",
-            "quien": "Asociación Bancaria",
-            "tipo_medida": "Paro",
-            "motivo": "No especificado",
-            "fuente": "https://www.conclusion.com.ar/politica/sergio-palazzo-confirmo-la-modalidad-del-paro-bancario-y-advirtio-por-la-gravedad-institucional-tras-la-muerte-en-el-pami/12/2026/, https://www.infobae.com/politica/2026/12/16/los-bancarios-se-suman-al-paro-de-la-gct-de-cuatro-horas-el-21-de-diciembre-y-no-atenderan-al-publico-de-13-a-15/"
+            "quien": "Mesa Sindical",
+            "tipo_medida": "Movilización",
+            "motivo": "Reclamo por aumento del 35% en salarios y jubilaciones, emergencia laboral para frenar despidos, moratoria de deudas familiares y oposición a la entrega del patrimonio nacional, en rechazo a las cifras oficiales de inflación",
+            "fuente": "https://estadodealerta.com.ar/la-mesa-sindical-denuncio-que-la-inflacion-oficial-no-refleja-la-realidad-y-reclamo-aumento-de-35-para-salarios-y-jubilaciones/, https://www.conclusion.com.ar/politica/sergio-palazzo-confirmo-la-modalidad-del-paro-bancario-y-advirtio-por-la-gravedad-institucional-tras-la-muerte-en-el-pami/12/2026/, https://www.infobae.com/politica/2026/12/16/los-bancarios-se-suman-al-paro-de-la-gct-de-cuatro-horas-el-21-de-diciembre-y-no-atenderan-al-publico-de-13-a-15/"
         },
         {
             "es_evento_relevante": true,
