@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-12-19T19:49:14.526041-03:00",
+    "last_updated": "2026-12-19T22:45:26.694430-03:00",
     "events": [
         {
             "es_evento_relevante": true,
@@ -19630,6 +19630,16 @@
             "tipo_medida": "Movilización",
             "motivo": "Conmemoración del Argentinazo y reivindicaciones obreras populares contra políticas de ajuste de Milei",
             "fuente": "https://prensaobrera.com/politicas/mar-del-plata-masivo-repudio-a-la-presencia-de-milei, https://www.infobae.com/politica/2026/09/19/que-dice-el-documento-que-se-leera-en-la-marcha-de-la-bronca-organizada-por-la-izquierda/"
+        },
+        {
+            "es_evento_relevante": true,
+            "fecha": "2026-12-19",
+            "horario": "No especificado",
+            "lugar": "No especificado",
+            "quien": "CGT, Solidaires, Chalecos Amarillos y organizaciones juveniles",
+            "tipo_medida": "Marcha",
+            "motivo": "Reclamos por salarios, alto costo de vida y defensa de libertades públicas",
+            "fuente": "https://www.conclusion.com.ar/internacionales/francia-movilizara-a-70-000-agentes-frente-a-las-protestas-sociales-del-fin-de-semana/12/2026/"
         },
         {
             "es_evento_relevante": true,
