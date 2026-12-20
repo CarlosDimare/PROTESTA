@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-12-20T15:22:51.119297-03:00",
+    "last_updated": "2026-12-20T19:11:14.926715-03:00",
     "events": [
         {
             "es_evento_relevante": true,
@@ -19663,6 +19663,16 @@
         },
         {
             "es_evento_relevante": true,
+            "fecha": "2026-12-20",
+            "horario": "No especificado",
+            "lugar": "Ciudad Autónoma de Buenos Aires",
+            "quien": "Confederación General del Trabajo (CGT)",
+            "tipo_medida": "Paro",
+            "motivo": "Reclamo laboral no especificado",
+            "fuente": "https://www.inforegion.com.ar/2026/12/20/paro-de-la-cgt-el-gobierno-porteno-exigio-garantizar-el-50-del-transporte-y-el-75-de-la-recoleccion/"
+        },
+        {
+            "es_evento_relevante": true,
             "fecha": "2026-12-21",
             "horario": "00:00",
             "lugar": "Ciudad Autónoma de Buenos Aires",
@@ -19670,6 +19680,16 @@
             "tipo_medida": "Paro",
             "motivo": "Reclamos laborales generales",
             "fuente": "https://www.infobae.com/politica/2026/12/20/paro-de-la-cgt-la-ciudad-de-buenos-aires-intimo-a-los-gremios-a-garantizar-servicios-minimos-de-colectivos-subtes-y-recoleccion-de-residuos/"
+        },
+        {
+            "es_evento_relevante": true,
+            "fecha": "2026-12-21",
+            "horario": "10:00",
+            "lugar": "Rosario",
+            "quien": "CGT, ATE",
+            "tipo_medida": "Paro general parcial",
+            "motivo": "Reivindicaciones laborales",
+            "fuente": "https://elciudadanoweb.com/paro-de-la-cgt-y-ate-este-lunes-uno-por-uno-los-servicios-afectados-en-rosario/"
         },
         {
             "es_evento_relevante": true,
