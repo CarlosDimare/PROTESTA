@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-12-20T22:54:48.828932-03:00",
+    "last_updated": "2026-12-21T05:28:52.358324-03:00",
     "events": [
         {
             "es_evento_relevante": true,
@@ -19820,6 +19820,16 @@
             "tipo_medida": "Paro",
             "motivo": "Defensa de derechos laborales y cuestionamiento a políticas de desregulación en transporte (Marina Mercante y sector aeronáutico)",
             "fuente": "https://www.inforegion.com.ar/2026/12/16/confirmado-el-paro-general-la-catt-confirmo-su-adhesion-total-a-la-medida-de-fuerza-del-lunes/"
+        },
+        {
+            "es_evento_relevante": true,
+            "fecha": "2026-12-27",
+            "horario": "10:00-14:00",
+            "lugar": "No especificado",
+            "quien": "CGT",
+            "tipo_medida": "Paro",
+            "motivo": "Rechazo a reformas laborales y deterioro socioeconómico bajo el gobierno de Javier Milei, con el lema 'La salud, el salario y el trabajo no pueden esperar'",
+            "fuente": "https://www.infobae.com/politica/2026/12/21/paro-de-la-cgt-a-que-hora-comienza-y-que-servicios-se-veran-afectados/"
         },
         {
             "es_evento_relevante": true,
