@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-12-21T15:48:56.844477-03:00",
+    "last_updated": "2026-12-21T22:21:11.043147-03:00",
     "events": [
         {
             "es_evento_relevante": true,
@@ -19694,22 +19694,22 @@
         {
             "es_evento_relevante": true,
             "fecha": "2026-12-21",
+            "horario": "08:00",
+            "lugar": "Rosario, Santa Fe",
+            "quien": "Confederación General del Trabajo (CGT)",
+            "tipo_medida": "Paro",
+            "motivo": "Reclamos laborales no especificados",
+            "fuente": "https://elciudadanoweb.com/por-el-paro-nacional-de-la-cgt-este-lunes-21-de-diciembre-por-la-manana-no-habra-servicio-de-recoleccion-de-residuos/, https://www.infobae.com/politica/2026/12/21/paro-de-la-cgt-en-vivo-las-ultimas-noticias-de-hoy-21-de-diciembre-minuto-a-minuto/, https://elciudadanoweb.com/por-el-paro-nacional-de-la-cgt-el-lunes-21-de-diciembre-por-la-manana-no-habra-servicio-de-recoleccion-de-residuos/, https://www.infobae.com/politica/2026/12/20/paro-de-la-cgt-que-servicios-se-veran-afectados-y-que-gremios-no-adhirieron-a-la-medida-de-fuerza/, https://www.conclusion.com.ar/la-ciudad/por-el-paro-de-la-cgt-no-habra-recoleccion-de-residuos-durante-la-manana-del-lunes-en-rosario/12/2026/, https://estadodealerta.com.ar/la-cgt-compartio-un-balance-critico-de-los-tres-anos-de-gobierno-de-milei-y-reforzo-el-paro-del-21/, https://estadodealerta.com.ar/la-cgt-justifico-el-paro-de-cuatro-horas-del-lunes-21-con-un-balance-critico-de-tres-anos-de-gobierno-de-milei/, https://www.conclusion.com.ar/gremiales/la-cgt-defendio-el-paro-y-aseguro-que-no-es-partidario-ni-responde-a-intereses-politicos/12/2026/, https://elciudadanoweb.com/paro-de-la-cgt-cuando-es-que-servicios-habra-y-cuales-no/, https://elciudadanoweb.com/paro-de-4-horas-de-la-cgt-la-catt-confirmo-su-adhesion-total-para-el-lunes/, https://11noticias.com/gremial/municipales-santafesinos-se-suman-a-la-protesta-de-la-cgt-del-lunes-21_54221, https://www.datagremial.com/informacion-general/mas-de-30-organizaciones-sindicales-alineadas-con-luis-barrionuevo-no-van-adherir-al-paro-de-cuatro-horas-de-la-cgt-2026121615560, https://estadodealerta.com.ar/las-regionales-de-la-cgt-ratificaron-su-respaldo-al-paro-del-lunes-21-y-se-preparan-para-asambleas-y-volanteadas/, https://www.infobae.com/politica/2026/12/16/mas-de-30-gremios-liderados-por-luis-barrionuevo-rechazan-el-paro-de-4-horas-de-la-cgt-y-exigen-una-huelga-de-24-horas/, https://www.infobae.com/politica/2026/12/05/desde-la-cgt-defendieron-el-paro-de-cuatro-horas-aunque-admitieron-su-impacto-real/, https://www.inforegion.com.ar/2026/12/04/ate-califico-de-insuficiente-el-paro-de-cuatro-horas-de-la-cgt-y-reclamo-una-huelga-general/, https://www.datagremial.com/informacion-general/la-cgt-confirmo-la-fecha-y-modalidad-del-proximo-paro-sera-de-4-horas-y-antes-de-navidad-202612317470"
+        },
+        {
+            "es_evento_relevante": true,
+            "fecha": "2026-12-21",
             "horario": "10:00",
             "lugar": "Accesos a la ciudad de Buenos Aires (Puente Pueyrredón, Panamericana, Acceso Oeste, Autopista Buenos Aires-La Plata)",
             "quien": "CGT y UTEP",
             "tipo_medida": "Paro con movilizaciones",
             "motivo": "Reclamo por pan, trabajo y contra la situación económica y las reformas laborales",
             "fuente": "https://www.infobae.com/politica/2026/12/21/la-utep-preve-cortes-sorpresivos-hoy-en-los-principales-accesos-a-caba-durante-el-paro-de-la-cgt/, https://www.infobae.com/politica/2026/12/18/paro-de-la-cgt-los-movimientos-sociales-se-suman-a-la-medida-de-fuerza-con-movilizaciones-y-ollas-populares-en-todo-el-pais/"
-        },
-        {
-            "es_evento_relevante": true,
-            "fecha": "2026-12-21",
-            "horario": "10:00",
-            "lugar": "Lugares de trabajo (asambleas)",
-            "quien": "Confederación General del Trabajo (CGT)",
-            "tipo_medida": "Paro",
-            "motivo": "Reclamo por salud, salario y trabajo contra políticas económicas y laborales del gobierno de Milei",
-            "fuente": "https://www.infobae.com/politica/2026/12/21/paro-de-la-cgt-en-vivo-las-ultimas-noticias-de-hoy-21-de-diciembre-minuto-a-minuto/, https://elciudadanoweb.com/por-el-paro-nacional-de-la-cgt-el-lunes-21-de-diciembre-por-la-manana-no-habra-servicio-de-recoleccion-de-residuos/, https://www.infobae.com/politica/2026/12/20/paro-de-la-cgt-que-servicios-se-veran-afectados-y-que-gremios-no-adhirieron-a-la-medida-de-fuerza/, https://www.conclusion.com.ar/la-ciudad/por-el-paro-de-la-cgt-no-habra-recoleccion-de-residuos-durante-la-manana-del-lunes-en-rosario/12/2026/, https://estadodealerta.com.ar/la-cgt-compartio-un-balance-critico-de-los-tres-anos-de-gobierno-de-milei-y-reforzo-el-paro-del-21/, https://estadodealerta.com.ar/la-cgt-justifico-el-paro-de-cuatro-horas-del-lunes-21-con-un-balance-critico-de-tres-anos-de-gobierno-de-milei/, https://www.conclusion.com.ar/gremiales/la-cgt-defendio-el-paro-y-aseguro-que-no-es-partidario-ni-responde-a-intereses-politicos/12/2026/, https://elciudadanoweb.com/paro-de-la-cgt-cuando-es-que-servicios-habra-y-cuales-no/, https://elciudadanoweb.com/paro-de-4-horas-de-la-cgt-la-catt-confirmo-su-adhesion-total-para-el-lunes/, https://11noticias.com/gremial/municipales-santafesinos-se-suman-a-la-protesta-de-la-cgt-del-lunes-21_54221, https://www.datagremial.com/informacion-general/mas-de-30-organizaciones-sindicales-alineadas-con-luis-barrionuevo-no-van-adherir-al-paro-de-cuatro-horas-de-la-cgt-2026121615560, https://estadodealerta.com.ar/las-regionales-de-la-cgt-ratificaron-su-respaldo-al-paro-del-lunes-21-y-se-preparan-para-asambleas-y-volanteadas/, https://www.infobae.com/politica/2026/12/16/mas-de-30-gremios-liderados-por-luis-barrionuevo-rechazan-el-paro-de-4-horas-de-la-cgt-y-exigen-una-huelga-de-24-horas/, https://www.infobae.com/politica/2026/12/05/desde-la-cgt-defendieron-el-paro-de-cuatro-horas-aunque-admitieron-su-impacto-real/, https://www.inforegion.com.ar/2026/12/04/ate-califico-de-insuficiente-el-paro-de-cuatro-horas-de-la-cgt-y-reclamo-una-huelga-general/, https://www.datagremial.com/informacion-general/la-cgt-confirmo-la-fecha-y-modalidad-del-proximo-paro-sera-de-4-horas-y-antes-de-navidad-202612317470"
         },
         {
             "es_evento_relevante": true,
@@ -19805,6 +19805,16 @@
             "es_evento_relevante": true,
             "fecha": "2026-12-21",
             "horario": "No especificado",
+            "lugar": "Aeropuertos nacionales (Ezeiza, Aeroparque, Córdoba, Salta, Rosario, entre otros)",
+            "quien": "ATE-ANAC (Asociación Trabajadores del Estado - Administración Nacional de Aviación Civil)",
+            "tipo_medida": "Paro con movilización",
+            "motivo": "Reclamo por congelamiento salarial, servicios mínimos insuficientes y condiciones laborales en ANAC",
+            "fuente": "https://www.datagremial.com/informacion-general/no-hubo-avance-en-el-conflicto-en-la-anac-ate-ratifico-las-protestas-que-afectaran-vuelos-en-las-fiestas-2026122116270"
+        },
+        {
+            "es_evento_relevante": true,
+            "fecha": "2026-12-21",
+            "horario": "No especificado",
             "lugar": "Aeroparque Jorge Newbery",
             "quien": "ATE (Asociación de Trabajadores del Estado) y trabajadores de GPS en lucha",
             "tipo_medida": "Movilización",
@@ -19834,12 +19844,32 @@
         {
             "es_evento_relevante": true,
             "fecha": "2026-12-22",
+            "horario": "11:00",
+            "lugar": "Plaza Congreso",
+            "quien": "Alerta Roja, Fuera Mekorot, Basta de Falsas Soluciones",
+            "tipo_medida": "Movilización",
+            "motivo": "Rechazo al tratado ARTI y el Super RIGI por su carácter neocolonial y extractivista",
+            "fuente": "https://www.laizquierdadiario.com/ARTI-concentracion-en-Plaza-Congreso-en-defensa-de-la-soberania"
+        },
+        {
+            "es_evento_relevante": true,
+            "fecha": "2026-12-22",
             "horario": "No especificado",
             "lugar": "Aeropuertos y vuelos de cabotaje",
             "quien": "Infobae Política",
             "tipo_medida": "Paro",
             "motivo": "Reclamo laboral no especificado, vinculado a presión de legisladores por plazos navideños",
             "fuente": "https://www.infobae.com/politica/2026/12/18/el-oficialismo-busca-sancionar-el-presupuesto-2027-y-el-super-rigi-en-diputados-el-martes/"
+        },
+        {
+            "es_evento_relevante": true,
+            "fecha": "2026-12-23",
+            "horario": "No especificado",
+            "lugar": "Rutas de Misiones",
+            "quien": "MCL, Campesinos del km 85 de la RP 18, MPL, ATE Montecarlo, Coordinadora Indígena y Sindicato de Tareferos",
+            "tipo_medida": "Corte de ruta",
+            "motivo": "Reclamo por recomposición salarial, medidas de desendeudamiento familiar y cese del hostigamiento a aldeas mbya",
+            "fuente": "https://www.laizquierdadiario.com/Organizaciones-sociales-realizaron-corte-de-ruta-Esperan-reunion-con-el-gobierno-provincial"
         },
         {
             "es_evento_relevante": true,
@@ -19910,6 +19940,16 @@
             "tipo_medida": "Movilización",
             "motivo": "Reclamos ciudadanos",
             "fuente": "https://prensaobrera.com/seccion/movimiento-piquetero"
+        },
+        {
+            "es_evento_relevante": true,
+            "fecha": "2027-01-05",
+            "horario": "No especificado",
+            "lugar": "Aeropuertos nacionales afectados (Rosario, Salta, Jujuy, Comodoro Rivadavia, Posadas, Resistencia, entre otros)",
+            "quien": "Asociación Trabajadores del Estado (ATE)",
+            "tipo_medida": "Paro",
+            "motivo": "Reclamo por condiciones laborales en ANAC y contra la utilización perversa de la conciliación obligatoria por parte del gobierno",
+            "fuente": "https://www.datagremial.com/informacion-general/la-secretaria-de-trabajo-dicto-la-conciliacion-obligatoria-y-se-levanto-el-paro-de-ate-en-los-aeropuertos-20261221201800"
         },
         {
             "es_evento_relevante": true,
