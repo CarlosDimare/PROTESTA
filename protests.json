@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-12-21T22:21:11.043147-03:00",
+    "last_updated": "2026-12-22T05:37:58.487772-03:00",
     "events": [
         {
             "es_evento_relevante": true,
@@ -19844,6 +19844,16 @@
         {
             "es_evento_relevante": true,
             "fecha": "2026-12-22",
+            "horario": "10:00",
+            "lugar": "Tribunales de Comodoro Py (Comisaría 1° de la Federal), Buenos Aires",
+            "quien": "Colectivo de organizaciones de derechos humanos (Madres de Plaza de Mayo Línea Fundadora, Liga Argentina por los Derechos Humanos, Asamblea Permanente por los Derechos Humanos, Familiares de Desaparecidos y Detenidos por razones políticas, Red Nacional de H.I.J.O.S., Familiares y compañeros de los 1 de la Santa Cruz, y organizaciones de la izquierda)",
+            "tipo_medida": "Movilización",
+            "motivo": "Reclamar la libertad de 10 personas detenidas sin pruebas como represalia por la fuga de Leonardo Bertulazzi, exintegrante de las Brigadas Rojas con estatus de refugiado político retirado",
+            "fuente": "https://prensaobrera.com/libertades-democraticas/manifestacion-contra-las-detenciones-arbitrarias-y-persecutorias-tras-la-fuga-de-leonardo-bertulazzi"
+        },
+        {
+            "es_evento_relevante": true,
+            "fecha": "2026-12-22",
             "horario": "11:00",
             "lugar": "Plaza Congreso",
             "quien": "Alerta Roja, Fuera Mekorot, Basta de Falsas Soluciones",
@@ -19854,12 +19864,32 @@
         {
             "es_evento_relevante": true,
             "fecha": "2026-12-22",
+            "horario": "14:00",
+            "lugar": "Congreso de la Nación",
+            "quien": "SICONARA y gremios de la actividad marítima y fluvial",
+            "tipo_medida": "Marcha",
+            "motivo": "Rechazo a la reforma del Régimen de Cabotaje que se tratará en la Cámara de Diputados",
+            "fuente": "https://www.infobae.com/politica/2026/12/22/los-gremios-maritimos-marchan-al-congreso-en-rechazo-a-la-reforma-de-cabotaje-que-ya-tiene-media-sancion/"
+        },
+        {
+            "es_evento_relevante": true,
+            "fecha": "2026-12-22",
             "horario": "No especificado",
             "lugar": "Aeropuertos y vuelos de cabotaje",
             "quien": "Infobae Política",
             "tipo_medida": "Paro",
             "motivo": "Reclamo laboral no especificado, vinculado a presión de legisladores por plazos navideños",
             "fuente": "https://www.infobae.com/politica/2026/12/18/el-oficialismo-busca-sancionar-el-presupuesto-2027-y-el-super-rigi-en-diputados-el-martes/"
+        },
+        {
+            "es_evento_relevante": true,
+            "fecha": "2026-12-23",
+            "horario": "No especificado",
+            "lugar": "Aeropuertos y dependencias públicas",
+            "quien": "ATE",
+            "tipo_medida": "Paro",
+            "motivo": "Rechazo a las políticas económicas y laborales del Gobierno",
+            "fuente": "https://www.datagremial.com/informacion-general/comenzo-el-paro-de-cuatro-horas-de-la-cgt-que-servicios-y-actividades-se-veran-afectadas-y-cuales-no-202612219530"
         },
         {
             "es_evento_relevante": true,
