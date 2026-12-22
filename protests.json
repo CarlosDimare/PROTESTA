@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-12-22T05:37:58.487772-03:00",
+    "last_updated": "2026-12-22T13:47:28.271816-03:00",
     "events": [
         {
             "es_evento_relevante": true,
@@ -19865,6 +19865,36 @@
             "es_evento_relevante": true,
             "fecha": "2026-12-22",
             "horario": "14:00",
+            "lugar": "No especificado",
+            "quien": "Centro de Patrones y FESIMAF (sindicatos del transporte marítimo y fluvial)",
+            "tipo_medida": "Movilización",
+            "motivo": "Rechazo al proyecto de ley para apertura a banderas extranjeras, por temor a destruir la flota nacional y facilitar operaciones vinculadas a la ocupación británica en las islas Malvinas",
+            "fuente": "https://11noticias.com/gremial/alerta-gremios-maritimos-y-fluviales-marchan-al-congreso-contra-la-desregulacion-del-cabotaje_54328, https://www.conclusion.com.ar/gremiales/el-gobierno-dicto-la-conciliacion-obligatoria-y-freno-los-paros-que-afectaban-los-vuelos-durante-las-fiestas/12/2026/"
+        },
+        {
+            "es_evento_relevante": true,
+            "fecha": "2026-12-22",
+            "horario": "14:00",
+            "lugar": "Congreso Nacional",
+            "quien": "Gremios marítimos, fluviales y portuarios",
+            "tipo_medida": "Movilización",
+            "motivo": "Rechazo a la reforma del régimen de cabotaje que permitiría buques extranjeros transportar mercaderías entre puertos argentinos",
+            "fuente": "https://www.conclusion.com.ar/gremiales/gremios-maritimos-fluviales-y-portuarios-marchan-al-congreso-contra-la-apertura-del-cabotaje-a-buques-extranjeros/12/2026/"
+        },
+        {
+            "es_evento_relevante": true,
+            "fecha": "2026-12-22",
+            "horario": "14:00",
+            "lugar": "Congreso de la Nación, Ciudad Autónoma de Buenos Aires",
+            "quien": "Centro de Patrones y Oficiales Fluviales, de Pesca y de Cabotaje Marítimo, Federación Sindical Marítima y Fluvial (FESIMAF) y gremios del transporte",
+            "tipo_medida": "Marcha",
+            "motivo": "Rechazo al proyecto de desregulación del cabotaje nacional, en defensa de la Marina Mercante Nacional, el trabajo argentino y la soberanía logística",
+            "fuente": "https://www.datagremial.com/informacion-general/gremios-maritimos-y-fluviales-marchan-hoy-al-congreso-de-la-nacion-contra-la-desregulacion-del-cabotaje-20261222101000"
+        },
+        {
+            "es_evento_relevante": true,
+            "fecha": "2026-12-22",
+            "horario": "14:00",
             "lugar": "Congreso de la Nación",
             "quien": "SICONARA y gremios de la actividad marítima y fluvial",
             "tipo_medida": "Marcha",
@@ -19880,6 +19910,16 @@
             "tipo_medida": "Paro",
             "motivo": "Reclamo laboral no especificado, vinculado a presión de legisladores por plazos navideños",
             "fuente": "https://www.infobae.com/politica/2026/12/18/el-oficialismo-busca-sancionar-el-presupuesto-2027-y-el-super-rigi-en-diputados-el-martes/"
+        },
+        {
+            "es_evento_relevante": true,
+            "fecha": "2026-12-23",
+            "horario": "10:00",
+            "lugar": "Aeropuertos de todo el país",
+            "quien": "ATE-ANAC",
+            "tipo_medida": "Movilización",
+            "motivo": "Desfinanciamiento de ANAC, paritarias sin respuestas y problemas de seguridad operativa",
+            "fuente": "https://www.datagremial.com/informacion-general/ate-anac-denuncio-que-el-desfinanciamiento-ya-compromete-la-seguridad-en-los-aeropuertos-y-convoco-a-asambleas-en-todo-el-pais-20261222113300"
         },
         {
             "es_evento_relevante": true,
