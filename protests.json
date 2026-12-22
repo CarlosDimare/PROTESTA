@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-12-22T13:47:28.271816-03:00",
+    "last_updated": "2026-12-22T18:56:59.040467-03:00",
     "events": [
         {
             "es_evento_relevante": true,
@@ -19915,6 +19915,16 @@
             "es_evento_relevante": true,
             "fecha": "2026-12-23",
             "horario": "10:00",
+            "lugar": "No especificado",
+            "quien": "Confederación General del Trabajo (CGT)",
+            "tipo_medida": "Paro",
+            "motivo": "Rechazo al modelo económico, reclamos por pérdida de empleos formales, inflación, ajuste jubilatorio y exclusión de los trabajadores en las políticas económicas",
+            "fuente": "https://elciudadanoweb.com/la-cgt-cargo-contra-el-gobierno-tras-el-paro-se-perdieron-57-000-empleos-formales-desde-la-reforma-laboral/, https://www.inforegion.com.ar/2026/12/16/confirmado-el-paro-general-la-catt-confirmo-su-adhesion-total-a-la-medida-de-fuerza-del-lunes/"
+        },
+        {
+            "es_evento_relevante": true,
+            "fecha": "2026-12-23",
+            "horario": "10:00",
             "lugar": "Aeropuertos de todo el país",
             "quien": "ATE-ANAC",
             "tipo_medida": "Movilización",
@@ -19940,16 +19950,6 @@
             "tipo_medida": "Corte de ruta",
             "motivo": "Reclamo por recomposición salarial, medidas de desendeudamiento familiar y cese del hostigamiento a aldeas mbya",
             "fuente": "https://www.laizquierdadiario.com/Organizaciones-sociales-realizaron-corte-de-ruta-Esperan-reunion-con-el-gobierno-provincial"
-        },
-        {
-            "es_evento_relevante": true,
-            "fecha": "2026-12-23",
-            "horario": "No especificado",
-            "lugar": "No especificado",
-            "quien": "CATT y CGT",
-            "tipo_medida": "Paro",
-            "motivo": "Defensa de derechos laborales y cuestionamiento a políticas de desregulación en transporte (Marina Mercante y sector aeronáutico)",
-            "fuente": "https://www.inforegion.com.ar/2026/12/16/confirmado-el-paro-general-la-catt-confirmo-su-adhesion-total-a-la-medida-de-fuerza-del-lunes/"
         },
         {
             "es_evento_relevante": true,
