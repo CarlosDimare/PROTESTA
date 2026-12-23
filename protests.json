@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-12-22T18:56:59.040467-03:00",
+    "last_updated": "2026-12-22T23:20:38.334016-03:00",
     "events": [
         {
             "es_evento_relevante": true,
@@ -19905,6 +19905,16 @@
             "es_evento_relevante": true,
             "fecha": "2026-12-22",
             "horario": "No especificado",
+            "lugar": "Ciudad de Buenos Aires",
+            "quien": "Sindicato de Camioneros porteño",
+            "tipo_medida": "Movilización",
+            "motivo": "Cobro de salarios adeudados de noviembre, aguinaldo y premio de la actividad",
+            "fuente": "https://www.conclusion.com.ar/gremiales/se-agrava-la-crisis-de-oca-no-pago-los-sueldos-de-noviembre-en-santa-fe-y-camioneros-reclama-un-paro-nacional/12/2026/"
+        },
+        {
+            "es_evento_relevante": true,
+            "fecha": "2026-12-22",
+            "horario": "No especificado",
             "lugar": "Aeropuertos y vuelos de cabotaje",
             "quien": "Infobae Política",
             "tipo_medida": "Paro",
@@ -19930,6 +19940,16 @@
             "tipo_medida": "Movilización",
             "motivo": "Desfinanciamiento de ANAC, paritarias sin respuestas y problemas de seguridad operativa",
             "fuente": "https://www.datagremial.com/informacion-general/ate-anac-denuncio-que-el-desfinanciamiento-ya-compromete-la-seguridad-en-los-aeropuertos-y-convoco-a-asambleas-en-todo-el-pais-20261222113300"
+        },
+        {
+            "es_evento_relevante": true,
+            "fecha": "2026-12-23",
+            "horario": "No especificado",
+            "lugar": "Universidades públicas",
+            "quien": "Gremios universitarios (FEDUN)",
+            "tipo_medida": "Movilización",
+            "motivo": "Reclamo por presupuesto universitario",
+            "fuente": "https://www.datagremial.com/escenario/el-malestar-contra-el-modelo-libertario-se-expreso-mas-alla-de-las-cuatro-horas-de-paro-de-la-cgt-20261222100000"
         },
         {
             "es_evento_relevante": true,
