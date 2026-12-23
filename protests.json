@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-12-23T05:25:11.550712-03:00",
+    "last_updated": "2026-12-23T13:23:36.874742-03:00",
     "events": [
         {
             "es_evento_relevante": true,
@@ -20020,6 +20020,16 @@
             "tipo_medida": "Plenario Provincial",
             "motivo": "Preparar el no inicio del ciclo escolar 2027 y definir medidas de fuerza contra salarios de miseria, precarización laboral y cierros educativos",
             "fuente": "https://prensaobrera.com/sindicales/rio-negro-una-propuesta-de-pobreza-para-la-docencia-y-estatales-respondamos-con-paro-y-preparemos-el-no-inicio"
+        },
+        {
+            "es_evento_relevante": true,
+            "fecha": "2027-01-02",
+            "horario": "10:00",
+            "lugar": "Mar del Plata",
+            "quien": "Asociación Argentina de Capitanes, Pilotos y Patrones de Pesca",
+            "tipo_medida": "Paro total",
+            "motivo": "Reclamos salariales, actualización de valores convencionales de la merluza hubbsi, y cuestionamiento a irregularidades en la industria pesquera (subdeclaración de capturas, pago en negro y evasión previsional)",
+            "fuente": "https://motoreconomico.com.ar/capitanes-pilotos-y-patrones-de-pesca-anunciaron-un-paro-total-para-los-primeros-dias-de-enero-de-2027/"
         },
         {
             "es_evento_relevante": true,
