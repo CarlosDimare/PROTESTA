@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-12-23T18:53:01.066042-03:00",
+    "last_updated": "2026-12-23T23:17:44.716380-03:00",
     "events": [
         {
             "es_evento_relevante": true,
@@ -19970,6 +19970,16 @@
             "tipo_medida": "Corte de ruta",
             "motivo": "Reclamo por recomposición salarial, medidas de desendeudamiento familiar y cese del hostigamiento a aldeas mbya",
             "fuente": "https://www.laizquierdadiario.com/Organizaciones-sociales-realizaron-corte-de-ruta-Esperan-reunion-con-el-gobierno-provincial"
+        },
+        {
+            "es_evento_relevante": true,
+            "fecha": "2026-12-24",
+            "horario": "No especificado",
+            "lugar": "Ministerio de Salud de la Ciudad de Buenos Aires",
+            "quien": "ATE Capital y Asociación de Profesionales de Servicio Social del GCBA (APSS)",
+            "tipo_medida": "Movilización",
+            "motivo": "Reclamar contra despidos, recortes en salud y exigir reincorporación de despedidos",
+            "fuente": "https://estadodealerta.com.ar/despidos-por-telefono-y-recorte-de-horas-extras-el-ajuste-macrista-golpea-duro-a-la-salud-portena/"
         },
         {
             "es_evento_relevante": true,
