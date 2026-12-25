@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-12-25T06:54:05.652709-03:00",
+    "last_updated": "2026-12-25T14:13:46.488376-03:00",
     "events": [
         {
             "es_evento_relevante": true,
@@ -19983,6 +19983,16 @@
         },
         {
             "es_evento_relevante": true,
+            "fecha": "2026-12-26",
+            "horario": "No especificado",
+            "lugar": "Girona y Vigo",
+            "quien": "Corriente Revolucionaria de Trabajadores (CRT), Corriente Roja – Cuarta Internacional, Contracorriente, Pan y Rosas",
+            "tipo_medida": "Asamblea",
+            "motivo": "Organizar resistencia al nuevo gobierno de derecha y construir una nueva organización socialista revolucionaria",
+            "fuente": "https://www.laizquierdadiario.com/Asambleas-en-el-Estado-espanol-para-organizar-la-resistencia-y-construir-un-nuevo-partido"
+        },
+        {
+            "es_evento_relevante": true,
             "fecha": "2026-12-27",
             "horario": "10:00-14:00",
             "lugar": "No especificado",
@@ -20024,12 +20034,12 @@
         {
             "es_evento_relevante": true,
             "fecha": "2027-01-01",
-            "horario": "No especificado",
+            "horario": "00:00",
             "lugar": "No especificado",
-            "quien": "UnTER",
-            "tipo_medida": "Plenario Provincial",
-            "motivo": "Preparar el no inicio del ciclo escolar 2027 y definir medidas de fuerza contra salarios de miseria, precarización laboral y cierros educativos",
-            "fuente": "https://prensaobrera.com/sindicales/rio-negro-una-propuesta-de-pobreza-para-la-docencia-y-estatales-respondamos-con-paro-y-preparemos-el-no-inicio"
+            "quien": "CCOO y CGT de España",
+            "tipo_medida": "Huelga",
+            "motivo": "Mejoras salariales y laborales, incluyendo pago por kilómetro, compensaciones por uso de herramientas y adicionales por condiciones de trabajo",
+            "fuente": "https://www.conclusion.com.ar/internacionales/navidad-sin-cadeteria-los-trabajadores-de-glovo-uber-eats-y-just-eat-van-al-paro-en-espana/12/2026/, https://prensaobrera.com/sindicales/rio-negro-una-propuesta-de-pobreza-para-la-docencia-y-estatales-respondamos-con-paro-y-preparemos-el-no-inicio"
         },
         {
             "es_evento_relevante": true,
