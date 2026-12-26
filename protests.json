@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-12-26T12:36:46.537458-03:00",
+    "last_updated": "2026-12-26T17:00:34.466466-03:00",
     "events": [
         {
             "es_evento_relevante": true,
@@ -20010,6 +20010,16 @@
             "tipo_medida": "Paro",
             "motivo": "Rechazo a reformas laborales y deterioro socioeconómico bajo el gobierno de Javier Milei, con el lema 'La salud, el salario y el trabajo no pueden esperar'",
             "fuente": "https://www.infobae.com/politica/2026/12/21/paro-de-la-cgt-a-que-hora-comienza-y-que-servicios-se-veran-afectados/"
+        },
+        {
+            "es_evento_relevante": true,
+            "fecha": "2026-12-29",
+            "horario": "No especificado",
+            "lugar": "No especificado",
+            "quien": "CGT y organizaciones sociales (UTEP, Movimiento Evita, La Dignidad Confluencia)",
+            "tipo_medida": "Movilización y medidas de fuerza",
+            "motivo": "Profundización de reclamos por paritarias libres, recomposición salarial y defensa del empleo ante falta de respuestas del Gobierno",
+            "fuente": "https://estadodealerta.com.ar/el-paro-de-cuatro-horas-de-la-cgt-tuvo-adhesion-dispar-tension-en-los-accesos-a-la-ciudad-y-un-gobierno-que-lo-minimizo/"
         },
         {
             "es_evento_relevante": true,
