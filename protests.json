@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-12-27T14:32:36.885962-03:00",
+    "last_updated": "2026-12-27T18:56:47.257152-03:00",
     "events": [
         {
             "es_evento_relevante": true,
@@ -20010,6 +20010,16 @@
             "tipo_medida": "Paro",
             "motivo": "Rechazo a reformas laborales y deterioro socioeconómico bajo el gobierno de Javier Milei, con el lema 'La salud, el salario y el trabajo no pueden esperar'",
             "fuente": "https://www.infobae.com/politica/2026/12/21/paro-de-la-cgt-a-que-hora-comienza-y-que-servicios-se-veran-afectados/"
+        },
+        {
+            "es_evento_relevante": true,
+            "fecha": "2026-12-28",
+            "horario": "No especificado",
+            "lugar": "Lugares de trabajo (fábricas y oficinas)",
+            "quien": "CGT (Confederación General del Trabajo)",
+            "tipo_medida": "Movilización",
+            "motivo": "Recuperar participación obrera directa frente a políticas económicas del Gobierno",
+            "fuente": "https://www.datagremial.com/informacion-general/la-cgt-se-reunira-con-pettovello-y-llevara-sus-reclamos-por-empleo-paritarias-y-obras-sociales-20261227134200"
         },
         {
             "es_evento_relevante": true,
