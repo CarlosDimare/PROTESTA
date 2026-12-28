@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-12-27T23:04:41.403742-03:00",
+    "last_updated": "2026-12-28T06:21:58.254419-03:00",
     "events": [
         {
             "es_evento_relevante": true,
@@ -20020,6 +20020,16 @@
             "tipo_medida": "Movilización",
             "motivo": "Recuperar participación obrera directa frente a políticas económicas del Gobierno",
             "fuente": "https://www.datagremial.com/informacion-general/la-cgt-se-reunira-con-pettovello-y-llevara-sus-reclamos-por-empleo-paritarias-y-obras-sociales-20261227134200"
+        },
+        {
+            "es_evento_relevante": true,
+            "fecha": "2026-12-29",
+            "horario": "10:00",
+            "lugar": "Casa de Gobierno, Buenos Aires",
+            "quien": "CGT (Central General de Trabajadores)",
+            "tipo_medida": "Reunión con reclamos estructurales",
+            "motivo": "Denuncia caída del empleo formal, intervención en paritarias y pedido de recuperación del rango ministerial para la Secretaría de Trabajo",
+            "fuente": "https://www.conclusion.com.ar/gremiales/jorge-sola-cosecretario-de-la-cgt-quizas-un-paro-de-24-horas-hoy-no-sea-la-herramienta-mas-eficaz/12/2026/"
         },
         {
             "es_evento_relevante": true,
