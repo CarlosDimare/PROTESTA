@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-12-28T06:21:58.254419-03:00",
+    "last_updated": "2026-12-28T17:40:45.801022-03:00",
     "events": [
         {
             "es_evento_relevante": true,
@@ -20014,6 +20014,26 @@
         {
             "es_evento_relevante": true,
             "fecha": "2026-12-28",
+            "horario": "17:30",
+            "lugar": "Cancillería, barrio de Retiro",
+            "quien": "Frente de Izquierda Unidad y organizaciones solidarias",
+            "tipo_medida": "Movilización",
+            "motivo": "Repudio a la intervención militar estadounidense en Cuba y solidaridad con el pueblo cubano",
+            "fuente": "https://www.laizquierdadiario.com/En-40-ciudades-del-mundo-ya-hay-protestas-contra-el-ataque-de-Estados-Unidos-a-Cuba"
+        },
+        {
+            "es_evento_relevante": true,
+            "fecha": "2026-12-28",
+            "horario": "No especificado",
+            "lugar": "No especificado",
+            "quien": "Corriente Revolución Permanente y organizaciones afines",
+            "tipo_medida": "Movilización",
+            "motivo": "Defensa de Cuba ante agresión imperialista y rechazo a amenazas de Trump",
+            "fuente": "https://www.laizquierdadiario.com/Trump-justifico-la-agresion-militar-contra-Cuba-con-mentiras-repudio-en-todo-el-mundo-al-ataque"
+        },
+        {
+            "es_evento_relevante": true,
+            "fecha": "2026-12-28",
             "horario": "No especificado",
             "lugar": "Lugares de trabajo (fábricas y oficinas)",
             "quien": "CGT (Confederación General del Trabajo)",
@@ -20025,21 +20045,21 @@
             "es_evento_relevante": true,
             "fecha": "2026-12-29",
             "horario": "10:00",
+            "lugar": "No especificado",
+            "quien": "Confederación General del Trabajo (CGT)",
+            "tipo_medida": "Reunión de diálogo",
+            "motivo": "Reclamos sobre situación laboral, salarial, financiamiento de obras sociales, paritarias libres y recuperación del rango ministerial para Trabajo",
+            "fuente": "https://www.conclusion.com.ar/gremiales/la-cgt-llevara-sus-reclamos-a-capital-humano-empleo-salarios-y-financiamiento-de-los-sindicatos-ejes-principales/12/2026/, https://estadodealerta.com.ar/el-paro-de-cuatro-horas-de-la-cgt-tuvo-adhesion-dispar-tension-en-los-accesos-a-la-ciudad-y-un-gobierno-que-lo-minimizo/, https://www.infobae.com/politica/2026/12/21/paro-de-la-cgt-a-que-hora-comienza-y-que-servicios-se-veran-afectados/"
+        },
+        {
+            "es_evento_relevante": true,
+            "fecha": "2026-12-29",
+            "horario": "10:00",
             "lugar": "Casa de Gobierno, Buenos Aires",
             "quien": "CGT (Central General de Trabajadores)",
             "tipo_medida": "Reunión con reclamos estructurales",
             "motivo": "Denuncia caída del empleo formal, intervención en paritarias y pedido de recuperación del rango ministerial para la Secretaría de Trabajo",
             "fuente": "https://www.conclusion.com.ar/gremiales/jorge-sola-cosecretario-de-la-cgt-quizas-un-paro-de-24-horas-hoy-no-sea-la-herramienta-mas-eficaz/12/2026/"
-        },
-        {
-            "es_evento_relevante": true,
-            "fecha": "2026-12-29",
-            "horario": "No especificado",
-            "lugar": "No especificado",
-            "quien": "CGT y organizaciones sociales (UTEP, Movimiento Evita, La Dignidad Confluencia)",
-            "tipo_medida": "Movilización y medidas de fuerza",
-            "motivo": "Profundización de reclamos por paritarias libres, recomposición salarial y defensa del empleo ante falta de respuestas del Gobierno",
-            "fuente": "https://estadodealerta.com.ar/el-paro-de-cuatro-horas-de-la-cgt-tuvo-adhesion-dispar-tension-en-los-accesos-a-la-ciudad-y-un-gobierno-que-lo-minimizo/"
         },
         {
             "es_evento_relevante": true,
