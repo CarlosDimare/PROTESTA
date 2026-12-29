@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-12-28T17:40:45.801022-03:00",
+    "last_updated": "2026-12-29T00:31:36.518092-03:00",
     "events": [
         {
             "es_evento_relevante": true,
@@ -20060,6 +20060,16 @@
             "tipo_medida": "Reunión con reclamos estructurales",
             "motivo": "Denuncia caída del empleo formal, intervención en paritarias y pedido de recuperación del rango ministerial para la Secretaría de Trabajo",
             "fuente": "https://www.conclusion.com.ar/gremiales/jorge-sola-cosecretario-de-la-cgt-quizas-un-paro-de-24-horas-hoy-no-sea-la-herramienta-mas-eficaz/12/2026/"
+        },
+        {
+            "es_evento_relevante": true,
+            "fecha": "2026-12-29",
+            "horario": "17:00",
+            "lugar": "Plaza Italia, Buenos Aires",
+            "quien": "Frente de Izquierda Unidad y organizaciones solidarias con Cuba",
+            "tipo_medida": "Marcha",
+            "motivo": "Repudio al ataque en La Habana y el bloqueo económico de Estados Unidos contra Cuba",
+            "fuente": "https://www.laizquierdadiario.com/Este-martes-marchamos-a-la-Embajada-de-EE-UU-contra-la-agresion-a-Cuba"
         },
         {
             "es_evento_relevante": true,
