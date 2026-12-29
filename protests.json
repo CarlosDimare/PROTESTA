@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-12-29T09:01:39.854341-03:00",
+    "last_updated": "2026-12-29T16:42:23.591816-03:00",
     "events": [
         {
             "es_evento_relevante": true,
@@ -20064,6 +20064,26 @@
         {
             "es_evento_relevante": true,
             "fecha": "2026-12-29",
+            "horario": "11:00",
+            "lugar": "Policlínico PAMI I, Sarmiento 455, Rosario",
+            "quien": "Médicos residentes de PAMI Rosario",
+            "tipo_medida": "Paro",
+            "motivo": "Reclamo de recomposición salarial urgente ante el único aumento del año de 2% en febrero, comparado con la inflación y salarios de otros sectores, y falta de instancias formales de negociación",
+            "fuente": "https://elciudadanoweb.com/paro-medicos-residentes-pami-rosario-reclamo-salarial-policlinicos/"
+        },
+        {
+            "es_evento_relevante": true,
+            "fecha": "2026-12-29",
+            "horario": "17:00",
+            "lugar": "Plaza Italia (Palermo) y Embajada de Cuba (Virrey del Pino 1810, Belgrano)",
+            "quien": "Organizaciones sindicales, sociales, políticas, estudiantiles y de derechos humanos (CTA Autónoma, CTA de los Trabajadores, UTEP, izquierda, organismos de DDHH, etc.)",
+            "tipo_medida": "Marcha",
+            "motivo": "Solidaridad con Cuba contra agresión militar de EE.UU., respaldo del gobierno de Milei, y reclamo de soberanía, levantamiento de bloqueo y zona de paz en América Latina",
+            "fuente": "https://www.anred.org/cuba-no-esta-sola-movilizacion-unitaria-a-las-embajadas-de-ee-uu-y-cuba-contra-la-agresion-imperialista-de-trump/"
+        },
+        {
+            "es_evento_relevante": true,
+            "fecha": "2026-12-29",
             "horario": "17:00",
             "lugar": "Plaza Italia, Buenos Aires",
             "quien": "Frente de Izquierda Unidad y organizaciones solidarias con Cuba",
@@ -20080,6 +20100,16 @@
             "tipo_medida": "Paro regional",
             "motivo": "Exigir Salario Mínimo, Vital y Móvil de $3.065.161, desendeudamiento, salud y universidades públicas, conforme a la Constitución Nacional",
             "fuente": "https://motoreconomico.com.ar/el-fresu-prepara-paros-regionales-para-llegar-a-una-masiva-huelga-nacional-antes-de-fin-de-ano/"
+        },
+        {
+            "es_evento_relevante": true,
+            "fecha": "2026-12-30",
+            "horario": "10:00",
+            "lugar": "Sede central de la UATRE, calle Reconquista al 600, Buenos Aires",
+            "quien": "Movimiento de Renovación de la UATRE",
+            "tipo_medida": "Movilización",
+            "motivo": "Respaldo a Pedro Peger y reclamo por el cumplimiento de la norma judicial de normalización del sindicato",
+            "fuente": "https://www.conclusion.com.ar/gremiales/tension-en-la-uatre-tiros-y-un-herido-en-la-sede-central-en-medio-de-la-disputa-por-la-conduccion-sindical/12/2026/"
         },
         {
             "es_evento_relevante": true,
