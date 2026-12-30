@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-12-30T13:57:11.574029-03:00",
+    "last_updated": "2026-12-30T19:45:39.113446-03:00",
     "events": [
         {
             "es_evento_relevante": true,
@@ -20130,6 +20130,16 @@
             "tipo_medida": "Movilización",
             "motivo": "Respaldo a Pedro Peger y reclamo por el cumplimiento de la norma judicial de normalización del sindicato",
             "fuente": "https://www.conclusion.com.ar/gremiales/tension-en-la-uatre-tiros-y-un-herido-en-la-sede-central-en-medio-de-la-disputa-por-la-conduccion-sindical/12/2026/"
+        },
+        {
+            "es_evento_relevante": true,
+            "fecha": "2026-12-30",
+            "horario": "19:00",
+            "lugar": "Plaza de Mayo",
+            "quien": "Movimiento Cromañón",
+            "tipo_medida": "Marcha",
+            "motivo": "Exigencia de justicia y reparación por la tragedia de República Cromañón",
+            "fuente": "https://elciudadanoweb.com/cromanon-habra-una-marcha-y-homenajes-a-22-anos-de-la-tragedia-con-fontanet-entre-los-participantes/"
         },
         {
             "es_evento_relevante": true,
