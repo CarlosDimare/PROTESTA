@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-12-29T16:42:23.591816-03:00",
+    "last_updated": "2026-12-29T22:22:06.654069-03:00",
     "events": [
         {
             "es_evento_relevante": true,
@@ -20100,6 +20100,16 @@
             "tipo_medida": "Paro regional",
             "motivo": "Exigir Salario Mínimo, Vital y Móvil de $3.065.161, desendeudamiento, salud y universidades públicas, conforme a la Constitución Nacional",
             "fuente": "https://motoreconomico.com.ar/el-fresu-prepara-paros-regionales-para-llegar-a-una-masiva-huelga-nacional-antes-de-fin-de-ano/"
+        },
+        {
+            "es_evento_relevante": true,
+            "fecha": "2026-12-30",
+            "horario": "10:00",
+            "lugar": "Aeropuerto Internacional Islas Malvinas",
+            "quien": "ATE",
+            "tipo_medida": "Paro",
+            "motivo": "Mejoras laborales, regularización de contratos y pago de horas extras adeudadas",
+            "fuente": "https://11noticias.com/gremial/trabajadores-de-los-aeropuertos-de-rosario-y-sauce-viejo-profundizan-el-conflicto-y-habra-una-protesta-este-miercoles_54437"
         },
         {
             "es_evento_relevante": true,
