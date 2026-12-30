@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-12-30T06:04:52.504632-03:00",
+    "last_updated": "2026-12-30T13:57:11.574029-03:00",
     "events": [
         {
             "es_evento_relevante": true,
@@ -20100,6 +20100,16 @@
             "tipo_medida": "Paro regional",
             "motivo": "Exigir Salario Mínimo, Vital y Móvil de $3.065.161, desendeudamiento, salud y universidades públicas, conforme a la Constitución Nacional",
             "fuente": "https://motoreconomico.com.ar/el-fresu-prepara-paros-regionales-para-llegar-a-una-masiva-huelga-nacional-antes-de-fin-de-ano/"
+        },
+        {
+            "es_evento_relevante": true,
+            "fecha": "2026-12-30",
+            "horario": "10:00",
+            "lugar": "Mendoza",
+            "quien": "Pueblo de Mendoza",
+            "tipo_medida": "Movilización",
+            "motivo": "Defensa del agua contra la minería, apoyo a Cuba y Chile, búsqueda de Florentina Sánchez Vargas",
+            "fuente": "https://www.laizquierdadiario.com/A-7-anos-de-la-movilizacion-que-derroto-el-intento-de-modificar-la-Ley-7722-volvemos-a-las-calles"
         },
         {
             "es_evento_relevante": true,
