@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-12-30T19:45:39.113446-03:00",
+    "last_updated": "2026-12-31T00:29:06.111888-03:00",
     "events": [
         {
             "es_evento_relevante": true,
@@ -20130,6 +20130,16 @@
             "tipo_medida": "Movilización",
             "motivo": "Respaldo a Pedro Peger y reclamo por el cumplimiento de la norma judicial de normalización del sindicato",
             "fuente": "https://www.conclusion.com.ar/gremiales/tension-en-la-uatre-tiros-y-un-herido-en-la-sede-central-en-medio-de-la-disputa-por-la-conduccion-sindical/12/2026/"
+        },
+        {
+            "es_evento_relevante": true,
+            "fecha": "2026-12-30",
+            "horario": "19:00",
+            "lugar": "Calendario del Parque Independencia",
+            "quien": "Campaña por el Aborto Legal, Seguro y Gratuito",
+            "tipo_medida": "Movilización",
+            "motivo": "Celebrar los 6 años de la ley de aborto y reclamar por el acceso a insumos y anticonceptivos",
+            "fuente": "https://elciudadanoweb.com/aborto-legal-en-rosario-convocan-a-un-acto-y-alertan-por-recortes-en-insumos/"
         },
         {
             "es_evento_relevante": true,
