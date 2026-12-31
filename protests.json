@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-12-31T08:57:37.679773-03:00",
+    "last_updated": "2026-12-31T16:32:01.638932-03:00",
     "events": [
         {
             "es_evento_relevante": true,
@@ -20176,10 +20176,20 @@
             "fecha": "2027-01-01",
             "horario": "00:00",
             "lugar": "No especificado",
-            "quien": "CCOO y CGT de España",
-            "tipo_medida": "Huelga",
-            "motivo": "Mejoras salariales y laborales, incluyendo pago por kilómetro, compensaciones por uso de herramientas y adicionales por condiciones de trabajo",
-            "fuente": "https://www.conclusion.com.ar/internacionales/navidad-sin-cadeteria-los-trabajadores-de-glovo-uber-eats-y-just-eat-van-al-paro-en-espana/12/2026/, https://prensaobrera.com/sindicales/rio-negro-una-propuesta-de-pobreza-para-la-docencia-y-estatales-respondamos-con-paro-y-preparemos-el-no-inicio"
+            "quien": "Workers Strike Back",
+            "tipo_medida": "Movilización",
+            "motivo": "Contra la ofensiva de Trump contra Cuba, el embargo y la restauración capitalista",
+            "fuente": "https://prensaobrera.com/internacionales/necesitamos-protestas-masivas-y-acciones-de-huelga-en-estados-unidos-para-detener-el-ataque-contra-cuba, https://www.conclusion.com.ar/internacionales/navidad-sin-cadeteria-los-trabajadores-de-glovo-uber-eats-y-just-eat-van-al-paro-en-espana/12/2026/, https://prensaobrera.com/sindicales/rio-negro-una-propuesta-de-pobreza-para-la-docencia-y-estatales-respondamos-con-paro-y-preparemos-el-no-inicio"
+        },
+        {
+            "es_evento_relevante": true,
+            "fecha": "2027-01-01",
+            "horario": "08:00",
+            "lugar": "Aeropuertos de Rosario y Sauce Viejo",
+            "quien": "Asociación de Trabajadores del Estado (ATE)",
+            "tipo_medida": "Paro",
+            "motivo": "Falta de respuestas del Gobierno de Santa Fe a reclamos laborales, incluyendo reconocimiento de tareas, regularización de contratos vencidos, pago de horas extras y resolución de expedientes de traslado",
+            "fuente": "https://www.conclusion.com.ar/gremiales/trabajadores-de-rosario-y-sauce-viejo-cesan-sus-actividades-este-miercoles-por-reclamos-laborales-incumplidos/12/2026/"
         },
         {
             "es_evento_relevante": true,
@@ -20210,6 +20220,16 @@
             "tipo_medida": "Paro",
             "motivo": "Reclamo por condiciones laborales en ANAC y contra la utilización perversa de la conciliación obligatoria por parte del gobierno",
             "fuente": "https://www.datagremial.com/informacion-general/la-secretaria-de-trabajo-dicto-la-conciliacion-obligatoria-y-se-levanto-el-paro-de-ate-en-los-aeropuertos-20261221201800"
+        },
+        {
+            "es_evento_relevante": true,
+            "fecha": "2027-02-01",
+            "horario": "10:00",
+            "lugar": "No especificado",
+            "quien": "CGT Azul y Blanca (Luis Barrionuevo)",
+            "tipo_medida": "Movilización",
+            "motivo": "Definir políticas y plan de acción sindical en defensa de derechos laborales, frente a crisis económica y medidas del gobierno de Milei",
+            "fuente": "https://estadodealerta.com.ar/el-barrionuevismo-se-mostro-fortalecido-y-anuncio-acciones-sindicales-y-politicas-hacia-las-elecciones-de-2027/, https://www.infobae.com/politica/2026/12/21/paro-de-la-cgt-a-que-hora-comienza-y-que-servicios-se-veran-afectados/"
         },
         {
             "es_evento_relevante": true,
